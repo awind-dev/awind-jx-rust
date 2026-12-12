@@ -1,0 +1,13 @@
+[package]
+name = "pak-unpack"
+version = "0.1.0"
+edition = "2021"
+description = "Extract one virtual path from a JX pak list"
+
+[[bin]]
+name = "pak-unpack"
+path = "src/main.rs"
+
+[dependencies]
+encoding_rs = "0.8"
+jx-pak = { path = "../../crates/jx-pak" }

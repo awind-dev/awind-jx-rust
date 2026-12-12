@@ -1,0 +1,702 @@
+//! Unpack the virtual files the JX client and server actually open.
+//!
+//! Layout: `data/client/...` and `data/server/...`, mirroring the virtual
+//! path. `\settings\tong\TongSet.ini` becomes `settings/tong/TongSet.ini`.
+
+use std::collections::{HashSet, VecDeque};
+use std::fs;
+use std::path::{Path, PathBuf};
+use std::process::ExitCode;
+
+use encoding_rs::GBK;
+use jx_pak::{file_name_to_id, read_package_list, PakFile};
+
+const GAME_ROOT: &str = "/home/serenity/Downloads/Source full JX/JX/swrod3/bin/Client";
+const OUT_ROOT: &str = "/home/serenity/jxonline-rust/data";
+
+const SERVER: u8 = 1;
+const CLIENT: u8 = 2;
+const BOTH: u8 = SERVER | CLIENT;
+
+struct Job {
+    path: String,
+    sides: u8,
+    /// Missing startup/table files are reported. Missing region cells are counted.
+    required: bool,
+}
+
+struct Catalog {
+    paks: Vec<PakFile>,
+}
+
+impl Catalog {
+    fn open() -> Result<Self, String> {
+        let root = Path::new(GAME_ROOT);
+        let list = default_list(root)?;
+        let packages = read_package_list(root, &list)?;
+        eprintln!("package list: {}", packages.source.display());
+        let mut paks = Vec::new();
+        for path in &packages.files {
+            eprint!("  open {} ... ", path.display());
+            let pak = PakFile::open(path)?;
+            eprintln!("ok");
+            paks.push(pak);
+        }
+        Ok(Self { paks })
+    }
+
+    fn read(&mut self, virtual_path: &str) -> Result<Option<Vec<u8>>, String> {
+        let gbk = encode_virtual_path(virtual_path)?;
+        let id = file_name_to_id(&gbk);
+        for pak in &mut self.paks {
+            if let Some(bytes) = pak.read_id(id)? {
+                return Ok(Some(bytes));
+            }
+        }
+        Ok(None)
+    }
+}
+
+fn main() -> ExitCode {
+    match run() {
+        Ok(()) => ExitCode::SUCCESS,
+        Err(err) => {
+            eprintln!("error: {err}");
+            ExitCode::from(1)
+        }
+    }
+}
+
+fn run() -> Result<(), String> {
+    let mut catalog = Catalog::open()?;
+    let out_root = PathBuf::from(OUT_ROOT);
+    fs::create_dir_all(out_root.join("client")).map_err(|e| e.to_string())?;
+    fs::create_dir_all(out_root.join("server")).map_err(|e| e.to_string())?;
+
+    let mut queue: VecDeque<Job> = VecDeque::new();
+    for (path, sides) in static_files() {
+        queue.push_back(Job {
+            path: path.to_string(),
+            sides,
+            required: true,
+        });
+    }
+
+    let mut seen: HashSet<(String, u8)> = HashSet::new();
+    let mut missing_server = Vec::new();
+    let mut missing_client = Vec::new();
+    let mut wrote_server = 0u32;
+    let mut wrote_client = 0u32;
+    let mut region_server_ok = 0u32;
+    let mut region_server_miss = 0u32;
+    let mut region_client_ok = 0u32;
+    let mut region_client_miss = 0u32;
+    let mut maps_expanded = false;
+    let mut worldset: Option<Vec<u8>> = None;
+    let mut maplist: Option<Vec<u8>> = None;
+    let mut ui_setting: Option<Vec<u8>> = None;
+    let mut themes_expanded = false;
+
+    while let Some(job) = queue.pop_front() {
+        let server = job.sides & SERVER != 0;
+        let client = job.sides & CLIENT != 0;
+        let need_server = server && seen.insert((job.path.clone(), SERVER));
+        let need_client = client && seen.insert((job.path.clone(), CLIENT));
+        if !need_server && !need_client {
+            continue;
+        }
+
+        let bytes = match catalog.read(&job.path)? {
+            Some(bytes) => bytes,
+            None => {
+                if job.required {
+                    if need_server {
+                        missing_server.push(job.path.clone());
+                    }
+                    if need_client {
+                        missing_client.push(job.path.clone());
+                    }
+                } else if job.path.contains("Region_S.dat") {
+                    region_server_miss += 1;
+                } else if job.path.contains("Region_C.dat") {
+                    region_client_miss += 1;
+                }
+                continue;
+            }
+        };
+
+        if need_server {
+            write_side(&out_root, "server", &job.path, &bytes)?;
+            wrote_server += 1;
+            if !job.required {
+                region_server_ok += 1;
+            }
+        }
+        if need_client {
+            write_side(&out_root, "client", &job.path, &bytes)?;
+            wrote_client += 1;
+            if !job.required {
+                region_client_ok += 1;
+            }
+        }
+
+        let lower = job.path.to_ascii_lowercase();
+        if lower.ends_with("worldset.ini") {
+            worldset = Some(bytes.clone());
+        } else if lower.ends_with("maplist.ini") {
+            maplist = Some(bytes.clone());
+        } else if lower.ends_with("\\ui\\setting.ini") {
+            ui_setting = Some(bytes.clone());
+        }
+
+        if !maps_expanded {
+            if let (Some(world), Some(list)) = (&worldset, &maplist) {
+                maps_expanded = true;
+                enqueue_maps(&mut queue, world, list);
+            }
+        }
+        if !themes_expanded {
+            if let Some(setting) = &ui_setting {
+                themes_expanded = true;
+                enqueue_themes(&mut queue, setting);
+            }
+        }
+
+        if job.path.to_ascii_lowercase().ends_with(".wor") {
+            expand_wor(&mut queue, &job.path, &bytes);
+        }
+
+        if is_text_path(&job.path) {
+            let (text, _, _) = GBK.decode(&bytes);
+            if lower.ends_with("npcs.txt") {
+                enqueue_npc_scripts(&mut queue, &text);
+            }
+            for found in find_virtual_paths(&text) {
+                let Some(sides) = sides_for_discovered(&found) else {
+                    continue;
+                };
+                queue.push_back(Job {
+                    path: found,
+                    sides,
+                    required: true,
+                });
+            }
+        } else if job.path.ends_with(".dat") {
+            for found in lua_paths_in_bytes(&bytes) {
+                let sides = sides_for_discovered(&found).unwrap_or(SERVER);
+                queue.push_back(Job {
+                    path: found,
+                    sides,
+                    required: true,
+                });
+            }
+        }
+
+        let done = wrote_server + wrote_client;
+        if done % 500 == 0 {
+            eprintln!("wrote {wrote_server} server, {wrote_client} client, queue {}", queue.len());
+        }
+    }
+
+    missing_server.sort();
+    missing_client.sort();
+    write_report(&out_root.join("missing-server.txt"), &missing_server)?;
+    write_report(&out_root.join("missing-client.txt"), &missing_client)?;
+
+    eprintln!();
+    eprintln!("server files written: {wrote_server}");
+    eprintln!("client files written: {wrote_client}");
+    eprintln!("server regions found/missing: {region_server_ok}/{region_server_miss}");
+    eprintln!("client regions found/missing: {region_client_ok}/{region_client_miss}");
+    eprintln!("required server files missing from pak: {}", missing_server.len());
+    eprintln!("required client files missing from pak: {}", missing_client.len());
+    for path in &missing_server {
+        eprintln!("  server missing {path}");
+    }
+    for path in &missing_client {
+        eprintln!("  client missing {path}");
+    }
+    Ok(())
+}
+
+fn static_files() -> Vec<(&'static str, u8)> {
+    let mut files = vec![
+        (r"\settings\Skills.txt", BOTH),
+        (r"\settings\Missles.txt", BOTH),
+        (r"\settings\NpcS.txt", BOTH),
+        (r"\settings\武器物理攻击对照表.txt", BOTH),
+        (r"\settings\npc\player\level_exp.txt", BOTH),
+        (r"\settings\npc\player\level_add.txt", BOTH),
+        (r"\settings\npc\player\level_lead_exp.txt", BOTH),
+        (r"\settings\npc\player\NewPlayerBaseAttribute.ini", BOTH),
+        (r"\settings\npc\player\BaseValue.ini", BOTH),
+        (r"\settings\npc\PKRate.ini", SERVER),
+        (r"\settings\npc\player\PKPunish.txt", SERVER),
+        (r"\settings\npc\NpcGoldTemplate.txt", BOTH),
+        (r"\settings\tong\TongSet.ini", BOTH),
+        (r"\settings\buysell.txt", BOTH),
+        (r"\settings\goods.txt", BOTH),
+        (r"\settings\item\AbradeRate.ini", BOTH),
+        (r"\settings\item\MeleeRes.txt", BOTH),
+        (r"\settings\item\RangeRes.txt", BOTH),
+        (r"\settings\item\ArmorRes.txt", BOTH),
+        (r"\settings\item\HelmRes.txt", BOTH),
+        (r"\settings\item\HorseRes.txt", BOTH),
+        (r"\settings\obj\ObjData.txt", BOTH),
+        (r"\settings\obj\MoneyObj.txt", BOTH),
+        (r"\settings\obj\ObjNameColor.ini", CLIENT),
+        (r"\settings\faction\门派设定.ini", BOTH),
+        (r"\settings\npcres\人物类型.txt", BOTH),
+        (r"\settings\npcres\普通npc资源.txt", CLIENT),
+        (r"\settings\npcres\普通npc资源信息.txt", CLIENT),
+        (r"\settings\npcres\状态图形对照表.txt", CLIENT),
+        (r"\settings\npcres\主角动作阴影对应表.txt", CLIENT),
+        (r"\settings\npcres\主角动作声音表.txt", CLIENT),
+        (r"\settings\npcres\npc动作声音表.txt", CLIENT),
+        (r"\settings\npcres\界面状态与图形对照表.txt", CLIENT),
+        (r"\settings\npcres\瞬间特效.txt", CLIENT),
+        (r"\settings\TimerTask.txt", SERVER),
+        (r"\settings\task\missions.txt", SERVER),
+        (r"\settings\WayPoint.txt", SERVER),
+        (r"\settings\Station.txt", SERVER),
+        (r"\settings\StationPrice.txt", SERVER),
+        (r"\settings\WayPointPrice.txt", SERVER),
+        (r"\settings\Wharf.txt", SERVER),
+        (r"\settings\WharfPrice.txt", SERVER),
+        (r"\settings\MapList.ini", BOTH),
+        (r"\settings\RevivePos.ini", SERVER),
+        (r"\settings\Weather\Weather.ini", BOTH),
+        (r"\settings\StringResource.txt", CLIENT),
+        (r"\settings\RankSetting.txt", CLIENT),
+        (r"\settings\ClientWeaponSkill.txt", CLIENT),
+        (r"\settings\AdjustColor.txt", CLIENT),
+        (r"\settings\MagicDesc.Ini", CLIENT),
+        (r"\settings\SoundList.txt", CLIENT),
+        (r"\settings\music\MusicSet.txt", CLIENT),
+        (r"\settings\music\MusicFightSet.ini", CLIENT),
+        (r"\settings\chatsent.flt", CLIENT),
+        (r"\settings\ServerList.ini", CLIENT),
+        (r"\settings\NativePlaceList.ini", CLIENT),
+        (r"\maps\WorldSet.ini", SERVER),
+        (r"\script\ServerScript.lua", SERVER),
+        (r"\script\gmscript.lua", SERVER),
+        (r"\script\npclevelscript\npclevelscript.lua", BOTH),
+        (r"\Ui\Setting.ini", CLIENT),
+        (r"\Ui\DefConfig.Ini", CLIENT),
+        (r"\Ui\autoexec.lua", CLIENT),
+        (r"\Ui\五行.ini", CLIENT),
+        (r"\Ui\杂烩.ini", CLIENT),
+        (r"\Ui\表情大全.ini", CLIENT),
+        (r"\Ui\DefaultMessage.ini", CLIENT),
+        (r"\Ui\NewEnterInfo.ini", CLIENT),
+        (r"\Ui\ChatPics.ini", CLIENT),
+        (r"\Ui\船鳍配置.lua", CLIENT),
+        (r"\Ui\Default\小地图颜色.ini", CLIENT),
+    ];
+    for name in [
+        "minebase.txt",
+        "questkey.txt",
+        "potion.txt",
+        "medmaterialbase.txt",
+        "MeleeWeapon.txt",
+        "RangeWeapon.txt",
+        "Armor.txt",
+        "Helm.txt",
+        "Boot.txt",
+        "Belt.txt",
+        "Amulet.txt",
+        "Ring.txt",
+        "Cuff.txt",
+        "Pendant.txt",
+        "Horse.txt",
+        "TownPortal.txt",
+        "unique.txt",
+        "magicattrib.txt",
+        "GoldItem.txt",
+    ] {
+        files.push((box_leak(&format!(r"\settings\item\{name}")), BOTH));
+    }
+    files
+}
+
+fn box_leak(s: &str) -> &'static str {
+    Box::leak(s.to_string().into_boxed_str())
+}
+
+fn enqueue_maps(queue: &mut VecDeque<Job>, worldset: &[u8], maplist: &[u8]) {
+    let world = decode(worldset);
+    let maps = decode(maplist);
+    let mut ids = Vec::new();
+    for (key, value) in ini_pairs(&world, "World") {
+        if key.to_ascii_lowercase().starts_with("world") {
+            if let Ok(id) = value.parse::<i32>() {
+                ids.push(id);
+            }
+        }
+    }
+    eprintln!("WorldSet maps: {}", ids.len());
+    for id in ids {
+        let Some(folder) = ini_get(&maps, "List", &id.to_string()) else {
+            eprintln!("MapList.ini has no entry for world {id}");
+            continue;
+        };
+        let folder = folder.replace('/', "\\");
+        let wor = format!(r"\maps\{folder}.wor");
+        queue.push_back(Job {
+            path: wor.clone(),
+            sides: BOTH,
+            required: true,
+        });
+    }
+}
+
+fn enqueue_themes(queue: &mut VecDeque<Job>, setting: &[u8]) {
+    let text = decode(setting);
+    let count: i32 = ini_get(&text, "Theme", "Count").and_then(|s| s.parse().ok()).unwrap_or(0);
+    let schemes = [
+        "公共.ini",
+        "选服务器.ini",
+        "打造物品.ini",
+        "新建角色.ini",
+        "选项.ini",
+        "玩家信息主界面.ini",
+        "玩家信息主界面最小化.ini",
+        "选新手村.ini",
+        "技能选择树.ini",
+        "系统消息.ini",
+        "帮会职位任命.ini",
+        "输入字串界面2.ini",
+        "帮会管理界面.ini",
+        "聊天主窗口.ini",
+        "简单帮助界面.ini",
+        "详细帮助界面.ini",
+        "登陆过程背景窗口.ini",
+        "消息集合面板_左.ini",
+        "消息集合面板_右.ini",
+        "排名的临时文件.ini",
+        "排名.ini",
+        "登陆过程提示.ini",
+        "选游戏存档人物.ini",
+        "选择附近玩家.ini",
+        "技能主窗口.ini",
+        "生活技能分页.ini",
+        "战斗技能分页.ini",
+        "战斗技能细分页.ini",
+        "任务记事.ini",
+        "任务记事-系统任务分页.ini",
+        "任务记事-个人记事分页.ini",
+        "小地图_世界地图版.ini",
+        "表情符号选择窗口.ini",
+        "开始.ini",
+        "小地图_小.ini",
+        "小地图_浏览版.ini",
+        "新闻消息来了.ini",
+        "密码询问窗口.ini",
+        "弹出说明文字.ini",
+        "提示2.ini",
+        "npc买卖界面.ini",
+        "玩家间交易.ini",
+        "登陆.ini",
+        "滚动选择界面.ini",
+        "新手进入的初始界面.ini",
+        "ESC打开的界面.ini",
+        "看对方玩家装备.ini",
+        "随身物品.ini",
+        "工具控制条.ini",
+        "顶部控制条.ini",
+        "选颜色.ini",
+        "玩家装备与人物状态.ini",
+        "输入字串界面.ini",
+        "提示.ini",
+        "你一句我一句聊天.ini",
+        "储物箱.ini",
+        "买卖确认.ini",
+        "装备.ini",
+        "取钱界面.ini",
+        "聊天状态设置窗口.ini",
+        "加入组队.ini",
+        "快速输入消息界面.ini",
+        "新建角色选属性.ini",
+        "新建队伍.ini",
+        "下载补钉.ini",
+        "多项选择界面.ini",
+    ];
+    for i in 0..count {
+        let Some(theme_path) = ini_get(&text, "Theme", &format!("{i}_Path")) else {
+            continue;
+        };
+        for scheme in schemes {
+            queue.push_back(Job {
+                path: format!(r"\Ui\{theme_path}\{scheme}"),
+                sides: CLIENT,
+                required: true,
+            });
+        }
+    }
+}
+
+fn write_side(root: &Path, side: &str, virtual_path: &str, bytes: &[u8]) -> Result<(), String> {
+    let rel = virtual_path.trim_start_matches(['\\', '/']).replace('\\', "/");
+    let path = root.join(side).join(rel);
+    if let Some(parent) = path.parent() {
+        fs::create_dir_all(parent).map_err(|e| e.to_string())?;
+    }
+    fs::write(&path, bytes).map_err(|e| format!("write {}: {e}", path.display()))
+}
+
+fn write_report(path: &Path, lines: &[String]) -> Result<(), String> {
+    let mut text = String::new();
+    for line in lines {
+        text.push_str(line);
+        text.push('\n');
+    }
+    fs::write(path, text).map_err(|e| e.to_string())
+}
+
+/// After a `.wor` is written, the caller has already queued it as required.
+/// Region cells are expanded by scanning the written wor bytes via find? No.
+/// Hook: when the path ends with .wor, parse rect and enqueue regions.
+fn expand_wor(queue: &mut VecDeque<Job>, virtual_wor: &str, bytes: &[u8]) {
+    let text = decode(bytes);
+    let Some(rect) = ini_get(&text, "MAIN", "rect") else {
+        return;
+    };
+    let nums: Vec<i32> = rect
+        .split(|c: char| c == ',' || c.is_whitespace())
+        .filter_map(|s| s.parse().ok())
+        .collect();
+    if nums.len() < 4 {
+        return;
+    }
+    let (left, top, right, bottom) = (nums[0], nums[1], nums[2], nums[3]);
+    let width = right - left + 1;
+    let height = bottom - top + 1;
+    if width <= 0 || height <= 0 || width > 512 || height > 512 {
+        eprintln!("skip region grid {virtual_wor} {width}x{height}");
+        return;
+    }
+    let folder = virtual_wor
+        .trim_end_matches(".wor")
+        .trim_end_matches(".WOR");
+    for y in top..=bottom {
+        for x in left..=right {
+            queue.push_back(Job {
+                path: format!(r"{folder}\v_{y:03}\{x:03}_Region_S.dat"),
+                sides: SERVER,
+                required: false,
+            });
+            queue.push_back(Job {
+                path: format!(r"{folder}\v_{y:03}\{x:03}_Region_C.dat"),
+                sides: CLIENT,
+                required: false,
+            });
+        }
+    }
+}
+
+fn is_text_path(path: &str) -> bool {
+    let lower = path.to_ascii_lowercase();
+    lower.ends_with(".txt")
+        || lower.ends_with(".ini")
+        || lower.ends_with(".lua")
+        || lower.ends_with(".flt")
+        || lower.ends_with(".wor")
+}
+
+/// Which side opens a path found inside another file.
+///
+/// `g_IniScriptEngine` runs on both binaries and loads every `.lua`/`.txt`
+/// under `\script`. Drop tables and boss lists are server-only. UI paths are client.
+fn sides_for_discovered(path: &str) -> Option<u8> {
+    let lower = path.to_ascii_lowercase();
+    if lower.contains("\\script\\") {
+        Some(BOTH)
+    } else if lower.contains("\\droprate\\") || lower.contains("\\settings\\maps\\") {
+        Some(SERVER)
+    } else if lower.starts_with("\\ui\\") {
+        Some(CLIENT)
+    } else {
+        None
+    }
+}
+
+fn enqueue_npc_scripts(queue: &mut VecDeque<Job>, text: &str) {
+    let mut lines = text.lines();
+    let Some(header) = lines.next() else {
+        return;
+    };
+    let cols: Vec<String> = header.split('\t').map(|s| s.trim().to_ascii_lowercase()).collect();
+    let level = cols.iter().position(|c| c == "levelscript");
+    let action = cols.iter().position(|c| c == "actionscript");
+    let drop = cols.iter().position(|c| c == "dropratefile");
+    for line in lines {
+        let cells: Vec<&str> = line.split('\t').collect();
+        if let Some(i) = level {
+            if let Some(path) = cells.get(i).and_then(|s| normalize_discovered(s.trim())) {
+                queue.push_back(Job {
+                    path,
+                    sides: BOTH,
+                    required: true,
+                });
+            }
+        }
+        if let Some(i) = action {
+            if let Some(path) = cells.get(i).and_then(|s| normalize_discovered(s.trim())) {
+                queue.push_back(Job {
+                    path,
+                    sides: BOTH,
+                    required: true,
+                });
+            }
+        }
+        if let Some(i) = drop {
+            if let Some(path) = cells.get(i).and_then(|s| normalize_discovered(s.trim())) {
+                queue.push_back(Job {
+                    path,
+                    sides: SERVER,
+                    required: true,
+                });
+            }
+        }
+    }
+}
+
+fn find_virtual_paths(text: &str) -> Vec<String> {
+    let mut found = Vec::new();
+    let chars: Vec<char> = text.chars().collect();
+    let mut i = 0;
+    while i < chars.len() {
+        if chars[i] != '\\' {
+            i += 1;
+            continue;
+        }
+        let start = i;
+        i += 1;
+        while i < chars.len() && is_path_char(chars[i]) {
+            i += 1;
+        }
+        let raw: String = chars[start..i].iter().collect();
+        if let Some(path) = normalize_discovered(&raw) {
+            found.push(path);
+        }
+    }
+    found
+}
+
+fn is_path_char(c: char) -> bool {
+    c == '\\' || c == '/' || c == '.' || c == '_' || c == '-' || c.is_ascii_alphanumeric() || !c.is_ascii()
+}
+
+fn normalize_discovered(raw: &str) -> Option<String> {
+    let mut path = raw.replace('/', "\\");
+    while path.contains("\\\\") {
+        path = path.replace("\\\\", "\\");
+    }
+    let lower = path.to_ascii_lowercase();
+    let ext_ok = lower.ends_with(".lua")
+        || lower.ends_with(".ini")
+        || lower.ends_with(".txt")
+        || lower.ends_with(".flt")
+        || lower.ends_with(".wor");
+    if !ext_ok || path.len() < 8 || path.len() > 180 {
+        return None;
+    }
+    if !path.starts_with('\\') {
+        return None;
+    }
+    Some(path)
+}
+
+fn lua_paths_in_bytes(bytes: &[u8]) -> Vec<String> {
+    let mut found = Vec::new();
+    let needle = b".lua";
+    let mut i = 0;
+    while i + needle.len() <= bytes.len() {
+        if bytes[i..].starts_with(needle) {
+            let mut start = i;
+            while start > 0 {
+                let b = bytes[start - 1];
+                if b == b'\\' || b == b'/' || b.is_ascii_alphanumeric() || b == b'_' || b == b'-' || b == b'.' || b >= 0x80 {
+                    start -= 1;
+                } else {
+                    break;
+                }
+            }
+            let slice = &bytes[start..i + needle.len()];
+            let (text, _, err) = GBK.decode(slice);
+            if !err {
+                if let Some(path) = normalize_discovered(&text) {
+                    found.push(path);
+                }
+            }
+            i += needle.len();
+        } else {
+            i += 1;
+        }
+    }
+    found
+}
+
+fn decode(bytes: &[u8]) -> String {
+    let (text, _, _) = GBK.decode(bytes);
+    text.into_owned()
+}
+
+fn ini_pairs(text: &str, section: &str) -> Vec<(String, String)> {
+    let mut pairs = Vec::new();
+    let mut in_section = false;
+    for raw in text.lines() {
+        let line = raw.trim().trim_start_matches('\u{feff}');
+        if line.is_empty() || line.starts_with(';') || line.starts_with('#') {
+            continue;
+        }
+        if line.starts_with('[') && line.ends_with(']') {
+            let name = &line[1..line.len() - 1];
+            in_section = name.eq_ignore_ascii_case(section);
+            continue;
+        }
+        if !in_section {
+            continue;
+        }
+        if let Some((key, value)) = line.split_once('=') {
+            pairs.push((key.trim().to_string(), value.trim().to_string()));
+        }
+    }
+    pairs
+}
+
+fn ini_get(text: &str, section: &str, key: &str) -> Option<String> {
+    ini_pairs(text, section)
+        .into_iter()
+        .find(|(k, _)| k.eq_ignore_ascii_case(key))
+        .map(|(_, v)| v)
+}
+
+fn encode_virtual_path(path: &str) -> Result<Vec<u8>, String> {
+    let mut normalized = path.replace('/', "\\");
+    if !normalized.starts_with('\\') {
+        normalized.insert(0, '\\');
+    }
+    let (encoded, _, had_errors) = GBK.encode(&normalized);
+    if had_errors {
+        return Err(format!("path is not GBK-encodable: {path}"));
+    }
+    Ok(encoded.into_owned())
+}
+
+fn default_list(root: &Path) -> Result<PathBuf, String> {
+    let config = root.join("config.ini");
+    if config.is_file() {
+        let text = fs::read_to_string(&config).map_err(|e| e.to_string())?;
+        if text.to_ascii_lowercase().contains("[package]") {
+            return Ok(config);
+        }
+    }
+    for name in ["packagexp.ini", "package.ini"] {
+        let path = root.join(name);
+        if path.is_file() {
+            return Ok(path);
+        }
+    }
+    Err("no package list".into())
+}

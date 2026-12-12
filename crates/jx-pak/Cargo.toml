@@ -1,0 +1,8 @@
+[package]
+name = "jx-pak"
+version = "0.1.0"
+edition = "2021"
+description = "Read Sword Online / JX XPack archives"
+license = "MIT"
+
+[dependencies]
