@@ -1,23 +1,23 @@
---Á½ºşÇø °ÍÁêÏØ ÎäÊ¦¶Ô»° ĞÂÊÖ´åÁ·¼¶ÈÎÎñ(²»¿ÉÖØ¸´µÄÈÎÎñ)
+ï»¿--ä¸¤æ¹–åŒº å·´é™µå¿ æ­¦å¸ˆå¯¹è¯ æ–°æ‰‹æ‘ç»ƒçº§ä»»åŠ¡(ä¸å¯é‡å¤çš„ä»»åŠ¡)
 
 function main(sel)
 
 UTask_world05 = GetTask(33);
 
---if (GetCamp() == 0) then			--ĞÂÊÖ
+--if (GetCamp() == 0) then			--æ–°æ‰‹
 	
 	if (UTask_world05 == 0) then 		
-		Say("ÎäÊ¦£ºÈ­ÑèÓĞÔÆ£º¡°ÍâÁ·½î¹ÇÆ¤£¬ÄÚÁ·Ò»¿ÚÆø¡±£¬ÓÖÓĞ¡°ÍâÁ·½î¹ÇÄ¤Æ¤Ã«£¬ÄÚÁ·ÒâÖ¾¾«ÆøÉñ¡±Ö®Ëµ£¬×ÜÖ®£¬Ï°Îä±ØĞëÄÚÍâ¼æĞŞ¡£ÄêÇáÈË£¬¿´Äã×ÊÖÊ²»´í£¬²»Èç¸úÎÒÁ·ÉÏ¼¸ÊÖ£¬ÈëÃÅÑ§·ÑÖ»ĞèÎÆÒø50Á½¡£", 2, "Ñ§/yes", "²»Ñ§/no")
+		Say("VÃµ SÆ°: Quyá»n ngáº¡n cÃ³ cÃ¢u: â€œNgoÃ i luyá»‡n gÃ¢n cá»‘t da thá»‹t, trong luyá»‡n má»™t hÆ¡i chÃ¢n khÃ­â€, láº¡i cÃ³ thuyáº¿t â€œNgoÃ i rÃ¨n gÃ¢n xÆ°Æ¡ng bÃ¬ mao, trong dÆ°á»¡ng Ã½ chÃ­ tinh khÃ­ tháº§nâ€. TÃ³m láº¡i, táº­p vÃµ pháº£i ná»™i ngoáº¡i kiÃªm tu. Thiáº¿u hiá»‡p, ta tháº¥y ngÆ°Æ¡i tÆ° cháº¥t khÃ´ng tá»“i, chi báº±ng theo ta luyá»‡n vÃ i chiÃªu, há»c phÃ­ nháº­p mÃ´n chá»‰ cáº§n 50 lÆ°á»£ng báº¡c.", 2, "Há»c/yes", "KhÃ´ng há»c/no")
 	return
 	end
 	
 	if (UTask_world05 == 2) then 	
 		Task0028 = GetTaskTemp(28)	
 		if (Task0028 >= 50) then
-			Say("ÎäÊ¦£ºÍâ¹¦¹¦Á¦Ô½Ç¿ÄãµÄ¿¹´òÄÜÁ¦¾ÍÔ½Ç¿£¬Íâ¹¦µÄĞŞÁ·ÊÇÔÚ½­ºşÉÏ°²ÉíÁ¢ÃüµÄ¸ù±¾¡£½ÓÏÂÀ´ÄãÈ¥´òÉ³´ü£¬×¢Òâ³öÊÖµÄÊ±»ú¡£", 0)
+			Say("VÃµ SÆ°: Ngoáº¡i cÃ´ng cÃ ng thÃ¢m háº­u thÃ¬ sá»©c chá»‹u Ä‘Ã²n cÃ ng bá»n, tu luyá»‡n ngoáº¡i cÃ´ng lÃ  cÄƒn báº£n Ä‘á»ƒ láº­p thÃ¢n trÃªn giang há»“. Tiáº¿p theo ngÆ°Æ¡i hÃ£y Ä‘i Ä‘Ã¡nh 50 láº§n Bao CÃ¡t, chÃº Ã½ thá»i cÆ¡ ra chiÃªu.", 0)
 			SetTask(33, 4)
 		else			
-			Say("ÎäÊ¦£ºÄãµÄĞŞĞĞ»¹²»¹»£¬ÄÍÏÂĞÄÀ´¼ÌĞø´òÄ¾×®¡£", 0)
+			Say("VÃµ SÆ°: Tu hÃ nh cá»§a ngÆ°Æ¡i váº«n chÆ°a Ä‘á»§, hÃ£y kiÃªn nháº«n tiáº¿p tá»¥c Ä‘Ã¡nh Má»™c Cá»c Ä‘i.", 0)
 		end
 	return
 	end		
@@ -25,10 +25,10 @@ UTask_world05 = GetTask(33);
 	if (UTask_world05 == 4) then 		
 		Task0029 = GetTaskTemp(29)	
 		if (Task0029 >= 50) then
-			Say("ÎäÊ¦£ºÁ·È­²»Á·¹¦£¬µ½ÀÏÒ»³¡¿Õ¡£µÈÄãÓĞÁË×ã¹»µÄÄÚ¹¦¹¦Á¦¾ÍÄÜÑ§»á¸ßÉîµÄÎä¹¦ÁË¡£Äã¿ÉÒÔÈ¥´òÄ¾ÈËÁË¡£", 0)
+			Say("VÃµ SÆ°: Luyá»‡n quyá»n khÃ´ng luyá»‡n cÃ´ng, Ä‘áº¿n giÃ  thÃ nh cÃ´ng cá»‘c. Äá»£i ngÆ°Æ¡i cÃ³ Ä‘á»§ ná»™i cÃ´ng thÃ¢m háº­u thÃ¬ má»›i há»c Ä‘Æ°á»£c vÃµ cÃ´ng cao thÃ¢m. BÃ¢y giá» ngÆ°Æ¡i cÃ³ thá»ƒ Ä‘i Ä‘Ã¡nh 50 láº§n Má»™c NhÃ¢n rá»“i.", 0)
 			SetTask(33, 6)
 		else			
-			Say("ÎäÊ¦£ºÄãµÄĞŞĞĞ»¹²»¹»£¬ÄÍÏÂĞÄÀ´¼ÌĞø´òÉ³´ü¡£", 0)
+			Say("VÃµ SÆ°: Tu hÃ nh cá»§a ngÆ°Æ¡i váº«n chÆ°a Ä‘á»§, hÃ£y kiÃªn nháº«n tiáº¿p tá»¥c Ä‘Ã¡nh Bao CÃ¡t Ä‘i.", 0)
 		end		
 	return
 	end
@@ -36,25 +36,25 @@ UTask_world05 = GetTask(33);
 	if (UTask_world05 == 6) then 		
 		Task0030 = GetTaskTemp(30)	
 		if (Task0030 >= 50) then
-			Say("ÎäÊ¦£ºÏÖÔÚÎÒ½ÌÄãÇá¹¦£¬Ê¹ÓÃÇá¹¦¿ÉÒÔ¿ìËÙÌÓÀëÕ½³¡¡£", 0)
+			Say("VÃµ SÆ°: BÃ¢y giá» ta truyá»n thá»¥ Khinh CÃ´ng cho ngÆ°Æ¡i, thi triá»ƒn Khinh CÃ´ng cÃ³ thá»ƒ nhanh chÃ³ng nháº£y vá»t qua chÆ°á»›ng ngáº¡i vÃ  thoÃ¡t khá»i chiáº¿n trÆ°á»ng.", 0)
 			AddMagic(210,1)
-			Msg2Player("¹§Ï²ÄãÑ§»áÇá¹¦£¡")
+			Msg2Player("ChÃºc má»«ng ngÆ°Æ¡i Ä‘Ã£ há»c thÃ nh Khinh CÃ´ng!")
 			SetTask(33, 10)
 		else			
-			Say("ÎäÊ¦£ºÄãµÄĞŞĞĞ»¹²»¹»£¬ÄÍÏÂĞÄÀ´¼ÌĞø´òÄ¾ÈË¡£", 0)
+			Say("VÃµ SÆ°: Tu hÃ nh cá»§a ngÆ°Æ¡i váº«n chÆ°a Ä‘á»§, hÃ£y kiÃªn nháº«n tiáº¿p tá»¥c Ä‘Ã¡nh Má»™c NhÃ¢n Ä‘i.", 0)
 		end		
 	return
 	end
 	
 	if (UTask_world05 == 10) then 		
-		Say("ÎäÊ¦£ºÎÒÒÑ¾­Ã»Ê²Ã´¿É½ÌÄãµÄÁË£¬Òª¼Ç×¡ÇÚÑ§¿àÁ·£¬ÒÔºóÄã¿ÉÒÔËæÊ±À´ÎÒÕâÀïÁ·Ï°¡£", 0)
+		Say("VÃµ SÆ°: Ta cháº³ng cÃ²n gÃ¬ Ä‘á»ƒ dáº¡y ngÆ°Æ¡i ná»¯a, hÃ£y nhá»› siÃªng nÄƒng khá»• luyá»‡n, sau nÃ y ngÆ°Æ¡i cÃ³ thá»ƒ Ä‘áº¿n Ä‘Ã¢y táº­p luyá»‡n báº¥t cá»© lÃºc nÃ o.", 0)
 	return
 	end
 	
 --return
 --end;
 
-Say("ÎäÊ¦£ºÏÄÁ·Èı·ü£¬¶¬Á·Èı¾Å£¬Á·ÎäÖ®µÀ£¬Ò»Ìì¶¼²»¿ÉĞ¸µ¡°¡£¡", 0);
+Say("VÃµ SÆ°: Háº¡ luyá»‡n tam phá»¥c, Ä‘Ã´ng luyá»‡n tam cá»­u, Ä‘áº¡o luyá»‡n vÃµ má»™t ngÃ y cÅ©ng khÃ´ng thá»ƒ lÆ¡i lÃ !", 0);
 
 end;
 
@@ -62,13 +62,13 @@ end;
 function yes()
 if (GetCash() >= 50) then
 	Pay(50)
-	Say("ÎäÊ¦£ºÏ°ÎäÖ®µÀÒª´Ó»ù±¾¹¦¿ªÊ¼£¬ÏÈÈ¥ÄÇ±ß´òÄ¾×®°É¡£", 0)
+	Say("VÃµ SÆ°: Äáº¡o táº­p vÃµ pháº£i báº¯t Ä‘áº§u tá»« cÄƒn báº£n, hÃ£y qua bÃªn kia Ä‘Ã¡nh 50 láº§n Má»™c Cá»c trÆ°á»›c Ä‘i.", 0)
 	SetTask(33, 2)
 else
-	Say("ÎäÊ¦£º´Õ¹»ÁËÒø×ÓÔÙÀ´Ñ§ÒÕ°É¡£", 0)
+	Say("VÃµ SÆ°: Gom Ä‘á»§ 50 lÆ°á»£ng báº¡c rá»“i hÃ£y quay láº¡i há»c nghá»‡ nhÃ©.", 0)
 end;	
 end;
 
 function no()
-Say("ÎäÊ¦£ºÃ»ÓĞÃûÊ¦Ö¸µã£¬ÓÌÈçÏ¹×ÓÃşÃÅ£¬ÊÂ±¶¹¦°ë£¬ÓĞ¿ÉÄÜÒ»±²×Ó¶¼ÎŞ·¨¿úµÃÎäÑ§Õæ¾³¡£", 0);
+Say("VÃµ SÆ°: KhÃ´ng cÃ³ danh sÆ° chá»‰ Ä‘iá»ƒm thÃ¬ nhÆ° káº» mÃ¹ mÃ² cá»­a, tá»‘n cÃ´ng vÃ´ Ã­ch, e ráº±ng cáº£ Ä‘á»i cÅ©ng khÃ³ lÄ©nh ngá»™ Ä‘Æ°á»£c chÃ¢n cáº£nh vÃµ há»c.", 0);
 end;
