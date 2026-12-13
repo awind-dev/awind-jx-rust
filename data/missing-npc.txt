@@ -1,1 +1,5 @@
+\spr\npcres\enemy\enemy044\enemy044_at.spr
 \spr\npcres\enemy\enemy170\enemy170_wlk.spr
+\spr\npcres\enemy\enemy170\enemy170_bat.spr
+\spr\npcres\enemy\enemy170\enemy170_die.spr
+\spr\npcres\enemy\enemy170\enemy170_at.spr
