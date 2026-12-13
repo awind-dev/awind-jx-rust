@@ -1,0 +1,12 @@
+\spr\npcres\man\MA_SH_019_ST01.spr
+\spr\npcres\man\MA_SH_019_ST02.spr
+\spr\npcres\man\MA_SH_019_WK01.spr
+\spr\npcres\man\MA_SH_019_RN01.spr
+\spr\npcres\woman\FM_HR_019_ST01.spr
+\spr\npcres\woman\FM_HR_019_ST02.spr
+\spr\npcres\woman\FM_HR_019_WK01.spr
+\spr\npcres\woman\FM_HR_019_RN01.spr
+\spr\npcres\woman\FM_SH_019_ST01.spr
+\spr\npcres\woman\FM_SH_019_ST02.spr
+\spr\npcres\woman\FM_SH_019_WK01.spr
+\spr\npcres\woman\FM_SH_019_RN01.spr
