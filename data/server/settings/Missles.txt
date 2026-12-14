@@ -151,3 +151,19 @@ MissleId	MissleName	MoveKind	FollowKind	ColFollowTarget	MissleHeight	CollidRange
 372	missle_372	0	0	0	10	2	1	2	10	20	1	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0				\spr\skill\1502\kl\kl_150_jiankun_fu.spr	20,1,1																				255	219	99	90
 408	missle_408	0	0	0	2	5	0	5	0	1	0	0	0	0	0	0	0	0	1	1	1	0	0	0	0	0	0																									255	255	255	90
 442	missle_442	0	0	1	18	4	0	4	10	12	1	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0				\spr\skill\kl\雷动九天.spr	6,1,2					\spr\skill\昆仑\Bz_dian3_爆炸.spr	8,1,1														255	255	239	90
+110	missle_110	1	0	1	10	1	0	1	0	4	32	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0				\spr\skill\武当\wd_04_玄一无象.spr	8,1,1					\spr\skill\武当\Bz_dian1_爆炸.spr	8,1,1	\sound\skill\刀剑刺中声.wav										\spr\skill\武当\wd_04_玄一无象.spr	8,1,1		181	203	255	0
+111	missle_111	0	0	1	10	1	0	1	10	16	1	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0				\spr\skill\翠烟\mag_cy_11_补血术.spr	20,1,1	\sound\skill\治疗术.wav																			189	134	82	90
+114	missle_114	0	0	0	18	3	1	3	0	2	1	0	0	0	0	0	0	0	0	1	0	1	1	0	0	0	0							\spr\skill\丐帮\mag_gb_07_金乌映雪.spr	20,1,1																	255	219	99	90
+127	missle_127	0	0	1	15	2	1	2	13	540	0	0	0	1	1	1	30	0	0	1	0	0	0	0	0	0	0				\spr\skill\唐门\tm_08_陷井.spr	1080,1,1																				255	255	231	90
+151	missle_151	100	0	1	10	1	0	1	0	32	30	0	0	1	0	0	0	0	1	0	1	0	0	0	0	0	0				\spr\skill\tm\忍者镖.spr	15,1,1	\sound\skill\sound_k040.wav				\spr\skill\tm\忍者镖.spr	15,1,1	\sound\skill\sound_k040.wav													239	231	189	90
+153	missle_153	0	0	1	15	2	1	2	13	540	0	0	0	1	1	1	30	0	0	1	0	0	0	0	0	0	0				\spr\skill\tm\xj_穿心刺.spr	1080,1,1																				255	255	231	90
+155	missle_155	0	0	1	15	2	1	2	13	540	0	0	0	1	1	1	30	0	0	1	0	0	0	0	0	0	0				\spr\skill\tm\xj_寒冰刺.spr	1080,1,1																				255	255	231	90
+157	missle_157	0	0	1	15	2	1	2	13	540	0	0	0	1	1	1	30	0	0	1	0	0	0	0	0	0	0				\spr\skill\tm\xj_地焰火.01.spr	1080,1,1																				255	255	231	90
+159	missle_159	0	0	1	15	2	1	2	13	540	0	0	0	1	1	1	30	0	0	1	0	0	0	0	0	0	0				\spr\skill\tm\xj_雷击术.spr	1080,1,1																				255	255	231	90
+190	missle_190	3	0	1	10	3	1	3	0	24	20	0	0	1	0	0	0	0	1	0	1	0	0	1	0	64	0				\spr\skill\五毒教\wdu_02_大手印.spr	10,1,1	\sound\skill\幽冥骷髅.wav				\spr\skill\五毒教\bz_du2_爆炸.spr	6,1,1	\sound\skill\普通爆炸.wav													140	207	156	90
+191	missle_191	1	0	1	10	1	0	1	0	16	32	0	0	1	0	0	0	0	1	1	0	0	0	1	1	0	0				\spr\skill\em\em_风霜碎影_平飞.spr	96,16,1	\sound\skill\不灭不绝.wav				\spr\skill\峨嵋\mag_em_bin4_爆炸效果.spr	6,1,1	\sound\skill\刀剑刺中声.wav													156	211	255	90
+272	missle_272	1	0	1	10	1	0	1	0	16	30	0	0	1	0	0	0	0	1	1	1	0	0	0	0	0	0				\spr\skill\唐门\tm_10_火地雷.spr	160,16,1	\sound\skill\怒雷指.wav				\spr\skill\天忍\mag_bz_huo3_爆炸效果.spr	18,1,2	\sound\skill\sound_k040.wav													239	231	189	90
+281	missle_281	0	0	1	10	1	0	1	5401	5400	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0				\spr\skill\others\恭喜发财1.spr	30,1,2																				156	211	255	90
+374	missle_374	7	0	1	10	3	1	3	0	60	16	10240	5120	1	0	0	0	0	1	1	1	0	1	0	0	0	0				\spr\skill\唐门\tm_03_霹雳弹.spr	10,1,1	\sound\skill\霹雳弹.wav				\spr\skill\天忍\mag_bz_huo1_爆炸效果.spr	6,1,2														132	125	107	90
+375	missle_375	0	0	1	15	3	1	3	19	19	0	0	0	1	0	0	0	0	0	0	0	0	1	0	0	0	0				\spr\skill\1502\em\em_150_fue_zd.spr	10,1,1	\sound\skill\浮云散雪.wav																			255	255	231	90
+407	missle_407	0	0	0	20	3	1	3	6	27	0	0	0	0	1	1	60	0	0	0	0	0	0	0	0	0	0				\spr\skill\tm\bz_紫色陷阱.spr	27,1,1	\sound\skill\霹雳弹.wav	\spr\skill\tm\bz_紫色陷阱.spr	27,1,1				\sound\skill\sound_k038.wav													239	146	82	90
