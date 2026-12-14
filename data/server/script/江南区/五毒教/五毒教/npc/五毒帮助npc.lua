@@ -4,7 +4,7 @@
 function main(sel)
 	UTask_wu = GetTask(10)
 	player_faction = GetFaction()
-	if (player_faction == "shaolin") then		-- 本门弟子
+	if (player_faction == "wudu") then		-- 本门弟子
 		RestoreLife()		-- 本门免费治疗
 		RestoreMana()
 		RestoreStamina()
@@ -57,7 +57,7 @@ function M03()
 end
 
 function M04()
-	Say("Mặc Thù Hương Chủ Tang Chu",2,"Tìm hiểu những vấn đề khác/main","Không hỏi nữa!/nothing")
+	Say("Mặc Thù Hương Chủ Tang Châu      Vị trí: Mặc Thù Trại      Tọa độ cửa vào: 478/999 (187/195)<enter>Phụ trách nhiệm vụ môn phái cấp 10 của bổn giáo.",2,"Tìm hiểu những vấn đề khác/main","Không hỏi nữa!/nothing")
 end
 
 function M05()
