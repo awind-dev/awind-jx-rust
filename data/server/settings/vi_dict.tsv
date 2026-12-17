@@ -1,4 +1,4 @@
-skill	id:1	Công kích vật lý
+﻿skill	id:1	Công kích vật lý
 skill	id:10	Kim Cang Phục Ma
 skill	id:100	Hộ Thể Hàn Băng
 skill	id:101	Trị liệu thuật
@@ -2330,3 +2330,10 @@ npc	黑马	Hắc Mã
 npc	龚老太	Cung Lão Thái
 npc	龚阿牛	Cung A Ngưu
 npc	衙门差役	Nha Dịch
+npc	白莹莹	Bạch Doanh Doanh
+npc	毒仙子白莹莹	Độc Tiên Tử Bạch Doanh Doanh
+npc	罗宵七鬼	La Tiêu Thất Quỷ
+npc	战斗_wul20_罗宵七鬼	La Tiêu Thất Quỷ
+map	179	La Tiêu Sơn
+map	id:179	La Tiêu Sơn
+map	罗宵山	La Tiêu Sơn
