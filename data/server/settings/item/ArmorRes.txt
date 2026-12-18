@@ -1,6 +1,6 @@
-¿ø¼×±àºÅ	²¿¼ş±àºÅ	ËµÃ÷
-1	20	Sè hiÖu kh«i gi¸p c¨n cø vµo trŞ sè armor cña trang bŞ 
-2	2	Sè hiÖu trang bŞ cÇn theo ®óng thø tù trong file gèc, phİa tr­íc sè hiÖu th­êng cã thªm sè 1.Tèi ®a lµ 22.
+ï»¿ç›”ç”²ç¼–å·	éƒ¨ä»¶ç¼–å·	è¯´æ˜
+1	20	Sï¿½ hiè¬š khç¦ giç« câ•ª cï¿½ vç¥‡ trï¿½ sï¿½ armor cé¦» trang bï¿½ 
+2	2	Sï¿½ hiè¬š trang bï¿½ cè• theo î‡Šng thï¿½ tï¿½ trong file gé‘“, phè¼† trî…¦c sï¿½ hiè¬š thî…£ng cï¿½ thçŒ° sï¿½ 1.Té‘™ ç”¢ lï¿½ 22.
 3	2	
 4	2	
 5	2	
