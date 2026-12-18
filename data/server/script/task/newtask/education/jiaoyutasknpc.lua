@@ -179,7 +179,7 @@ Uworld1000 = nt_getTask(1000)
 end
 
 function Uworld1000_tianhuanglongqi()
-	Describe("<link=image:\\spr\\Ui3\\新任务系统\\任务图标\\tianhuanglongqi_01.spr>Thi猲 Ho祅g Long Kh�<link>",1,"Kết thúc/Uworld1000_high7")
+	Describe("<link=image:\\spr\\Ui3\\新任务系统\\任务图标\\tianhuanglongqi_01.spr>Thiên Hoàng Long Khí<link>",1,"Kết thúc/Uworld1000_high7")
 end
 
 function Uworld1000_high7()

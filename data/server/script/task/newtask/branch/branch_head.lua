@@ -35,7 +35,7 @@ DescLink_LiuYunGu = "<#><link=image[0,13]:\\spr\\npcres\\enemy\\enemy045\\enemy0
 DescLink_JiuGui = "<#><link=image[0,13]:\\spr\\npcres\\passerby\\passerby092\\passerby092_pst.spr>Tửu quỷ<link>"
 
 DescLink_SongJinProblem="<#><link=image:\\spr\\ui3\\新任务系统\\任务图标\\songjin011201.spr>V蕁  T鑞g Kim i chi課 <enter><link>"
-DescLink_GeDaMenPaiSkills="<#><link=image:\\spr\\ui3\\新任务系统\\任务图标\\menpai011202.spr>Gi韎 thi謚 V� ngh� m玭 ph竔 <enter><link>"
+DescLink_GeDaMenPaiSkills="<#><link=image:\\spr\\ui3\\新任务系统\\任务图标\\menpai011202.spr>Giới thiệu Võ nghệ môn phái <enter><link>"
 
 --------------------------------------------教育任务-----------------------------------------------------
 DescLink_WuShi ="<#><link=image[0,13]:\\spr\\npcres\\passerby\\passerby097\\passerby097_pst.spr>Võ sư<link>"

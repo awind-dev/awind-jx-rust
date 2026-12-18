@@ -8,9 +8,9 @@ Include("\\script\\global\\station.lua")
 
 function main(sel)
 	--if (GetLevel() >= 5) then		--等级达到五级
-	--	Say("Ta c� bi謙 hi謚 l� 'L穘g L� B筩h �i襲', ba �阨 �襲 s鑞g d鵤 v祇 s玭g n�韈! Kh緋 Ba L╪g huy謓 n祔 kh玭g c� ai l� �鑙 th�! Kh竎h quan mu鑞 甶 �﹗!", 2, "Ng錳 thuy襫/WharfFun", "Kh玭g ng錳/OnCancel")
+	--	Say("Ta có bí kíp là 'Lăng Ba Vi Bộ', ba ngày là sống được trên sông nước! Khắp Ba Lăng huyện này không có ai là đối thủ! Khách quan muốn đi đâu nào!", 2, "Ngồi thuyền/WharfFun", "Không ngồi/OnCancel")
 	--else		
-	--	Talk(1,"","B猲 ngo礽 lo筺 l筩, xem ng�琲 tr鉯 g� kh玭g ch苩! Ra ngo礽 th玭 ta e kh玭g gi� ��頲 m筺g �﹗!")
+	--	Talk(1,"","Bần đạo lo lắng lắm, xem sắc mặt ngươi không ổn! Ra ngoài thì ta e không giữ được mạng đâu!")
 	--end
 end;
 
