@@ -67,11 +67,24 @@ local function normalize_faction(raw)
 	return FACTION_ALIAS_TO_ID[raw] or raw
 end
 
+function jx_sect_uworld1000_done()
+	SetTask(1000, 260)
+	SyncTaskValue(1000)
+	Msg2Player("Đệ tử tiếp dẫn môn phái bảo bạn đã là đệ tử của môn phái, có thể trực tiếp đi gặp Long Ngũ nói chuyện.")
+end
+
 function jx_sect_talk(sect)
 	local fac = normalize_faction(GetFaction())
 	local sect_key = normalize_faction(sect.id)
 	if fac ~= "" then
 		if fac == sect_key then
+			local u1000 = GetTask(1000)
+			if u1000 == 240 or u1000 == 250 then
+				SetTask(1000, 250)
+				SyncTaskValue(1000)
+				Talk(1, "jx_sect_uworld1000_done", sect.speaker .. ": Ngươi đã là đệ tử của bổn phái, không cần đi nữa, có thể trực tiếp gặp Long Ngũ nói chuyện.")
+				return
+			end
 			Say(
 				sect.speaker .. ": Đồng môn " .. sect.name .. ", ngươi có muốn ta đưa về Tổng đàn sư môn làm nhiệm vụ môn phái không?",
 				2,
@@ -164,6 +177,11 @@ function jx_sect_go(sect)
 	SetCurCamp(meta.camp)
 	SetRank(meta.rank)
 	SetRevPos(meta.rev[1], meta.rev[2])
+	local u1000 = GetTask(1000)
+	if u1000 == 240 or u1000 == 250 then
+		SetTask(1000, 260)
+		SyncTaskValue(1000)
+	end
 	if GetTask(meta.task) < 10 * 256 then
 		SetTask(meta.task, 10 * 256)
 	end

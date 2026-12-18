@@ -25,6 +25,11 @@ function jx_complete_entry_quest(fac_id)
 	SetCamp(sect.camp)
 	SetCurCamp(sect.camp)
 	SetRank(sect.rank)
+	local u1000 = GetTask(1000)
+	if u1000 == 240 or u1000 == 250 then
+		SetTask(1000, 260)
+		SyncTaskValue(1000)
+	end
 	if sect.rev then
 		SetRevPos(sect.rev[1], sect.rev[2])
 	end
