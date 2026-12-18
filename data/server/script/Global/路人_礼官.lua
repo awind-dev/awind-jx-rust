@@ -1,22 +1,8 @@
-﻿-- Lễ Quan (Nhận lễ phẩm & hỗ trợ tân thủ)
+﻿-- Lễ Quan (bỏ sự kiện VNG)
 
-function main(sel)
-    Say("Lễ Quan: Chào mừng thiếu hiệp đến với Võ Lâm Truyền Kỳ! Tại hạ phụ trách phát thưởng và hỗ trợ võ lâm đồng đạo, xin hỏi cần giúp gì?",
-        3,
-        "Nhận ngân lượng hỗ trợ (+50.000 lượng)/lq_silver",
-        "Nhận kinh nghiệm rèn luyện (+10.000 EXP)/lq_exp",
-        "Cáo từ/OnCancel"
-    )
-end
-
-function lq_silver()
-    Earn(50000)
-    Msg2Player("Lễ Quan tặng bạn 50.000 lượng bạc!")
-end
-
-function lq_exp()
-    AddOwnExp(10000)
-    Msg2Player("Lễ Quan truyền thụ tâm pháp, nhận được 10.000 điểm kinh nghiệm!")
+function main()
+    Say("Lễ Quan: Triều đình mở hội chiêu hiền đãi sĩ, thiếu hiệp hành tẩu giang hồ xin hãy giữ gìn chính đạo!", 1,
+        "Đa tạ Lễ Quan/OnCancel")
 end
 
 function OnCancel()

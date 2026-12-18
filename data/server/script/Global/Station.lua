@@ -113,6 +113,10 @@ function StationCommon(msg)
     NewcomerStationCommon(msg)
 end
 
+function CityStationCommon(msg)
+    NewcomerStationCommon(msg)
+end
+
 function StationFun()
     StationCitiesFun()
 end
