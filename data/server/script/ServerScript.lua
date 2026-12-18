@@ -1,16 +1,16 @@
-Include("\\Script\\GMScript.lua"); 
+ï»¿Include("\\Script\\GMScript.lua"); 
 --WorldNpc();
 --ShowOnline();
 
 --function WorldNpc()
---Msg2Player("Srv:¿ªĞÄ½£ÏÀ ÔÚÏßÈËÊı:"..GetPlayerCount());
+--Msg2Player("Srv:å¼€å¿ƒå‰‘ä¾  åœ¨çº¿äººæ•°:"..GetPlayerCount());
 --	x,y = GetPos();
 --	x=50593;
 --	y=103558;
 --	Msg2Player((x)..","..(y))
---	i=AddNpc("¹À¼ÛÏÈÉú",10,worldindex,x+100,y+100)
+--	i=AddNpc("ä¼°ä»·å…ˆç”Ÿ",10,worldindex,x+100,y+100)
 --	j=AddNpc(17,10,worldindex,x+200,y+200)
---	SetNpcScript(i,"\\script\\Á½ºşÇø\\ĞÂÊÖ¿ÍÕ»\\npc\\ÕÆ¹ñ¶Ô»°.lua")
+--	SetNpcScript(i,"\\script\\ä¸¤æ¹–åŒº\\æ–°æ‰‹å®¢æ ˆ\\npc\\æŒæŸœå¯¹è¯.lua")
 --	Msg2Player(i)
 --	Msg2Player(j) 
 --end 

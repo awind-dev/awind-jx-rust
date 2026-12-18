@@ -1,116 +1,116 @@
-Include("\\script\\npclevelscript\\lib.lua");
+ï»¿Include("\\script\\npclevelscript\\lib.lua");
 
---ÉèÖÃÉúÃü
+--è®¾ç½®ç”Ÿå‘½
 function SetLife(level,param1,param2,param3)
 	return Quadratic(level,param1,param2,param3);
 end;
 
---ÉèÖÃ¾­ÑéÖµ
+--è®¾ç½®ç»éªŒå€¼
 function SetExp(level,param1,param2,param3)
 	return Quadratic(level,param1,param2,param3);
 end;
 
---ÉèÖÃÃüÖĞ
+--è®¾ç½®å‘½ä¸­
 function SetAR(level,param1,param2,param3)
 	return Quadratic(level,param1,param2,param3);
 end;
 
---ÉèÖÃÉÁ±Ü
+--è®¾ç½®é—ªé¿
 function SetDP(level,param1,param2,param3)
 	return Quadratic(level,param1,param2,param3);
 end;
 
---ÉèÖÃ»ù´¡ÆÕÉËÏÂÏŞ
+--è®¾ç½®åŸºç¡€æ™®ä¼¤ä¸‹é™
 function SetMinDamage(level,param1,param2,param3)
 	return Quadratic(level,param1,param2,param3);
 end;
 
---ÉèÖÃ»ù´¡ÆÕÉËÉÏÏŞ
+--è®¾ç½®åŸºç¡€æ™®ä¼¤ä¸Šé™
 function SetMaxDamage(level,param1,param2,param3)
 	return Quadratic(level,param1,param2,param3);
 end;
 
---ÉèÖÃ»ğ·À
+--è®¾ç½®ç«é˜²
 function SetFireResist(level,param1,param2)
 	return Linear(level,param1,param2);
 end;
 
---ÉèÖÃÆÕ·À
+--è®¾ç½®æ™®é˜²
 function SetPhysicsResist(level,param1,param2)
 	return Linear(level,param1,param2);
 end;
 
---ÉèÖÃ±ù·À
+--è®¾ç½®å†°é˜²
 function SetColdResist(level,param1,param2)
 	return Linear(level,param1,param2);
 end;
 
---ÉèÖÃÀ×·À
+--è®¾ç½®é›·é˜²
 function SetLightResist(level,param1,param2)
 	return Linear(level,param1,param2);
 end;
 
---ÉèÖÃ¶¾·À
+--è®¾ç½®æ¯’é˜²
 function SetPoisonResist(level,param1,param2)
 	return Linear(level,param1,param2);
 end;
 
---ÉèÖÃÆÕ¹¥»ùÊı
+--è®¾ç½®æ™®æ”»åŸºæ•°
 function SetPhysicalDamageBase(level,param1,param2)
 	return Linear(level,param1,param2);
 end;
 
---ÉèÖÃ¶¾¹¥»ùÊı
+--è®¾ç½®æ¯’æ”»åŸºæ•°
 function SetPoisonDamageBase(level,param1,param2)
 	return Linear(level,param1,param2);
 end;
 
---ÉèÖÃ±ù¹¥»ùÊı
+--è®¾ç½®å†°æ”»åŸºæ•°
 function SetColdDamageBase(level,param1,param2)
 	return Linear(level,param1,param2);
 end;
 
---ÉèÖÃ»ğ¹¥»ùÊı
+--è®¾ç½®ç«æ”»åŸºæ•°
 function SetFireDamageBase(level,param1,param2)
 	return Linear(level,param1,param2);
 end;
 
---ÉèÖÃÀ×¹¥»ùÊı
+--è®¾ç½®é›·æ”»åŸºæ•°
 function SetLightingDamageBase(level,param1,param2)
 	return Linear(level,param1,param2);
 end;
 
---ÉèÖÃ¼¼ÄÜ1µÈ¼¶
+--è®¾ç½®æŠ€èƒ½1ç­‰çº§
 function SetSkillLevel1(level,param1,param2)
 	return Linear(level,param1,param2);
 end;
 
---ÉèÖÃ¼¼ÄÜ2µÈ¼¶
+--è®¾ç½®æŠ€èƒ½2ç­‰çº§
 function SetSkillLevel2(level,param1,param2)
 	return Linear(level,param1,param2);
 end;
 
---ÉèÖÃ¼¼ÄÜ3µÈ¼¶
+--è®¾ç½®æŠ€èƒ½3ç­‰çº§
 function SetSkillLevel3(level,param1,param2)
 	return Linear(level,param1,param2);
 end;
 
---ÉèÖÃ¼¼ÄÜ4µÈ¼¶
+--è®¾ç½®æŠ€èƒ½4ç­‰çº§
 function SetSkillLevel4(level,param1,param2)
 	return Linear(level,param1,param2);
 end;
 
---ÉèÖÃ¹â»·¼¼ÄÜµÈ¼¶
+--è®¾ç½®å…‰ç¯æŠ€èƒ½ç­‰çº§
 function SetAuraSkillLevel(level,param1,param2)
 	return Linear(level,param1,param2);
 end;
 
---ÉèÖÃ±»¶¯¼¼ÄÜµÈ¼¶
+--è®¾ç½®è¢«åŠ¨æŠ€èƒ½ç­‰çº§
 function SetPasstSkillLevel(level,param1,param2)
 	return Linear(level,param1,param2);
 end;
 
---ÉèÖÃÉúÃü»Ø¸´ÊıÖµ
+--è®¾ç½®ç”Ÿå‘½å›å¤æ•°å€¼
 function SetLifeReplenish(level,param1,param2)
 	return Linear(level,param1,param2);
 end;

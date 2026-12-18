@@ -1,4 +1,4 @@
-function WayPointFun()
+ï»¿function WayPointFun()
 p1 = GetWayPoint(1);
 p2 = GetWayPoint(2);
 p3 = GetWayPoint(3);
@@ -25,7 +25,7 @@ HaveBin[i]= name;
 i = i + 1;
 end;
 
-HaveBin[i] = "ÄÄÀï¶¼²»ÏëÈ¥ÁË/OnCancel";
+HaveBin[i] = "å“ªé‡Œéƒ½ä¸æƒ³å»äº†/OnCancel";
 if (i == 1) then 
 Say(13962 ,0);
 else
@@ -45,12 +45,12 @@ for i = 1, Num do
 WharfId = GetWharf(CurWharf, i);
 if (WharfId ~= 0) then
 	nPrice = GetWharfPrice(CurWharf, WharfId);
-	WharfB[nValidCount] = GetWharfName(WharfId) .. "[" .. nPrice .. "Á½]" .. "/SelWharf";
+	WharfB[nValidCount] = GetWharfName(WharfId) .. "[" .. nPrice .. "ä¸¤]" .. "/SelWharf";
 	nValidCount = nValidCount + 1;
 end;
 end;
 
-WharfB[nValidCount] = "²»×ø/OnCancel";
+WharfB[nValidCount] = "ä¸å/OnCancel";
 
 if (nValidCount == 1) then 
 Say(13964 , 0);
@@ -71,14 +71,14 @@ else
 end;
 
 if (PrePay(nPrice) == 1) then
-Msg2Player("×øºÃÁË£¡ÔÛÃÇ×ß†ª£¡"..GetWharfName(nWharfId))
+Msg2Player("åå¥½äº†ï¼å’±ä»¬èµ°å•°ï¼"..GetWharfName(nWharfId))
 nW , nX, nY = GetWharfPos(nWharfId);
 nResult = NewWorld(nW, nX , nY );
 if (nResult == 2) then
-Msg2Player("·şÎñÆ÷×ª»»ÖĞ...")
+Msg2Player("æœåŠ¡å™¨è½¬æ¢ä¸­...")
 end
 if (nResult == 0) then
-Msg2Player("´«ÈëµãÓĞ´íÎó")
+Msg2Player("ä¼ å…¥ç‚¹æœ‰é”™è¯¯")
 end
 else
 Say(13966 , 0);
@@ -102,12 +102,12 @@ for i = 1, Num do
 StationId = GetStation(i, CurStation);
 if (StationId ~= 0) then
 	nPrice = GetPrice2Station(CurStation, StationId);
-	StationB[nValidCount] = GetStationName(StationId) .. "[" .. nPrice .. "Á½]" .. "/SelStation";
+	StationB[nValidCount] = GetStationName(StationId) .. "[" .. nPrice .. "ä¸¤]" .. "/SelStation";
 	nValidCount = nValidCount + 1;
 end;
 end;
 
-StationB[nValidCount] = "ÄÄÀï¶¼²»ÏëÈ¥ÁË/OnCancel";
+StationB[nValidCount] = "å“ªé‡Œéƒ½ä¸æƒ³å»äº†/OnCancel";
 
 if (nValidCount == 1) then 
 Say(13967 , 0);
@@ -124,12 +124,12 @@ if (PrePay(nPrice) == 1) then
 
 nW , nX, nY = GetStationPos(nStation);
 nResult = NewWorld(nW, nX , nY );
-Msg2Player("×øºÃÁË£¡ÔÛÃÇ×ß†ª£¡"..GetStationName(nStation))
+Msg2Player("åå¥½äº†ï¼å’±ä»¬èµ°å•°ï¼"..GetStationName(nStation))
 if (nResult == 2) then
---Msg2Player("·şÎñÆ÷×ª»»ÖĞ...")
+--Msg2Player("æœåŠ¡å™¨è½¬æ¢ä¸­...")
 end
 if (nResult == 0) then
-Msg2Player("´«ÈëµãÓĞ´íÎó")
+Msg2Player("ä¼ å…¥ç‚¹æœ‰é”™è¯¯")
 end
 else
 Say(13969 , 0);
@@ -149,10 +149,10 @@ nResult = NewWorld(nW, nX, nY)
 SetFightState(nFightState)
 --Msg2Player("Goto"..GetWayPointName(nWayPoint)..nW..nX..nY);
 if (nResult == 2) then
---Msg2Player("·şÎñÆ÷×ª»»ÖĞ...")
+--Msg2Player("æœåŠ¡å™¨è½¬æ¢ä¸­...")
 end
 if (nResult == 0) then
---Msg2Player("´«ÈëµãÓĞ´íÎó.")
+--Msg2Player("ä¼ å…¥ç‚¹æœ‰é”™è¯¯.")
 end
 end;
 end;

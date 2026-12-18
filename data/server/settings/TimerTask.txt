@@ -1,13 +1,13 @@
-TASK	SCRIPT
-1	\script\Á½ºşÇø\°ÍÁêÏØ\npc\tw_ontime.lua
-2	\script\ÖĞÔ­ÄÏÇø\Îäµ±ÅÉ\Ê®·½µî\npc\wd_ontime.lua
+ï»¿TASK	SCRIPT
+1	\script\ä¸¤æ¹–åŒº\å·´é™µå¿\npc\tw_ontime.lua
+2	\script\ä¸­åŸå—åŒº\æ­¦å½“æ´¾\åæ–¹æ®¿\npc\wd_ontime.lua
 3	\script\missions\pktimer1.lua
-4	\script\missions\ËÎ½ğÕ½³¡pkÕ½\ËÎ½ğÕ½³¡ÏûÏ¢´¥·¢Æ÷.lua
-5	\script\missions\ËÎ½ğÕ½³¡pkÕ½\Èü³Ì×ÜÊ±¼ä´¥·¢Æ÷.lua
-6	\script\ÖĞÔ­ÄÏÇø\µ¾Ïã´å\npc\µ¾Ïã´å_ºÏÒ©¼ÇÊ±Æ÷.lua
-7	\script\½­ÄÏÇø\ÁúÈª´å\npc\ĞŞµ¶ÈÎÎñ¼ÇÊ±Æ÷.lua
-8	\script\Î÷ÄÏÄÏÇø\´äÑÌÃÅ\ÊØÓñÌü\npc\cy20_ontimer.lua
-9	\script\global\Ï´pk¼ÆÊ±Æ÷.lua
+4	\script\missions\å®‹é‡‘æˆ˜åœºpkæˆ˜\å®‹é‡‘æˆ˜åœºæ¶ˆæ¯è§¦å‘å™¨.lua
+5	\script\missions\å®‹é‡‘æˆ˜åœºpkæˆ˜\èµ›ç¨‹æ€»æ—¶é—´è§¦å‘å™¨.lua
+6	\script\ä¸­åŸå—åŒº\ç¨»é¦™æ‘\npc\ç¨»é¦™æ‘_åˆè¯è®°æ—¶å™¨.lua
+7	\script\æ±Ÿå—åŒº\é¾™æ³‰æ‘\npc\ä¿®åˆ€ä»»åŠ¡è®°æ—¶å™¨.lua
+8	\script\è¥¿å—å—åŒº\ç¿ çƒŸé—¨\å®ˆç‰å…\npc\cy20_ontimer.lua
+9	\script\global\æ´—pkè®¡æ—¶å™¨.lua
 10	\script\missions\bw\bwtimer.lua
 11	\script\missions\bw\bwtotaltimer.lua
 12	\script\missions\citywar_city\timer.lua

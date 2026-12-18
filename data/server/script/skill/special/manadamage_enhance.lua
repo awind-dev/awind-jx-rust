@@ -1,12 +1,12 @@
--- Ôö¼ÓÄÚ¹¦ÉËº¦µÄ¼¼ÄÜ¼¶±ğ¹«Ê½
--- ÄÚ¹¦ÉËº¦Ôö¼Ó£¨°Ù·Ö±È£©¹«Ê½£ºÖğ¼¶µİÔö10%ÄÚ¹¦ÉËº¦
--- ÄÚ¹¦ÉËº¦Ôö¼Ó£¨ÊıÖµ£©¹«Ê½£ºÖğ¼¶µİÔö10µãÄÚ¹¦ÉËº¦
+ï»¿-- å¢åŠ å†…åŠŸä¼¤å®³çš„æŠ€èƒ½çº§åˆ«å…¬å¼
+-- å†…åŠŸä¼¤å®³å¢åŠ ï¼ˆç™¾åˆ†æ¯”ï¼‰å…¬å¼ï¼šé€çº§é€’å¢10%å†…åŠŸä¼¤å®³
+-- å†…åŠŸä¼¤å®³å¢åŠ ï¼ˆæ•°å€¼ï¼‰å…¬å¼ï¼šé€çº§é€’å¢10ç‚¹å†…åŠŸä¼¤å®³
 
 Include("\\script\\skill\\param2string.lua")
 
-DEFAULT_ENHANCE_TIME = 10 * 60 * 18;	-- Ä¬ÈÏÄÚ¹¦ÉËº¦Ôö¼Ó×´Ì¬Î¬³ÖÊ±¼ä£¨10·ÖÖÓ£©£¬¿É¸ù¾İ¾ßÌåÊ¹ÓÃĞèÒªÔÚµ÷ÓÃAddSkillStateÊ±Ö¸¶¨Ê±¼ä
-PERCENT_ENHANCE_PER_LEVEL = 10;			-- Ò»¼¶¼¼ÄÜ¶ÔÓ¦µÄÄÚ¹¦ÉËº¦Ìá¸ßµÄ°Ù·Ö±È
-VALUE_ENHANCE_PER_LEVEL = 10;			-- Ò»¼¶¼¼ÄÜ¶ÔÓ¦µÄÄÚ¹¦ÉËº¦Ìá¸ßµÄÊıÖµ
+DEFAULT_ENHANCE_TIME = 10 * 60 * 18;	-- é»˜è®¤å†…åŠŸä¼¤å®³å¢åŠ çŠ¶æ€ç»´æŒæ—¶é—´ï¼ˆ10åˆ†é’Ÿï¼‰ï¼Œå¯æ ¹æ®å…·ä½“ä½¿ç”¨éœ€è¦åœ¨è°ƒç”¨AddSkillStateæ—¶æŒ‡å®šæ—¶é—´
+PERCENT_ENHANCE_PER_LEVEL = 10;			-- ä¸€çº§æŠ€èƒ½å¯¹åº”çš„å†…åŠŸä¼¤å®³æé«˜çš„ç™¾åˆ†æ¯”
+VALUE_ENHANCE_PER_LEVEL = 10;			-- ä¸€çº§æŠ€èƒ½å¯¹åº”çš„å†…åŠŸä¼¤å®³æé«˜çš„æ•°å€¼
 
 function GetSkillLevelData(levelname, data, level)
 	if (levelname == "addphysicsmagic_p" or levelname == "addpoisonmagic_p" or levelname == "addcoldmagic_p" or levelname == "addfiremagic_p" or levelname == "addlightingmagic_p") then
@@ -19,13 +19,13 @@ function GetSkillLevelData(levelname, data, level)
 	return strNull
 end
 
--- ÄÚ¹¦ÉËº¦Ôö¼Ó£¨°Ù·Ö±È£©¹«Ê½
+-- å†…åŠŸä¼¤å®³å¢åŠ ï¼ˆç™¾åˆ†æ¯”ï¼‰å…¬å¼
 function GetStatusEnhance_P(level)
 	local enhance_percent = PERCENT_ENHANCE_PER_LEVEL * level;
 	return Param2String(enhance_percent, DEFAULT_ENHANCE_TIME, 0);
 end
 
--- ÄÚ¹¦ÉËº¦Ôö¼Ó£¨ÊıÖµ£©¹«Ê½
+-- å†…åŠŸä¼¤å®³å¢åŠ ï¼ˆæ•°å€¼ï¼‰å…¬å¼
 function GetStatusEnhance_V(level)
 	local enhance_value = VALUE_ENHANCE_PER_LEVEL * level;
 	return Param2String(enhance_value, DEFAULT_ENHANCE_TIME, 0);

@@ -1,4 +1,4 @@
---description: Á½ºşÇø ÎäÁêÉ½ ÌìÍõ°ïÈëÃÅÈÎÎñ ÁéÖ¥
+ï»¿--description: ä¸¤æ¹–åŒº æ­¦é™µå±± å¤©ç‹å¸®å…¥é—¨ä»»åŠ¡ çµèŠ
 --author: yuanlan	
 --date: 2003/5/26
 
@@ -9,8 +9,8 @@ function main()
 
 --if (UTask_tw == 4) then 
 	SetPropState()
-	AddEventItem("ÁéÖ¥")
-	Msg2Player("ÕÒµ½ÁéÖ¥¡£")
+	AddEventItem("çµèŠ")
+	Msg2Player("æ‰¾åˆ°çµèŠã€‚")
 --end
 
 end;

@@ -1,56 +1,56 @@
---Î÷±±ÄÏÇø ·ïÏè¸® ÑÃÃÅ²îÒÛ¶Ô»°
+ï»¿--è¥¿åŒ—å—åŒº å‡¤ç¿”åºœ è¡™é—¨å·®å½¹å¯¹è¯
 --function main(sel)
---Say("ÑÃÃÅ²îÒÛ£ºÑÃÃÅÖØµØ£¬Ã»ÊÂ¶ù²»ÒªÔÚÕâ¶ùÏ¹×ªÓÆ£¡", 0)
+--Say("è¡™é—¨å·®å½¹ï¼šè¡™é—¨é‡åœ°ï¼Œæ²¡äº‹å„¿ä¸è¦åœ¨è¿™å„¿çè½¬æ‚ ï¼", 0)
 --end;
 
---Í¨¼©ÏµÍ³×¨ÓÃÑùÀı½Å±¾(BlackBay.2003.12.30)
+--é€šç¼‰ç³»ç»Ÿä¸“ç”¨æ ·ä¾‹è„šæœ¬(BlackBay.2003.12.30)
 FESTIVAL06_NPCNAME = "<color=yellow>:<color>";
 
-Include([[\script\global\Â·ÈË_ÑÃÃÅÎÀ±ø.lua]]);
+Include([[\script\global\è·¯äºº_è¡™é—¨å«å…µ.lua]]);
 
 function main(sel)
     gsoldier_entance();
 end;
 
 function main_former()
-	--ÏÂÃæÕâ¸öÖ¸ÁîÏòÏµÍ³Ñ¯ÎÊµ±Ç°PlayerµÄÍ¨¼©Ïà¹Ø×´Ì¬ĞÅÏ¢
-	--²éÑ¯µÄ½á¹û·µ»ØÒÔºó£¬ÏµÍ³»Øµ÷²ÎÊıÖĞÖ¸¶¨µÄº¯ÊıÃû
+	--ä¸‹é¢è¿™ä¸ªæŒ‡ä»¤å‘ç³»ç»Ÿè¯¢é—®å½“å‰Playerçš„é€šç¼‰ç›¸å…³çŠ¶æ€ä¿¡æ¯
+	--æŸ¥è¯¢çš„ç»“æœè¿”å›ä»¥åï¼Œç³»ç»Ÿå›è°ƒå‚æ•°ä¸­æŒ‡å®šçš„å‡½æ•°å
 	--AskRelayForKillerStatus("KillerCallBack")
-	Say("§i! §i! §i! §õng cã ®i qua ®i l¹i n¬i ®©y! ë®©y lµ träng ®Şa", 0)
+	Say("Äi! Äi! Äi! Äá»«ng cÃ³ Ä‘i qua Ä‘i láº¡i nÆ¡i Ä‘Ã¢y! á»ŸÄ‘Ã¢y lÃ  trá»ng Ä‘á»‹a", 0)
 end;
 
---ÏÂÃæÕâ¸öº¯ÊıÊÇ²éÑ¯½á¹ûµÄ»Øµ÷º¯Êı£¬²ÎÊı¸öÊıºÍË³Ğò²»ÔÊĞí¸Ä±ä
+--ä¸‹é¢è¿™ä¸ªå‡½æ•°æ˜¯æŸ¥è¯¢ç»“æœçš„å›è°ƒå‡½æ•°ï¼Œå‚æ•°ä¸ªæ•°å’Œé¡ºåºä¸å…è®¸æ”¹å˜
 function KillerCallBack(RewardMoney, RewardTaskID, CancelMoney, CancelTaskID, OwnCount, MyTaskCount)
 	if (RewardMoney > 0) then
-		--ÏÂÃæÕâ¸öº¯ÊıÍ¨ÖªÏµÍ³Íæ¼ÒÒÑ¾­ÁìÈ¡ÁËÉÍ½ğ£¬×¢ÒâµÚÒ»¸ö²ÎÊı0±íÊ¾ÁìÉÍ½ğ£¬µÚ¶ş¸ö²ÎÊı±íÊ¾ÎªÄÄ¸öÈÎÎñÁìÉÍ½ğ
+		--ä¸‹é¢è¿™ä¸ªå‡½æ•°é€šçŸ¥ç³»ç»Ÿç©å®¶å·²ç»é¢†å–äº†èµé‡‘ï¼Œæ³¨æ„ç¬¬ä¸€ä¸ªå‚æ•°0è¡¨ç¤ºé¢†èµé‡‘ï¼Œç¬¬äºŒä¸ªå‚æ•°è¡¨ç¤ºä¸ºå“ªä¸ªä»»åŠ¡é¢†èµé‡‘
 		GetTaskMoney(0, RewardTaskID)
 		Earn(RewardMoney)
 	elseif (CancelMoney > 0) then
-		--ÏÂÃæÕâ¸öº¯ÊıÍ¨ÖªÏµÍ³Íæ¼ÒÒÑ¾­ÁìÈ¡ÁËÍË»ØµÄ±êµÄ½ğ£¬×¢ÒâµÚÒ»¸ö²ÎÊı1±íÊ¾ÁìÍË½ğ£¬µÚ¶ş¸ö²ÎÊı±íÊ¾ÎªÄÄ¸öÈÎÎñÁìÍË½ğ
+		--ä¸‹é¢è¿™ä¸ªå‡½æ•°é€šçŸ¥ç³»ç»Ÿç©å®¶å·²ç»é¢†å–äº†é€€å›çš„æ ‡çš„é‡‘ï¼Œæ³¨æ„ç¬¬ä¸€ä¸ªå‚æ•°1è¡¨ç¤ºé¢†é€€é‡‘ï¼Œç¬¬äºŒä¸ªå‚æ•°è¡¨ç¤ºä¸ºå“ªä¸ªä»»åŠ¡é¢†é€€é‡‘
 		GetTaskMoney(1, CancelTaskID)
 		Earn(CancelMoney)
 	elseif (OwnCount + MyTaskCount > 0) then
-		Say("Ng­¬i ¨n gan hïm mËt gÊu råi h¶? Téi lµm n¸o ®éng nha m«n ng­¬i g¸nh næi kh«ng?", 4, "ThiÕt lËp nhiÖm vô truy n· /CreateTask", "TiÕp nhËn nhiÖm vô truy n· /QueryTask", "Xem l¹i nhiÖm vô cña m×nh /ModifyTask", "Kh«ng lµm g× c¶ /DoNothing")
+		Say("NgÆ°Æ¡i Äƒn gan hÃ¹m máº­t gáº¥u rá»“i háº£? Tá»™i lÃ m nÃ¡o Ä‘á»™ng nha mÃ´n ngÆ°Æ¡i gÃ¡nh ná»•i khÃ´ng?", 4, "Thiáº¿t láº­p nhiá»‡m vá»¥ truy nÃ£ /CreateTask", "Tiáº¿p nháº­n nhiá»‡m vá»¥ truy nÃ£ /QueryTask", "Xem láº¡i nhiá»‡m vá»¥ cá»§a mÃ¬nh /ModifyTask", "KhÃ´ng lÃ m gÃ¬ cáº£ /DoNothing")
 	else
-		Say("Ng­¬i ¨n gan hïm mËt gÊu råi h¶? Téi lµm n¸o ®éng nha m«n ng­¬i g¸nh næi kh«ng?", 3, "ThiÕt lËp nhiÖm vô truy n· /CreateTask", "TiÕp nhËn nhiÖm vô truy n· /QueryTask", "Kh«ng lµm g× c¶ /DoNothing")
+		Say("NgÆ°Æ¡i Äƒn gan hÃ¹m máº­t gáº¥u rá»“i háº£? Tá»™i lÃ m nÃ¡o Ä‘á»™ng nha mÃ´n ngÆ°Æ¡i gÃ¡nh ná»•i khÃ´ng?", 3, "Thiáº¿t láº­p nhiá»‡m vá»¥ truy nÃ£ /CreateTask", "Tiáº¿p nháº­n nhiá»‡m vá»¥ truy nÃ£ /QueryTask", "KhÃ´ng lÃ m gÃ¬ cáº£ /DoNothing")
 	end
 end;
 
 function CreateTask()
-	--ÏÂÃæÕâ¸öº¯ÊıÍ¨Öª¿Í»§¶Ë´ò¿ª´´½¨ÈÎÎñµÄ½çÃæ
+	--ä¸‹é¢è¿™ä¸ªå‡½æ•°é€šçŸ¥å®¢æˆ·ç«¯æ‰“å¼€åˆ›å»ºä»»åŠ¡çš„ç•Œé¢
 	OpenCreateTask()
 end;
 
 function QueryTask()
-	--ÏÂÃæÕâ¸öº¯Êı½«ËùÓĞÄÜÁìÈ¡µÄÈÎÎñ´«ËÍ¸øÍæ¼Ò¿Í»§¶Ë
+	--ä¸‹é¢è¿™ä¸ªå‡½æ•°å°†æ‰€æœ‰èƒ½é¢†å–çš„ä»»åŠ¡ä¼ é€ç»™ç©å®¶å®¢æˆ·ç«¯
 	OpenAllTask()
 end;
 
 function ModifyTask()
-	--ÏÂÃæÕâ¸öº¯Êı½«ËùÒÑÁìÈ¡µÄÈÎÎñÒÔ¼°ÒÑ´´½¨µÄÈÎÎñ´«ËÍ¸øÍæ¼Ò¿Í»§¶Ë
+	--ä¸‹é¢è¿™ä¸ªå‡½æ•°å°†æ‰€å·²é¢†å–çš„ä»»åŠ¡ä»¥åŠå·²åˆ›å»ºçš„ä»»åŠ¡ä¼ é€ç»™ç©å®¶å®¢æˆ·ç«¯
 	OpenOwnTask()
 end;
 
 function DoNothing()
-	Say("§i! §i! §i! §õng cã ®i qua ®i l¹i n¬i ®©y! ë®©y lµ träng ®Şa", 0)
+	Say("Äi! Äi! Äi! Äá»«ng cÃ³ Ä‘i qua Ä‘i láº¡i nÆ¡i Ä‘Ã¢y! á»ŸÄ‘Ã¢y lÃ  trá»ng Ä‘á»‹a", 0)
 end;

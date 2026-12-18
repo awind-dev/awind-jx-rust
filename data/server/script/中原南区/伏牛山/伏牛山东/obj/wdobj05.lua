@@ -1,4 +1,4 @@
---description: ÖĞÔ­ÄÏÇø ·üÅ£É½¶« Îäµ±ÅÉ³öÊ¦ÈÎÎñºÏ»¶
+ï»¿--description: ä¸­åŸå—åŒº ä¼ç‰›å±±ä¸œ æ­¦å½“æ´¾å‡ºå¸ˆä»»åŠ¡åˆæ¬¢
 --author: yuanlan	
 --date: 2003/5/26
 
@@ -6,8 +6,8 @@
 function main()
 
 SetPropState();
-AddEventItem("ºÏ»¶");
-Msg2Player("²Éµ½ºÏ»¶¡£");
+AddEventItem("åˆæ¬¢");
+Msg2Player("é‡‡åˆ°åˆæ¬¢ã€‚");
 
 end;
 	   	

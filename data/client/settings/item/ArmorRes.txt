@@ -1,6 +1,6 @@
 ﻿盔甲编号	部件编号	说明
-1	20	S� hi謚 kh玦 gi竝 c╪ c� v祇 tr� s� armor c馻 trang b� 
-2	2	S� hi謚 trang b� c莕 theo ng th� t� trong file g鑓, ph輆 trc s� hi謚 thng c� th猰 s� 1.T鑙 產 l� 22.
+1	20	Số hiệu khôi giáp căn cứ vào trị số armor của trang bị 
+2	2	Số hiệu trang bị cần theo đúng thứ tự trong file gốc, phía trước số hiệu thường có thêm số 1.Tối đa là 22.
 3	2	
 4	2	
 5	2	

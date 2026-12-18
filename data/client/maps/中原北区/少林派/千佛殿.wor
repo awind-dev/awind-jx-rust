@@ -1,9 +1,9 @@
-[MAIN]
+锘縖MAIN]
 HaveMap=1
 IsInDoor=1
 brightness=255
 color=255,255,255,255
-event=中原北区
+event=涓師鍖楀尯
 rect=98,98,101,100
 verson=0
 windspeed=0.100000,0.000000,0.000000

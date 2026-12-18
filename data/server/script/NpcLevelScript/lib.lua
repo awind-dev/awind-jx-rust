@@ -1,4 +1,4 @@
---È¡µÃÓÃ|·Ö¸îµÄ²ÎÊıµÄº¯Êı¡£
+ï»¿--å–å¾—ç”¨|åˆ†å‰²çš„å‚æ•°çš„å‡½æ•°ã€‚
 function GetParam(strParam, index)
 	nLastBegin = 1
 	for i=1, index - 1 do
@@ -19,12 +19,12 @@ function GetParam(strParam, index)
 	return str1
 end;
 
---ÏßĞÔº¯Êı£¬È¡Õûy=kx+c
+--çº¿æ€§å‡½æ•°ï¼Œå–æ•´y=kx+c
 function Linear(x,k,c)
 	return floor(k*x+c);
 end;
 
---¶ş´Îº¯Êı£¬È¡Õûy=ax^2+bx+c
+--äºŒæ¬¡å‡½æ•°ï¼Œå–æ•´y=ax^2+bx+c
 function Quadratic(x,a,b,c)
 	return floor(a*x*x+b*x+c);
 end;

@@ -1,5 +1,5 @@
---��ԭ���� ��ţɽ��to�꾩
---Trap ID����ԭ���� 42
+﻿--中原北区 伏牛山西to汴京
+--Trap ID：中原北区 42
 
 function main(sel)
 

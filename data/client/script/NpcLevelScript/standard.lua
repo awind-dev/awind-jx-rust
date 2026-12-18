@@ -1,11 +1,11 @@
---¼ÆËãNPCÊôĞÔ
---¿ÉÒÔ¼ÆËãµÄÊôĞÔ°üÀ¨£º
---Exp¡¢Life¡¢LifeReplenish¡¢AttackRating¡¢Defense¡¢MinDamage¡¢MaxDamage£»
---Level1¡¢Level2¡¢Level3¡¢Level4¡£
+ï»¿--è®¡ç®—NPCå±æ€§
+--å¯ä»¥è®¡ç®—çš„å±æ€§åŒ…æ‹¬ï¼š
+--ExpÄ‚Ã‚LifeÄ‚Ã‚LifeReplenishÄ‚Ã‚AttackRatingÄ‚Ã‚DefenseÄ‚Ã‚MinDamageÄ‚Ã‚MaxDamageÃŠáº±
+--Level1Ä‚Ã‚Level2Ä‚Ã‚Level3Ä‚Ã‚Level4Ä‚ÃŠ
 
 
 
---È¡µÃÓÃ|·Ö¸îµÄ²ÎÊıµÄº¯Êı¡£
+--å–å¾—ç”¨|åˆ†å‰²çš„å‚æ•°çš„å‡½æ•°ã€‚
 
 function GetParam(strParam, index)
 nLastBegin = 1
@@ -26,8 +26,8 @@ end;
 
 
 
---Èë¿ÚÖ÷º¯Êı£¬µÚÒ»¸ö²ÎÊıÎªNPCµÈ¼¶£¬µÈ¶ş¸ö²ÎÊıÎªÊı¾İÀàĞÍ£¬µÚÈı¸ö²ÎÊıÊÇ´«ÈëµÄnpcsÖĞµÄ×Ö·û´®¡£
---±»Ò»¸önpcµ¥¶ÀÓÃµÄ½Å±¾¿ÉÒÔ²»¿¼ÂÇµÚÈı¸ö²ÎÊıµÄÊäÈë¡£
+--å…¥å£ä¸»å‡½æ•°ï¼Œç¬¬ä¸€ä¸ªå‚æ•°ä¸ºNPCç­‰çº§ï¼Œç­‰äºŒä¸ªå‚æ•°ä¸ºæ•°æ®ç±»å‹ï¼Œç¬¬ä¸‰ä¸ªå‚æ•°æ˜¯ä¼ å…¥çš„npcsä¸­çš„å­—ç¬¦ä¸²ã€‚
+--è¢«ä¸€ä¸ªnpcå•ç‹¬ç”¨çš„è„šæœ¬å¯ä»¥ä¸è€ƒè™‘ç¬¬ä¸‰ä¸ªå‚æ•°çš„è¾“å…¥ã€‚
 function GetNpcLevelData(Level, StyleName, ParamStr)
 Param1 = GetParam(ParamStr,1);
 Param2 = GetParam(ParamStr,2);
@@ -36,7 +36,7 @@ result = GetData(Level, Param1, Param2);
 return result;
 end;
 
---¹Ø¼üÊı¾İµÄ¼ÆËãº¯Êı
+--å…³é”®æ•°æ®çš„è®¡ç®—å‡½æ•°
 function GetNpcKeyData(Level, StyleName, Param1, Param2, Param3)
 if (StyleName == "Exp") then
 return GetExp(Level, Param1, Param2);
@@ -66,14 +66,14 @@ result = Param1 * Level * Level + Param2 * Level + Param3;
 return result;
 end;
 
---Í¨ÓÃµÄÏßĞÔ¼ÆËã¹«Ê½¡£
+--é€šç”¨çš„çº¿æ€§è®¡ç®—å…¬å¼ã€‚
 function GetData(Level, Param1, Param2)
 result = Param2 * Level + Param1;
 return floor(result);
 end;
 
---ÒÔÏÂµÄDataPara1±íÊ¾ÏßĞÔº¯Êıy=kx+bÖĞµÄb£¬DataPara2±íÊ¾k¡£
---¾­ÑéÖµ¼ÆËã¹«Ê½
+--ä»¥ä¸‹çš„DataPara1è¡¨ç¤ºçº¿æ€§å‡½æ•°y=kx+bä¸­çš„bï¼ŒDataPara2è¡¨ç¤ºkã€‚
+--ç»éªŒå€¼è®¡ç®—å…¬å¼
 function GetExp(Level, Param1, Param2)
 
 if (Level <= 10) then
@@ -141,7 +141,7 @@ return floor(result);
 end;
 
 
---ÉúÃüÖµ¼ÆËãº¯Êı
+--ç”Ÿå‘½å€¼è®¡ç®—å‡½æ•°
 function GetLife(Level, Param1, Param2)
 
 if (Level <= 10) then
@@ -210,7 +210,7 @@ end;
 
 
 
---ÃüÖĞÂÊ¼ÆËãº¯Êı
+--å‘½ä¸­ç‡è®¡ç®—å‡½æ•°
 function GetAttackRating(Level, Param1, Param2)
 
 if (Level <= 10) then
@@ -279,7 +279,7 @@ end;
 
 
 
---ÉÁ±ÜÂÊ¼ÆËãº¯Êı¡£
+--é—ªé¿ç‡è®¡ç®—å‡½æ•°ã€‚
 function GetDefense(Level, Param1, Param2)
 
 if (Level <= 10) then
@@ -347,7 +347,7 @@ return floor(result);
 end;
 
 
---×îĞ¡ÉËº¦¼ÆËãº¯Êı
+--æœ€å°ä¼¤å®³è®¡ç®—å‡½æ•°
 function GetMinDamage(Level, Param1, Param2)
 
 if (Level <= 10) then
@@ -415,7 +415,7 @@ return floor(result);
 end;
 
 
---×î´óÉËº¦¼ÆËãº¯Êı
+--æœ€å¤§ä¼¤å®³è®¡ç®—å‡½æ•°
 function GetMaxDamage(Level, Param1, Param2)
 
 if (Level <= 10) then

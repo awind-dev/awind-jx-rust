@@ -6,7 +6,7 @@ Include("\\script\\task\\newtask\\education\\jiaoyutasknpc.lua")
 Include("\\script\\task\\newtask\\newtask_head.lua")
 Include("\\script\\global\\紫色及黄金装备铸造.lua")
 Include("\\script\\global\\shenmi_chapman.lua");	--修装备功能
-Include("\\script\\global\\equip_system.lua"); -- T輓h n╪g: Ch� t筼 �� t輒 v� hkmp
+Include("\\script\\global\\equip_system.lua"); -- Tính năng: Chế tạo đồ tím và hkmp
 Include("\\script\\activitysys\\npcdailog.lua")
 Include("\\script\\misc\\eventsys\\type\\npc.lua")
 
@@ -50,7 +50,7 @@ function tiejiang_city(...)
 	--tbDailog:AddOptEntry("V藅 ph萴 kh秏 n筸", jewel_yes);
 	tbDailog:AddOptEntry("Xử lý <trang bị đã bị hỏng>", deal_brokenequip);
 	tbDailog:AddOptEntry("Ta đến nhận nhiệm vụ Sơ nhập", education_tiejiang);	
-	--tbDailog:AddOptEntry("Nh﹏ ti謓 gh� qua th玦", no, {});
+	--tbDailog:AddOptEntry("Nhân tiện ghé qua thôi", no, {});
 	tbDailog:Show()
 end;
 --------固定对话 新手村------
@@ -60,7 +60,7 @@ function tiejiang_village(...)
 		--szDialog,		--铁匠的说话，在各城市铁匠处
 		"Giao dịch/yes",
 		
-		--Change request 04/06/2011, �鉵g ch� t筼 trang b� b筩h kim - Modified by DinhHQ - 20110605
+		--Change request 04/06/2011, Tính năng chế tạo trang bị bạch kim - Modified by DinhHQ - 20110605
 		"Vật phẩm đúc/onFoundry",
 		
 		"Ta đến nhận nhiệm vụ Sơ nhập/tboss",

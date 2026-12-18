@@ -1,4 +1,4 @@
---прткТувс
+О╩©--Е╧╦Х©░Г╡╫Е╜░
 
 function GetSkillLevelData(levelname, data, level)
 	if (levelname == "lucky_v") then

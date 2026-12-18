@@ -1,4 +1,4 @@
---description: ÌìÍõ°ïÇŞ¹¬ Ñîçø
+ï»¿--description: å¤©ç‹å¸®å¯å®« æ¨ç‘›
 --author: yuanlan	
 --date: 2003/4/28
 
@@ -11,8 +11,8 @@ function main()
 
 UTask_tw = GetTask(3);
 
-if (UTask_tw == 60) then twnpc10_UTask_60()  return end;					--³öÊ¦ÈÎÎñ
-if (UTask_tw == 66) then twnpc10_UTask_66()  return end;					--³öÊ¦ÈÎÎñ
+if (UTask_tw == 60) then twnpc10_UTask_60()  return end;					--å‡ºå¸ˆä»»åŠ¡
+if (UTask_tw == 66) then twnpc10_UTask_66()  return end;					--å‡ºå¸ˆä»»åŠ¡
 
 twnpc10_Default()
 

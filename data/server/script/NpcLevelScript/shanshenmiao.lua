@@ -1,14 +1,14 @@
------------------------------------------------
+ï»¿-----------------------------------------------
 --Create by yfeng 2004-05-20
 -----------------------------------------------
 Include("\\script\\npclevelscript\\property.lua")
 -----------------------------------------------
---¸ù¾İ2¸öµã£¬ÇóÏßĞÎº¯Êıf(x)=k*x+b
+--æ ¹æ®2ä¸ªç‚¹ï¼Œæ±‚çº¿å½¢å‡½æ•°f(x)=k*x+b
 --y= (y2-y1)*(x-x1)/(x2-x1)+y1
---µ±x2=x1, ÓĞx=c,¸ÃÖ±ÏßÊÇÒ»Ìõ´¹Ö±ÓÚxÖáµÄÖ±Ïß
---ÕâÊÇ¿ÉÒÔÈ¡µÃy=ÈÎÒâÖµ
---Òò´Ë£¬Èç¹ûÒÑÖªÁ½µã(x1,y1),(x2,y2)¿ÉÇóµÃ¹ı´Ë2µãµÄ
---º¯ÊıÎª£º
+--å½“x2=x1, æœ‰x=c,è¯¥ç›´çº¿æ˜¯ä¸€æ¡å‚ç›´äºxè½´çš„ç›´çº¿
+--è¿™æ˜¯å¯ä»¥å–å¾—y=ä»»æ„å€¼
+--å› æ­¤ï¼Œå¦‚æœå·²çŸ¥ä¸¤ç‚¹(x1,y1),(x2,y2)å¯æ±‚å¾—è¿‡æ­¤2ç‚¹çš„
+--å‡½æ•°ä¸ºï¼š
 function Line(x,x1,y1,x2,y2)
 	if(x2==x1) then
 		return y2
@@ -17,13 +17,13 @@ function Line(x,x1,y1,x2,y2)
 end
 
 -----------------------------------------------
---¸ù¾İ2¸öµã£¬Çó2´ÎĞÎº¯Êıf(x)=a*x2+c
+--æ ¹æ®2ä¸ªç‚¹ï¼Œæ±‚2æ¬¡å½¢å‡½æ•°f(x)=a*x2+c
 --y= (y2-y1)*x*x/(x2*x2-x1*x1)-(y2-y1)*x1*x1/(x2*x2-x1*x1)+y1
---µ±x1»òÕßx2 < 0 ,y =0
---µ±x2=x1, ÓĞx=c,ÊÇÒ»Ìõ´¹Ö±ÓÚxÖáµÄÖ±Ïß
---ÕâÊÇ¿ÉÒÔÈ¡µÃy=ÈÎÒâÖµ
---Òò´Ë£¬Èç¹ûÒÑÖªÁ½µã(x1,y1),(x2,y2)¿ÉÇóµÃ¹ı´Ë2µãµÄ
---º¯ÊıÎª£ºextrac
+--å½“x1æˆ–è€…x2 < 0 ,y =0
+--å½“x2=x1, æœ‰x=c,æ˜¯ä¸€æ¡å‚ç›´äºxè½´çš„ç›´çº¿
+--è¿™æ˜¯å¯ä»¥å–å¾—y=ä»»æ„å€¼
+--å› æ­¤ï¼Œå¦‚æœå·²çŸ¥ä¸¤ç‚¹(x1,y1),(x2,y2)å¯æ±‚å¾—è¿‡æ­¤2ç‚¹çš„
+--å‡½æ•°ä¸ºï¼šextrac
 function Conic(x,x1,y1,x2,y2)
 	if((x1 < 0) or (x2<0))then 
 		return 0
@@ -35,13 +35,13 @@ function Conic(x,x1,y1,x2,y2)
 end
 
 -----------------------------------------------
---¸ù¾İ2¸öµã£¬Çó-2´ÎĞÎº¯Êıf(x)=a*sqrt(x2)+c
+--æ ¹æ®2ä¸ªç‚¹ï¼Œæ±‚-2æ¬¡å½¢å‡½æ•°f(x)=a*sqrt(x2)+c
 --y=(y2-y1)*x/(sqrt(x2)-sqrt(x1))+y1-(y2-y1)/((sqrt(x2)-sqrt(x1))
---µ±x2»òÕßx1<0, y=0,
---µ±x1=x2,ÓĞx=c,ÊÇÒ»Ìõ´¹Ö±ÓÚxÖáµÄÖ±Ïß
---ÕâÊÇ¿ÉÒÔÈ¡µÃy=ÈÎÒâÖµ
---Òò´Ë£¬Èç¹ûÒÑÖªÁ½µã(x1,y1),(x2,y2)¿ÉÇóµÃ¹ı´Ë2µãµÄ
---º¯ÊıÎª£ºextrac
+--å½“x2æˆ–è€…x1<0, y=0,
+--å½“x1=x2,æœ‰x=c,æ˜¯ä¸€æ¡å‚ç›´äºxè½´çš„ç›´çº¿
+--è¿™æ˜¯å¯ä»¥å–å¾—y=ä»»æ„å€¼
+--å› æ­¤ï¼Œå¦‚æœå·²çŸ¥ä¸¤ç‚¹(x1,y1),(x2,y2)å¯æ±‚å¾—è¿‡æ­¤2ç‚¹çš„
+--å‡½æ•°ä¸ºï¼šextrac
 function Extrac(x,x1,y1,x2,y2)
 	if((x1 < 0) or (x2<0))then 
 		return 0
@@ -53,12 +53,12 @@ function Extrac(x,x1,y1,x2,y2)
 end
 
 -----------------------------------------------
---Ãè»æÁ¬½ÓÏß:Link(x,points)
---¸ù¾İpointsÌá¹©µÄÒ»ÏµÁĞµã£¬ÓÃÏàÁÚµÄÁ½¸öµãÃè»æÇúÏß
+--æç»˜è¿æ¥çº¿:Link(x,points)
+--æ ¹æ®pointsæä¾›çš„ä¸€ç³»åˆ—ç‚¹ï¼Œç”¨ç›¸é‚»çš„ä¸¤ä¸ªç‚¹æç»˜æ›²çº¿
 --return yÖµ
---x ÊäÈëÖµ
---points µã¼¯ºÏ
---ĞÎÈç£ºpointsÊÇĞÎÈç{{x1,y1,func=xxx},{x2,y2,func=xxx},...{xn,yn,func=xxx}}µÄÓ³Éä
+--x è¾“å…¥å€¼
+--points ç‚¹é›†åˆ
+--å½¢å¦‚ï¼špointsæ˜¯å½¢å¦‚{{x1,y1,func=xxx},{x2,y2,func=xxx},...{xn,yn,func=xxx}}çš„æ˜ å°„
 function Link(x,points)
 	num = getn(points)
 	if(num<2) then
@@ -87,14 +87,14 @@ function Link(x,points)
 end
 
 
---¼ÆËãNPCÊôĞÔ
---¿ÉÒÔ¼ÆËãµÄÊôĞÔ°üÀ¨£º
---Exp¡¢Life¡¢LifeReplenish¡¢AttackRating¡¢Defense¡¢MinDamage¡¢MaxDamage£»
---Level1¡¢Level2¡¢Level3¡¢Level4¡£
+--è®¡ç®—NPCå±æ€§
+--å¯ä»¥è®¡ç®—çš„å±æ€§åŒ…æ‹¬ï¼š
+--ExpÄ‚Ã‚LifeÄ‚Ã‚LifeReplenishÄ‚Ã‚AttackRatingÄ‚Ã‚DefenseÄ‚Ã‚MinDamageÄ‚Ã‚MaxDamageÃŠáº±
+--Level1Ä‚Ã‚Level2Ä‚Ã‚Level3Ä‚Ã‚Level4Ä‚ÃŠ
 
 
 
---È¡µÃÓÃ|·Ö¸îµÄ²ÎÊıµÄº¯Êı¡£
+--å–å¾—ç”¨|åˆ†å‰²çš„å‚æ•°çš„å‡½æ•°ã€‚
 
 function GetParam(strParam, index)
 nLastBegin = 1
@@ -115,8 +115,8 @@ end;
 
 
 
---Èë¿ÚÖ÷º¯Êı£¬µÚÒ»¸ö²ÎÊıÎªNPCµÈ¼¶£¬µÈ¶ş¸ö²ÎÊıÎªÊı¾İÀàĞÍ£¬µÚÈı¸ö²ÎÊıÊÇ´«ÈëµÄnpcsÖĞµÄ×Ö·û´®¡£
---±»Ò»¸önpcµ¥¶ÀÓÃµÄ½Å±¾¿ÉÒÔ²»¿¼ÂÇµÚÈı¸ö²ÎÊıµÄÊäÈë¡£
+--å…¥å£ä¸»å‡½æ•°ï¼Œç¬¬ä¸€ä¸ªå‚æ•°ä¸ºNPCç­‰çº§ï¼Œç­‰äºŒä¸ªå‚æ•°ä¸ºæ•°æ®ç±»å‹ï¼Œç¬¬ä¸‰ä¸ªå‚æ•°æ˜¯ä¼ å…¥çš„npcsä¸­çš„å­—ç¬¦ä¸²ã€‚
+--è¢«ä¸€ä¸ªnpcå•ç‹¬ç”¨çš„è„šæœ¬å¯ä»¥ä¸è€ƒè™‘ç¬¬ä¸‰ä¸ªå‚æ•°çš„è¾“å…¥ã€‚
 function GetNpcLevelData(Series, Level, StyleName, ParamStr)
 	if(StyleName=="Level1" or StyleName=="Level2" or StyleName=="Level3" or StyleName=="Level4") then
 		return floor(Link(Level,{{1,1},{100,60}}))
@@ -183,10 +183,10 @@ function GetNpcLevelData(Series, Level, StyleName, ParamStr)
 		return 424
 	end
 
-	if(StyleName=="PhysicalDamageBase") then --ÍâÆÕ¹¥»÷
+	if(StyleName=="PhysicalDamageBase") then --å¤–æ™®æ”»å‡»
 		return floor(5*Level*2/3)*3.5
 	end;
-	if(StyleName=="PhysicalMagicBase") then --ÄÚÆÕ¹¥»÷
+	if(StyleName=="PhysicalMagicBase") then --å†…æ™®æ”»å‡»
 		if(Series==0) then
 			return floor((Link(Level,{{1,5},{20,50},{60,300},{100,600}})/2)*2/3)*3.5
 		elseif(Series==1) then
@@ -200,10 +200,10 @@ function GetNpcLevelData(Series, Level, StyleName, ParamStr)
 		end
 		return 100
 	end;
-	if(StyleName=="PoisonDamageBase") then --Íâ¶¾¹¥»÷
+	if(StyleName=="PoisonDamageBase") then --å¤–æ¯’æ”»å‡»
 		return 0
 	end;
-	if(StyleName=="PoisonMagicBase") then --ÄÚ¶¾¹¥»÷
+	if(StyleName=="PoisonMagicBase") then --å†…æ¯’æ”»å‡»
 		if(Series==0) then
 			return 0
 		elseif(Series==1) then
@@ -217,10 +217,10 @@ function GetNpcLevelData(Series, Level, StyleName, ParamStr)
 		end
 		return 100
 	end;
-	if(StyleName=="ColdDamageBase") then --Íâ±ù¹¥»÷
+	if(StyleName=="ColdDamageBase") then --å¤–å†°æ”»å‡»
 		return 0
 	end;
-	if(StyleName=="ColdMagicBase") then --ÄÚ±ù¹¥»÷
+	if(StyleName=="ColdMagicBase") then --å†…å†°æ”»å‡»
 		if(Series==0) then
 			return 0
 		elseif(Series==1) then
@@ -234,10 +234,10 @@ function GetNpcLevelData(Series, Level, StyleName, ParamStr)
 		end
 		return 100
 	end;
-	if(StyleName=="FireDamageBase") then --Íâ»ğ¹¥»÷
+	if(StyleName=="FireDamageBase") then --å¤–ç«æ”»å‡»
 		return 0
 	end;
-	if(StyleName=="FireMagicBase") then --ÄÚ»ğ¹¥»÷
+	if(StyleName=="FireMagicBase") then --å†…ç«æ”»å‡»
 		if(Series==0) then
 			return 0
 		elseif(Series==1) then
@@ -251,10 +251,10 @@ function GetNpcLevelData(Series, Level, StyleName, ParamStr)
 		end
 		return 100
 	end;
-	if(StyleName=="LightingDamageBase") then --ÍâÀ×¹¥»÷
+	if(StyleName=="LightingDamageBase") then --å¤–é›·æ”»å‡»
 		return 0
 	end
-	if(StyleName=="LightingMagicBase") then --ÄÚÀ×¹¥»÷
+	if(StyleName=="LightingMagicBase") then --å†…é›·æ”»å‡»
 		if(Series==0) then
 			return 0
 		elseif(Series==1) then
@@ -268,7 +268,7 @@ function GetNpcLevelData(Series, Level, StyleName, ParamStr)
 		end
 		return 100
 	end;
-	if(StyleName=="PhysicsResist") then --ÆÕ¿¹
+	if(StyleName=="PhysicsResist") then --æ™®æŠ—
 		if(Level <= 80) then
 			return 50
 		elseif(Level > 80 and Level <= 90) then
@@ -278,7 +278,7 @@ function GetNpcLevelData(Series, Level, StyleName, ParamStr)
 		end
 		return 80
 	end
-	if(StyleName=="ColdResist") then --±ù·À
+	if(StyleName=="ColdResist") then --å†°é˜²
 		if(Level <= 80) then
 			return 50
 		elseif(Level > 80 and Level <= 90) then
@@ -288,7 +288,7 @@ function GetNpcLevelData(Series, Level, StyleName, ParamStr)
 		end
 		return 80
 	end
-	if(StyleName=="FireResist") then --»ğ·À
+	if(StyleName=="FireResist") then --ç«é˜²
 		if(Level <= 80) then
 			return 50
 		elseif(Level > 80 and Level <= 90) then
@@ -298,7 +298,7 @@ function GetNpcLevelData(Series, Level, StyleName, ParamStr)
 		end
 		return 80
 	end
-	if(StyleName=="LightResist") then  --À×·À
+	if(StyleName=="LightResist") then  --é›·é˜²
 		if(Level <= 80) then
 			return 50
 		elseif(Level > 80 and Level <= 90) then
@@ -308,7 +308,7 @@ function GetNpcLevelData(Series, Level, StyleName, ParamStr)
 		end
 		return 80
 	end
-	if(StyleName=="PoisonResist") then  --¶¾·À
+	if(StyleName=="PoisonResist") then  --æ¯’é˜²
 		if(Level <= 80) then
 			return 50
 		elseif(Level > 80 and Level <= 90) then
@@ -344,7 +344,7 @@ result = GetData(Level, Param1, Param2);
 return result;
 end;
 
---¹Ø¼üÊı¾İµÄ¼ÆËãº¯Êı
+--å…³é”®æ•°æ®çš„è®¡ç®—å‡½æ•°
 function GetNpcKeyData(Series, Level, StyleName, Param1, Param2, Param3)
 if (StyleName == "Exp") then
 	return GetExp(Level, Param1, Param2);
@@ -380,24 +380,24 @@ result = Param1 * Level * Level + Param2 * Level + Param3;
 return result;
 end;
 
---Í¨ÓÃµÄÏßĞÔ¼ÆËã¹«Ê½¡£
+--é€šç”¨çš„çº¿æ€§è®¡ç®—å…¬å¼ã€‚
 function GetData(Level, Param1, Param2)
 result = Param2 * Level + Param1;
 return floor(result);
 end;
 
---ÒÔÏÂµÄDataPara1±íÊ¾ÏßĞÔº¯Êıy=kx+bÖĞµÄb£¬DataPara2±íÊ¾k¡£
---¾­ÑéÖµ¼ÆËã¹«Ê½
+--ä»¥ä¸‹çš„DataPara1è¡¨ç¤ºçº¿æ€§å‡½æ•°y=kx+bä¸­çš„bï¼ŒDataPara2è¡¨ç¤ºkã€‚
+--ç»éªŒå€¼è®¡ç®—å…¬å¼
 function GetExp(Level, Param1, Param2)
 return floor(Param1);
 end;
 
---ÉúÃüÖµ¼ÆËãº¯Êı
+--ç”Ÿå‘½å€¼è®¡ç®—å‡½æ•°
 function GetLife(Level, Param1, Param2)
 return floor(Param1);
 end;
 
---ÃüÖĞÂÊ¼ÆËãº¯Êı
+--å‘½ä¸­ç‡è®¡ç®—å‡½æ•°
 function GetAttackRating(Level, Param1, Param2)
 
 if (Level <= 10) then
@@ -466,7 +466,7 @@ end;
 
 
 
---ÉÁ±ÜÂÊ¼ÆËãº¯Êı¡£
+--é—ªé¿ç‡è®¡ç®—å‡½æ•°ã€‚
 function GetDefense(Level, Param1, Param2)
 
 if (Level <= 10) then
@@ -534,7 +534,7 @@ return floor(result);
 end;
 
 
---×îĞ¡ÉËº¦¼ÆËãº¯Êı
+--æœ€å°ä¼¤å®³è®¡ç®—å‡½æ•°
 function GetMinDamage(Level, Param1, Param2)
 
 if (Level <= 10) then
@@ -602,7 +602,7 @@ return floor(result);
 end;
 
 
---×î´óÉËº¦¼ÆËãº¯Êı
+--æœ€å¤§ä¼¤å®³è®¡ç®—å‡½æ•°
 function GetMaxDamage(Level, Param1, Param2)
 
 if (Level <= 10) then

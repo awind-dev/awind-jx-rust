@@ -1,5 +1,5 @@
-ĞòºÅ	²¿¼ş×é³É	²¿¼ş1	²¿¼ş2	²¿¼ş3	²¿¼ş4
-0	§Çu kh«i	Head	Hair		
-1	Trang bŞ 	Shoulder	Body	LeftHand	RightHead
-2	Vò khİ 	LeftWeapon	RightWeapon		
-3	Ngùa	HorseFront	HorseMiddle	HorseBack	
+ï»¿åºå·	éƒ¨ä»¶ç»„æˆ	éƒ¨ä»¶1	éƒ¨ä»¶2	éƒ¨ä»¶3	éƒ¨ä»¶4
+0	Äáº§u khÃ´i	Head	Hair		
+1	Trang bá»‹ 	Shoulder	Body	LeftHand	RightHead
+2	VÅ© khÃ­ 	LeftWeapon	RightWeapon		
+3	Ngá»±a	HorseFront	HorseMiddle	HorseBack	

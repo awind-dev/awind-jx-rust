@@ -1,0 +1,11 @@
+﻿Name	Quality	Genre	Detail	Particular	GoodsFive	Level	Magiclevel	TaskValue
+Lệnh bài Phong Lăng Độ	0	4	489	1	0	0	0	2000000
+Lệnh bài Phong Lăng Độ	0	4	489	1	0	0	0	5000000
+Lệnh bài Phong Lăng Độ	0	4	489	1	0	0	0	8000000
+Lệnh bài Phong Lăng Độ	0	4	489	1	0	0	0	5000000
+Lệnh bài Phong Lăng Độ	0	4	489	1	0	0	0	5000000
+Lệnh bài Phong Lăng Độ	0	4	489	1	0	0	0	5000000
+Lệnh bài Phong Lăng Độ	0	4	489	1	0	0	0	10000000
+Lệnh bài Phong Lăng Độ	0	4	489	1	0	0	0	5000000
+Lệnh bài Phong Lăng Độ	0	4	489	1	0	0	0	5000000
+Lệnh bài Phong Lăng Độ	0	4	489	1	0	0	0	5000000

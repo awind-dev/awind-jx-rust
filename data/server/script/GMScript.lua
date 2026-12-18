@@ -1,4 +1,4 @@
---Include("..\\changemap.lua");
+ï»¿--Include("..\\changemap.lua");
 --Include("script\\station.lua");
 --print("Hello!");
 function GetPlayerInfo()
@@ -108,7 +108,7 @@ end;
 end;
 
 function GotoStation(nStation)
-Msg2Player("×øºÃÁË£¡ÔÛÃÇ×ß†ª£¡"..GetStationName(nStation))
+Msg2Player("åå¥½äº†ï¼å’±ä»¬èµ°å•°ï¼"..GetStationName(nStation))
 nW , nX, nY = GetStationPos(nStation);
 NewWorld(nW, nX , nY );
 end;

@@ -1,9 +1,9 @@
-[MAIN]
+锘縖MAIN]
 HaveMap=1
 IsInDoor=1
 brightness=255
 color=255,255,255,255
-event=西南南区
+event=瑗垮崡鍗楀尯
 rect=98,99,100,100
 verson=0
 windspeed=0.100000,0.000000,0.000000

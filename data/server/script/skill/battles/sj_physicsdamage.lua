@@ -1,11 +1,11 @@
--- Ôö¼ÓÍâ¹¦ÉËº¦µÄ¼¼ÄÜ¼¶±ğ¹«Ê½
--- Íâ¹¦ÉËº¦Ôö¼Ó£¨ÊıÖµ£©¹«Ê½£ºÖğ¼¶µİÔö10µãÍâ¹¦ÉËº¦
---	Íâ¹¦ÉËº¦Ôö¼Ó£¨°Ù·Ö±È£©¹«Ê½:Öğ¼¶µİÔö10%Íâ¹¦ÉËº¦
+ï»¿-- å¢åŠ å¤–åŠŸä¼¤å®³çš„æŠ€èƒ½çº§åˆ«å…¬å¼
+-- å¤–åŠŸä¼¤å®³å¢åŠ ï¼ˆæ•°å€¼ï¼‰å…¬å¼ï¼šé€çº§é€’å¢10ç‚¹å¤–åŠŸä¼¤å®³
+--	å¤–åŠŸä¼¤å®³å¢åŠ ï¼ˆç™¾åˆ†æ¯”ï¼‰å…¬å¼:é€çº§é€’å¢10%å¤–åŠŸä¼¤å®³
 
 Include("\\script\\skill\\param2string.lua")
 
-DEFAULT_ENHANCE_TIME = 60 * 18;	-- Ä¬ÈÏÍâ¹¦ÉËº¦Ôö¼Ó×´Ì¬Î¬³ÖÊ±¼ä£¨1·ÖÖÓ£©£¬¿É¸ù¾İ¾ßÌåÊ¹ÓÃĞèÒªÔÚµ÷ÓÃAddSkillStateÊ±Ö¸¶¨Ê±¼ä
-VALUE_ENHANCE_PER_LEVEL = 10;			-- Ò»¼¶¼¼ÄÜ¶ÔÓ¦µÄÄÚ¹¦ÉËº¦Ìá¸ßµÄÊıÖµºÍ°Ù·Ö±È
+DEFAULT_ENHANCE_TIME = 60 * 18;	-- é»˜è®¤å¤–åŠŸä¼¤å®³å¢åŠ çŠ¶æ€ç»´æŒæ—¶é—´ï¼ˆ1åˆ†é’Ÿï¼‰ï¼Œå¯æ ¹æ®å…·ä½“ä½¿ç”¨éœ€è¦åœ¨è°ƒç”¨AddSkillStateæ—¶æŒ‡å®šæ—¶é—´
+VALUE_ENHANCE_PER_LEVEL = 10;			-- ä¸€çº§æŠ€èƒ½å¯¹åº”çš„å†…åŠŸä¼¤å®³æé«˜çš„æ•°å€¼å’Œç™¾åˆ†æ¯”
 
 function GetSkillLevelData(levelname, data, level)
 	if (levelname == "addphysicsdamage_v") then
@@ -30,24 +30,24 @@ function GetSkillLevelData(levelname, data, level)
 	return strNull
 end
 
--- Íâ»ğ¡¢ÍâÀ×ÉËº¦Ôö¼Ó£¨ÊıÖµ£©¹«Ê½
+-- å¤–ç«ã€å¤–é›·ä¼¤å®³å¢åŠ ï¼ˆæ•°å€¼ï¼‰å…¬å¼
 function GetStatusEnhance_V(level)
 	local enhance_value = VALUE_ENHANCE_PER_LEVEL * level;
 	return Param2String(enhance_value, DEFAULT_ENHANCE_TIME, enhance_value);
 end
---ÍâÆÕÉËº¦Ôö¼Ó£¨°Ù·Ö±È£©¹«Ê½
+--å¤–æ™®ä¼¤å®³å¢åŠ ï¼ˆç™¾åˆ†æ¯”ï¼‰å…¬å¼
 function GetStatusEnhance_P(level)
 	local enhance_value = VALUE_ENHANCE_PER_LEVEL * level;
 	return Param2String(enhance_value, DEFAULT_ENHANCE_TIME, 6);
 end
 
--- Íâ¶¾ÉËº¦Ôö¼Ó£¨ÊıÖµ£©¹«Ê½
+-- å¤–æ¯’ä¼¤å®³å¢åŠ ï¼ˆæ•°å€¼ï¼‰å…¬å¼
 function GetStatusPoisonEnhance_V(level)
 	local enhance_value = VALUE_ENHANCE_PER_LEVEL * level;
 	return Param2String(enhance_value, DEFAULT_ENHANCE_TIME, 10);
 end
 
--- Íâ±ùÉËº¦Ôö¼Ó£¨ÊıÖµ£©¹«Ê½
+-- å¤–å†°ä¼¤å®³å¢åŠ ï¼ˆæ•°å€¼ï¼‰å…¬å¼
 function GetStatusColdEnhance_V(level)
 	local enhance_value = VALUE_ENHANCE_PER_LEVEL * level;
 	return Param2String(enhance_value, DEFAULT_ENHANCE_TIME, 0);

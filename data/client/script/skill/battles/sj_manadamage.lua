@@ -1,10 +1,10 @@
--- Ôö¼ÓÄÚ¹¦ÉËº¦µÄ¼¼ÄÜ¼¶±ğ¹«Ê½
--- ÄÚ¹¦ÉËº¦Ôö¼Ó£¨ÊıÖµ£©¹«Ê½£ºÖğ¼¶µİÔö10µãÄÚ¹¦ÉËº¦
+ï»¿-- å¢åŠ å†…åŠŸä¼¤å®³çš„æŠ€èƒ½çº§åˆ«å…¬å¼
+-- å†…åŠŸä¼¤å®³å¢åŠ ï¼ˆæ•°å€¼ï¼‰å…¬å¼ï¼šé€çº§é€’å¢10ç‚¹å†…åŠŸä¼¤å®³
 
 Include("\\script\\skill\\param2string.lua")
 
-DEFAULT_ENHANCE_TIME = 60 * 18;	-- Ä¬ÈÏÄÚ¹¦ÉËº¦Ôö¼Ó×´Ì¬Î¬³ÖÊ±¼ä£¨1·ÖÖÓ£©£¬¿É¸ù¾İ¾ßÌåÊ¹ÓÃĞèÒªÔÚµ÷ÓÃAddSkillStateÊ±Ö¸¶¨Ê±¼ä
-VALUE_ENHANCE_PER_LEVEL = 10;			-- Ò»¼¶¼¼ÄÜ¶ÔÓ¦µÄÄÚ¹¦ÉËº¦Ìá¸ßµÄÊıÖµ
+DEFAULT_ENHANCE_TIME = 60 * 18;	-- é»˜è®¤å†…åŠŸä¼¤å®³å¢åŠ çŠ¶æ€ç»´æŒæ—¶é—´ï¼ˆ1åˆ†é’Ÿï¼‰ï¼Œå¯æ ¹æ®å…·ä½“ä½¿ç”¨éœ€è¦åœ¨è°ƒç”¨AddSkillStateæ—¶æŒ‡å®šæ—¶é—´
+VALUE_ENHANCE_PER_LEVEL = 10;			-- ä¸€çº§æŠ€èƒ½å¯¹åº”çš„å†…åŠŸä¼¤å®³æé«˜çš„æ•°å€¼
 
 function GetSkillLevelData(levelname, data, level)
 	if (levelname == "addphysicsmagic_v") then
@@ -26,13 +26,13 @@ function GetSkillLevelData(levelname, data, level)
 	return strNull
 end
 
--- ÄÚÆÕ¡¢ÄÚ»ğ¡¢ÄÚ±ù¡¢ÄÚÀ×ÉËº¦Ôö¼Ó£¨ÊıÖµ£©¹«Ê½
+-- å†…æ™®ã€å†…ç«ã€å†…å†°ã€å†…é›·ä¼¤å®³å¢åŠ ï¼ˆæ•°å€¼ï¼‰å…¬å¼
 function GetStatusEnhance_V(level)
 	local enhance_value = VALUE_ENHANCE_PER_LEVEL * level;
 	return Param2String(enhance_value, DEFAULT_ENHANCE_TIME, enhance_value);
 end
 
--- ÄÚ¶¾ÉËº¦Ôö¼Ó£¨ÊıÖµ£©¹«Ê½
+-- å†…æ¯’ä¼¤å®³å¢åŠ ï¼ˆæ•°å€¼ï¼‰å…¬å¼
 function GetStatusPoisonEnhance_V(level)
 	local enhance_value = VALUE_ENHANCE_PER_LEVEL * level;
 	return Param2String(enhance_value, DEFAULT_ENHANCE_TIME, 10);

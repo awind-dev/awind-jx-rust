@@ -1,4 +1,4 @@
-Include("\\script\\npclevelscript\\property.lua")
+ï»¿Include("\\script\\npclevelscript\\property.lua")
 
 function Line(x,x1,y1,x2,y2)
 	if(x2==x1) then
@@ -63,10 +63,10 @@ function GetNpcLevelData(Series,Level, StyleName, ParamStr)
 		param2=GetParam(ParamStr,2);
 		return SetPoisonResist(Level,param1,param2);
 	end;
-	if(StyleName=="PhysicalDamageBase") then --ÍâÆÕ¹¥»÷
+	if(StyleName=="PhysicalDamageBase") then --å¤–æ™®æ”»å‡»
 		return 2*floor(5*Level*2/3)
 	end;
-	if(StyleName=="PhysicalMagicBase") then --ÄÚÆÕ¹¥»÷
+	if(StyleName=="PhysicalMagicBase") then --å†…æ™®æ”»å‡»
 		if(Series==0) then
 			return 2*floor((Link(Level,{{1,5},{20,50},{60,300},{100,600}})/2)*2/3)
 		elseif(Series==1) then
@@ -80,10 +80,10 @@ function GetNpcLevelData(Series,Level, StyleName, ParamStr)
 		end
 		return 100
 	end;
-	if(StyleName=="PoisonDamageBase") then --Íâ¶¾¹¥»÷
+	if(StyleName=="PoisonDamageBase") then --å¤–æ¯’æ”»å‡»
 		return 0
 	end;
-	if(StyleName=="PoisonMagicBase") then --ÄÚ¶¾¹¥»÷
+	if(StyleName=="PoisonMagicBase") then --å†…æ¯’æ”»å‡»
 		if(Series==0) then
 			return 0
 		elseif(Series==1) then
@@ -97,10 +97,10 @@ function GetNpcLevelData(Series,Level, StyleName, ParamStr)
 		end
 		return 100
 	end;
-	if(StyleName=="ColdDamageBase") then --Íâ±ù¹¥»÷
+	if(StyleName=="ColdDamageBase") then --å¤–å†°æ”»å‡»
 		return 0
 	end;
-	if(StyleName=="ColdMagicBase") then --ÄÚ±ù¹¥»÷
+	if(StyleName=="ColdMagicBase") then --å†…å†°æ”»å‡»
 		if(Series==0) then
 			return 0
 		elseif(Series==1) then
@@ -114,10 +114,10 @@ function GetNpcLevelData(Series,Level, StyleName, ParamStr)
 		end
 		return 100
 	end;
-	if(StyleName=="FireDamageBase") then --Íâ»ğ¹¥»÷
+	if(StyleName=="FireDamageBase") then --å¤–ç«æ”»å‡»
 		return 0
 	end;
-	if(StyleName=="FireMagicBase") then --ÄÚ»ğ¹¥»÷
+	if(StyleName=="FireMagicBase") then --å†…ç«æ”»å‡»
 		if(Series==0) then
 			return 0
 		elseif(Series==1) then
@@ -131,10 +131,10 @@ function GetNpcLevelData(Series,Level, StyleName, ParamStr)
 		end
 		return 100
 	end;
-	if(StyleName=="LightingDamageBase") then --ÍâÀ×¹¥»÷
+	if(StyleName=="LightingDamageBase") then --å¤–é›·æ”»å‡»
 		return 0
 	end
-	if(StyleName=="LightingMagicBase") then --ÄÚÀ×¹¥»÷
+	if(StyleName=="LightingMagicBase") then --å†…é›·æ”»å‡»
 		if(Series==0) then
 			return 0
 		elseif(Series==1) then

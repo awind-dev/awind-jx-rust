@@ -1,10 +1,10 @@
--- �����˶��������ж�ʱ�䡢���ٻ�ʱ�䡢��ѣ��ʱ�䡢��������һ���ֿ��ļ��ܼ���ʽ
--- �����˶��������ж�ʱ�䡢���ٻ�ʱ�䡢��ѣ��ʱ�䡢��������һ���ֿ���ʽ���𼶵���10����ֵ
+﻿-- 减受伤动作、减中毒时间、减迟缓时间、减眩晕时间、增加致命一击抵抗的技能级别公式
+-- 减受伤动作、减中毒时间、减迟缓时间、减眩晕时间、增加致命一击抵抗公式：逐级递增10点数值
 
 Include("\\script\\skill\\param2string.lua")
 
-DEFAULT_ENHANCE_TIME =60 * 18;	-- Ĭ������״̬ά��ʱ�䣨1���ӣ����ɸ��ݾ���ʹ����Ҫ�ڵ���AddSkillStateʱָ��ʱ��
-VALUE_ENHANCE_PER_LEVEL = 10;			-- һ�����ܶ�Ӧ����ߵ���ֵ
+DEFAULT_ENHANCE_TIME =60 * 18;	-- 默认增加状态维持时间（1分钟），可根据具体使用需要在调用AddSkillState时指定时间
+VALUE_ENHANCE_PER_LEVEL = 10;			-- 一级技能对应的提高的数值
 
 function GetSkillLevelData(levelname, data, level)
 	if (levelname == "fasthitrecover_v") then
@@ -26,7 +26,7 @@ function GetSkillLevelData(levelname, data, level)
 	return strNull
 end
 
--- ״̬���ӣ���ֵ����ʽ
+-- 状态增加（数值）公式
 function GetStatus_V(level)
 	local enhance_value = VALUE_ENHANCE_PER_LEVEL * level;
 	return Param2String(enhance_value, DEFAULT_ENHANCE_TIME, 0);
