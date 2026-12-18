@@ -1,9 +1,9 @@
-Include("ËÎ½ğÕ½³¡Í·ÎÄ¼ş.lua");
+ï»¿Include("å®‹é‡‘æˆ˜åœºå¤´æ–‡ä»¶.lua");
 
 function InitMission()
-Msg2Player("Õ½ÊÂ½ô¼±£¬´óÕ½Ò»´¥¼´·¢.");
+Msg2Player("æˆ˜äº‹ç´§æ€¥ï¼Œå¤§æˆ˜ä¸€è§¦å³å‘.");
 StartMissionTimer(1,4,TIMER_1);
-SetMissionV(1,1);--ÔÊĞí±¨ÃûÁË
+SetMissionV(1,1);--å…è®¸æŠ¥åäº†
 SetMissionV(MS_KEY, random(100000))
 RevivalAllNpc();
 end;
@@ -24,8 +24,8 @@ for i = 1 , 500 do
  end;
  
 end;
---´ËÊ±ÎªGM·¢²¼ÃüÁî£¬ÕıÊ½´òÏìÕ½¶·
-PutMessage("µĞ¾üÒÑ¾­ĞĞ¶¯£¬½«Ê¿ÃÇ³å°¡£¡ÊÄÈ¡µĞ·½½«ÁìÊ×¼¶£¡");
+--æ­¤æ—¶ä¸ºGMå‘å¸ƒå‘½ä»¤ï¼Œæ­£å¼æ‰“å“æˆ˜æ–—
+PutMessage("æ•Œå†›å·²ç»è¡ŒåŠ¨ï¼Œå°†å£«ä»¬å†²å•Šï¼èª“å–æ•Œæ–¹å°†é¢†é¦–çº§ï¼");
 StartMissionTimer(1,5, TIMER_2);
 end;
 
@@ -43,7 +43,7 @@ end;
 
 function OnLeave(RoleIndex)
 PlayerIndex = RoleIndex;
-str2 = GetName().."ÍË³öÁËÕ½³¡";
+str2 = GetName().."é€€å‡ºäº†æˆ˜åœº";
 SetLogoutRV(0);
 Msg2MSAll(1, str2);
 end;

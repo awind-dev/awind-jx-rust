@@ -1,4 +1,4 @@
---description: ÌìÍõ°ïÀÏÓæÎÌ
+ï»¿--description: å¤©ç‹å¸®è€æ¸”ç¿
 --author: yuanlan	
 --date: 2003/4/28
 
@@ -9,7 +9,7 @@ Include("twnpc08_UTask_45.lua")
 function main()
 
 UTask_tw = GetTask(3);
-if (UTask_tw == 45) then 		--40¼¶ÈÎÎñ
+if (UTask_tw == 45) then 		--40çº§ä»»åŠ¡
 	twnpc08_UTask_45()					
 else
 	twnpc08_Default()

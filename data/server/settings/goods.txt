@@ -1,4 +1,4 @@
-ItemGenre	DetailType	ParticularType	ŒÂ–– Ù–‘	µ»º∂	“¯∏Ω	∏£‘µ	›≠«Æ	ª˝∑÷	 «∑Ò◊ˆΩª“◊º«¢º	…Ã∆∑œ÷º€	¥Ôœ˙ø™ º ±º‰	¥Ôœ˙Ω· ¯»’∆Û	œ˙ €ø™ º ±º‰	œ˙ €Ω· ¯»’∆Û	µµæﬂ∑˚≥∆£®±ÿ–Î∑≈◊Ó∫Û£¨≥Ã–Ú≤ª∂∏£©		
+ÔªøItemGenre	DetailType	ParticularType	‰∫îË°åÂ±ûÊÄß	Á≠âÁ∫ß	Èì∂ÈôÑ	Á¶èÁºò	›≠«Æ	ÁßØÂàÜ	ÊòØÂê¶ÂÅö‰∫§ÊòìËÆ∞‚íì	ÂïÜÂìÅÁé∞‰ª∑	ËææÈîÄÂºÄÂßãÊó∂Èó¥	ËææÈîÄÁªìÊùüÊó•‰ºÅ	ÈîÄÂîÆÂºÄÂßãÊó∂Èó¥	ÈîÄÂîÆÁªìÊùüÊó•‰ºÅ	Ê°£ÂÖ∑Á¨¶Áß∞ÔºàÂøÖÈ°ªÊîæÊúÄÂêéÔºåÁ®ãÂ∫è‰∏çÈô°Ôºâ		
 1	0	0	0	1	50				0								
 1	0	0	0	2	100				0								
 1	0	0	0	3	250				0								
@@ -538,29 +538,29 @@ ItemGenre	DetailType	ParticularType	ŒÂ–– Ù–‘	µ»º∂	“¯∏Ω	∏£‘µ	›≠«Æ	ª˝∑÷	 «∑Ò◊ˆΩª“◊
 0	7	13	3	8	5000				0								
 0	7	13	3	9	6000				0								
 0	7	13	3	10	7500				0								
-6	1	71	0	1		500			0						Ti™n Th∂o LÈ 		
-6	1	72	0	1		200			0						Thi™n s¨n  B∂o LÈ 		
-6	1	73	0	1		50			0						B∏ch Qu∂ LÈ 		
-6	0	1	0	1			3		0						Tr≠Íng M÷nh hoµn		
-6	0	2	0	1			3		0						Gia Bµo hoµn		
-6	0	3	0	1			5		0						ßπi L˘c hoµn		
-6	0	4	0	1			3		0						Cao Thi”m hoµn		
-6	0	5	0	1			3		0						Cao Trung hoµn		
-6	0	6	0	1			5		0						Phi TËc hoµn		
-6	0	7	0	1			3		0						B®ng Phﬂng hoµn		
-6	0	8	0	1			3		0						L´i Phﬂng hoµn		
-6	0	9	0	1			3		0						H·a Phﬂng hoµn		
-6	0	10	0	1			3		0						ßÈc Phﬂng hoµn		
-6	0	11	0	1		4			0						Ph∏o Hoa		
-6	0	20	0	1		20			0						Mai Kh´i Hoa VÚ 		
-6	1	18	0	1		50	3		0						T©m T©m T≠¨ng ∏nh PhÔ 		
+6	1	71	0	1		500			0						Ti√™n Th·∫£o L·ªô 		
+6	1	72	0	1		200			0						Thi√™n s∆°n  B·∫£o L·ªô 		
+6	1	73	0	1		50			0						B√°ch Qu·∫£ L·ªô 		
+6	0	1	0	1			3		0						Tr∆∞·ªùng M·ªánh ho√†n		
+6	0	2	0	1			3		0						Gia B√†o ho√†n		
+6	0	3	0	1			5		0						ƒê·∫°i L·ª±c ho√†n		
+6	0	4	0	1			3		0						Cao Thi·ªÉm ho√†n		
+6	0	5	0	1			3		0						Cao Trung ho√†n		
+6	0	6	0	1			5		0						Phi T·ªëc ho√†n		
+6	0	7	0	1			3		0						BƒÉng Ph√≤ng ho√†n		
+6	0	8	0	1			3		0						L√¥i Ph√≤ng ho√†n		
+6	0	9	0	1			3		0						H·ªèa Ph√≤ng ho√†n		
+6	0	10	0	1			3		0						ƒê·ªôc Ph√≤ng ho√†n		
+6	0	11	0	1		4			0						Ph√°o Hoa		
+6	0	20	0	1		20			0						Mai Kh√¥i Hoa V≈© 		
+6	1	18	0	1		50	3		0						T√¢m T√¢m T∆∞∆°ng √°nh Ph√π 		
 6	1	15	0	1		500	5		0						Phi Phong		
-4	353	0	0	1		2000	15		1	2					Tinh HÂng B∂o Thπch		
-0	2	28	0	3					0						Thanh Tuy÷t Y		
-0	2	28	0	6					0						B®ng Tinh Qu«n		
-4	238	0	0	1		1500	15		1	2					Lam ThÒy Tinh		
-4	239	0	0	1		1500	15		1	3					Tˆ ThÒy Tinh		
-4	240	0	0	1		1500	15		1	2					LÙc ThÒy Tinh		
+4	353	0	0	1		2000	15		1	2					Tinh H·ªìng B·∫£o Th·∫°ch		
+0	2	28	0	3					0						Thanh Tuy·ªát Y		
+0	2	28	0	6					0						BƒÉng Tinh Qu·∫ßn		
+4	238	0	0	1		1500	15		1	2					Lam Th·ªßy Tinh		
+4	239	0	0	1		1500	15		1	3					T·ª≠ Th·ªßy Tinh		
+4	240	0	0	1		1500	15		1	2					L·ª•c Th·ªßy Tinh		
 6	1	113	0	1					0								
 6	1	114	0	1					0								
 6	1	115	0	1					0								
@@ -586,874 +586,874 @@ ItemGenre	DetailType	ParticularType	ŒÂ–– Ù–‘	µ»º∂	“¯∏Ω	∏£‘µ	›≠«Æ	ª˝∑÷	 «∑Ò◊ˆΩª“◊
 0	8	1	2	4	1000				0								
 0	0	2	1	3	3000				0								
 0	5	2	1	5	1600				0								
-6	1	26	0	1					1	25					V‚ L©m MÀt Tﬁch		
+6	1	26	0	1					1	25					V√µ L√¢m M·∫≠t T·ªãch		
 6	1	122	0	1		12			0								
 6	1	123	0	1		24			0								
 6	1	124	0	1		60			0								
-6	1	37	0	1					1	6					Thi™n V≠¨ng ChÔy Ph∏p. Quy”n 1		
-6	1	38	0	1					1	6					Thi™n V≠¨ng Th≠¨ng ph∏p. Quy”n 2		
-6	1	39	0	1					1	3					Thi™n V≠¨ng ßao ph∏p.Quy”n 3		
-6	1	56	0	1					1	3					Thi’u L©m Quy“n Ph∏p. Quy”n 1		
-6	1	57	0	1					1	3					Thi’u L©m C´n ph∏p. Quy”n 2		
-6	1	58	0	1					1	6					Thi’u L©m ßao ph∏p. Quy”n 3		
-6	1	45	0	1					1	6					Phi ßao thuÀt. Nhi’p HÂn Nguy÷t ∂nh		
-6	1	46	0	1					1	3					Phi Ti™u thuÀt. Cˆu Cung Phi Tinh		
-6	1	27	0	1					1	6					TÙ Ti‘n thuÀt. Bπo VÚ L™ Hoa		
-6	1	28	0	1					1	3					H∑m T‹nh thuÀt.Loπn Hoµn K›ch		
-6	1	47	0	1					1	3					NgÚ ßÈc Ch≠Îng Ph∏p. Quy”n 1		
-6	1	48	0	1					1	6					NgÚ ßÈc ßao ph∏p. Quy”n 2		
-6	1	49	0	1					1	3					NgÚ ßÈc Nhi’p T©m thuÀt. Quy”n 3		
-6	1	42	0	1					1	3					Di÷t Ki’m MÀt Tﬁch		
-6	1	43	0	1					1	6					Nga Mi  PhÀt Quang Ch≠Îng MÀt Tﬁch		
-6	1	59	0	1					1	3					PhÊ ßÈ MÀt Tﬁch		
-6	1	40	0	1					1	6					ThÛy Y™n ßao ph∏p		
-6	1	41	0	1					1	3					ThÛy Y™n Song Æao		
-6	1	54	0	1					1	6					C∏i Bang Ch≠Îng Ph∏p		
-6	1	55	0	1					1	6					C∏i Bang C´n ph∏p		
-6	1	35	0	1					1	3					V©n Long K›ch. M©u ph∏p		
-6	1	36	0	1					1	9					L≠u Tinh. ßao ph∏p		
-6	1	53	0	1					1	3					Nhi’p HÂn. ChÛ thuÀt		
-6	1	33	0	1					1	6					Th∏i C˘c Quy“n PhÊ. Quy”n 3		
-6	1	34	0	1					1	6					Th∏i C˘c Ki’m PhÊ. Quy”n 2		
-6	1	50	0	1					1	6					Ng˘ Phong thuÀt		
-6	1	51	0	1					1	3					Ng˘ L´i thuÀt		
-6	1	52	0	1					1	3					Ng˘ T©m thuÀt		
-6	1	12	0	1			60		1						Bµn Nh≠Óc T©m Kinh		
-0	11	0	0	1			10		1						M∆t nπ - Lπc Quang		
-0	11	1	0	1			10		1						M∆t nπ - Ng©n Nha		
-0	11	2	0	1			10		1						M∆t nπ - S≠¨ng ßao		
-0	11	3	0	1			10		1						M∆t nπ - L∑nh ßao		
-0	11	4	0	1			10		1						M∆t nπ - Hµn Th≠¨ng		
-0	11	5	0	1			10		1						M∆t nπ - B´n L´i		
-0	11	6	0	1			10		1						M∆t nπ - ßÈc BÈ 		
-0	11	7	0	1			10		1						M∆t nπ - Gi∏ng ChÔy		
-0	11	8	0	1			10		1						M∆t nπ - X›ch Ch≠Îng		
-0	11	9	0	1			10		1						M∆t nπ - Lang BÊng		
-0	11	10	0	1					1						M∆t nπ - Tr≠¨ng T´ng Ch›nh		
-0	11	11	0	1					1						M∆t nπ - Di÷u Nh≠ 		
-0	11	12	0	1					1						M∆t nπ - Li‘u Thanh Thanh		
-0	11	13	0	1					1						M∆t nπ - Phi’n Kh∏ch		
-0	11	14	0	1					1						M∆t nπ - Lam Y Y		
-0	11	15	0	1					1						M∆t nπ - CÊ B∏ch		
-6	1	130	0	1					1						ßπi Bπch C©u hoµn		
-1	0	0	0	5	3000				0						Cˆu Chuy”n Hoµn HÂn Æan		
-1	1	0	0	5	3000				0						§ Æ«u Hoµn th«n Æan		
-1	2	0	0	5	4000				0						NgÚ Hoa Ng‰c LÈ Hoµn		
-0	11	16	0	1					1						M∆t nπ - ßπo Thanh Ch©n Nh©n		
-0	11	17	0	1					1						M∆t nπ - Gia LuÀt Tﬁ Ly		
-0	11	18	0	1					1						M∆t nπ - Hoµn Nhan Tuy’t Y		
-0	11	19	0	1					1						M∆t nπ - ßoan MÈc Du÷ 		
-0	11	20	0	1					1						M∆t nπ - Chung Linh TÛ 		
-0	11	21	0	1					1						M∆t nπ - Hµ Linh Phi™u		
-0	11	22	0	1					1						M∆t nπ - Mπnh Th≠¨ng L≠¨ng		
-6	1	135	0	1	1888888				1						Thi÷p ChÛc PhÛc		
-6	1	136	0	1	1888888				1						Thi÷p Bang Ph∏i 		
-6	1	137	0	1	1888888				1						Thi÷p Sinh nhÀt 		
-6	1	138	0	1	2999999				1						Thi÷p Hoa HÂng		
-6	1	139	0	1	1888888				1						Thi÷p Gi∏ng Sinh		
-6	1	140	0	1	1888888				1						Thi÷p N®m mÌi		
-6	1	141	0	1	8888888				1						Thi÷p Vui vŒ 		
-6	1	155	0	1	5000				0						TËng Kim Chi™u th≠ 		
-6	1	159	0	1	5000				0						Chi’n k˙ 		
-6	1	156	0	1				1000	0						Chi’n cÊ 		
-6	1	157	0	1				800	0						L÷nh bµi		
-6	1	158	0	1				1500	0						Hi÷u gi∏c		
-6	1	178	0	1				400	0						TËng Kim Ngoπi PhÊ hoµn		
-6	1	179	0	1				400	0						TËng Kim Ngoπi ßÈc hoµn		
-6	1	180	0	1				400	0						TËng Kim Ngoπi B®ng hoµn		
-6	1	181	0	1				400	0						TËng Kim NÈi PhÊ hoµn		
-6	1	182	0	1				400	0						TËng Kim NÈi ßÈc hoµn		
-6	1	183	0	1				400	0						TËng Kim NÈi B®ng hoµn		
-6	1	184	0	1				400	0						TËng Kim NÈi H·a hoµn		
-6	1	185	0	1				400	0						TËng Kim NÈi L´i hoµn		
-6	1	186	0	1				300	0						TËng Kim Tr≠Íng M÷nh hoµn		
-6	1	187	0	1				300	0						TËng Kim Gia Bµo hoµn		
-6	1	188	0	1				300	0						TËng Kim Cao Thi”m hoµn		
-6	1	189	0	1				300	0						TËng Kim Cao Trung hoµn		
-6	1	190	0	1				400	0						TËng Kim Phi TËc hoµn		
-6	1	191	0	1				300	0						TËng Kim PhÊ Phﬂng hoµn		
-6	1	192	0	1				300	0						TËng Kim B®ng Phﬂng hoµn		
-6	1	193	0	1				300	0						Chuy™n dÔng cho TËng Kim L´i phﬂng hoµn		
-6	1	194	0	1				300	0						Chuy™n dÔng cho TËng Kim H·a phﬂng hoµn		
-6	1	195	0	1				300	0						Chuy™n dÔng cho TËng Kim ßÈc phﬂng hoµn		
-6	1	212	0	1				200	0						BÂ c©u 		
-6	1	214	0	1				1000	0						Kh∏ng ß¨n Chi Gi∏c 		
-6	1	215	0	1				800	0						Cµn Kh´n Tπo H„a ßan (Æπi) 		
-6	1	216	0	1				300	0						Cµn Kh´n Tπo H„a ßan (trung) 		
-6	1	217	0	1				100	0						Cµn Kh´n Tπo H„a ßan (ti”u) 		
-1	0	0	0	5	2000				0						Cˆu Chuy”n Hoµn HÂn Æan		
-1	1	0	0	5	2000				0						§ Æ«u Hoµn th«n Æan		
-1	2	0	0	5	3000				0						NgÚ Hoa Ng‰c LÈ Hoµn		
-1	4	0	0	5	200				0						Long ßµm H„a ßÈc Æan		
-4	507	1	0	1				5000	0						Nhπc V≠¨ng HÂn Thπch		
-6	1	236	0	1	3000000				0						Thi÷p  T◊nh nh©n		
-6	0	20	0	1	20000				0						Mai Kh´i Hoa VÚ 		
-6	0	11	0	1	10000				0						Ph∏o Hoa		
-0	11	72	0	1	3000000				1						ß«u ´ng Æﬁa		
-0	11	73	0	1	3000000				1						Nam S≠ 		
-0	11	74	0	1	3000000				1						Bæc S≠ 		
-0	11	75	0	1	2000000				1						M∆t nπ -  Long Ch©u		
-0	11	76	0	1	2000000				1						M∆t nπ -  ß«u RÂng		
-0	11	77	0	1	2000000				1						M∆t nπ -  Th©n RÂng		
-0	11	78	0	1	2000000				1						M∆t nπ -  ßu´i RÂng		
-0	11	27	0	1	2000000				1						M∆t nπ - Tuy’t B∏o		
-0	11	30	0	1	2000000				1						M∆t nπ - Thanh Lang		
-0	11	35	0	1	2000000				1						M∆t nπ - Nh›m		
-0	11	38	0	1	2000000				1						M∆t nπ - G u n©u		
-0	11	40	0	1	2000000				1						M∆t nπ - D∑ Ng≠u		
-0	11	43	0	1	2000000				1						M∆t nπ - Nh∑n K›nh M∑ng xµ 		
-0	11	47	0	1	5000000				1						M∆t nπ - Kim ßi™u		
-0	11	54	0	1	2000000				1						M∆t nπ - Kim Mi™u		
-0	11	61	0	1	2000000				1						M∆t nπ - Kim T¨ H«u		
-0	11	65	0	1	2000000				1						M∆t nπ - H≠¨u ÆËm		
-0	11	66	0	1	2000000				1						M∆t nπ - Heo træng		
-6	1	147	0	1				150	1						Huy“n Tinh Kho∏ng Thπch-Ph»m ch t: 1		
-6	1	147	0	2				500	1						Huy“n Tinh Kho∏ng Thπch-Ph»m ch t: 2		
-6	1	147	0	3				2250	1						Huy“n Tinh Kho∏ng Thπch-Ph»m ch t: 3		
-6	1	147	0	4				9000	1						Huy“n Tinh Kho∏ng Thπch-Ph»m ch t: 4		
-6	1	147	0	5				35000	1						Huy“n Tinh Kho∏ng Thπch-Ph»m ch t: 5		
-6	1	147	0	6				120000	1						Huy“n Tinh Kho∏ng Thπch-Ph»m ch t: 6		
-6	1	149	0	1				500	1						Huy“n Thi’t Nguy™n Kho∏ng		
-6	1	150	0	1				500	1						KhÊng T≠Ìc Nguy™n Thπch (Kim) 		
-6	1	150	1	1				500	1						KhÊng T≠Ìc Nguy™n Thπch (MÈc) 		
-6	1	150	2	1				500	1						KhÊng T≠Ìc Nguy™n Thπch (ThÒy) 		
-6	1	150	3	1				500	1						KhÊng T≠Ìc Nguy™n Thπch (H·a) 		
-6	1	150	4	1				500	1						KhÊng T≠Ìc Nguy™n Thπch (ThÊ) 		
-6	1	151	0	1				500	1						MÀt Ng©n Nguy™n Kho∏ng		
-6	1	152	0	1				500	1						PhÔ Dung Nguy™n Thπch (Kim) 		
-6	1	152	1	1				500	1						PhÔ Dung Nguy™n Thπch (MÈc) 		
-6	1	152	2	1				500	1						PhÔ Dung Nguy™n Thπch (ThÒy) 		
-6	1	152	3	1				500	1						PhÔ Dung Nguy™n Thπch (H·a) 		
-6	1	152	4	1				500	1						PhÔ Dung Nguy™n Thπch (ThÊ) 		
-6	1	153	0	1				500	1						Chu Sa Nguy™n Kho∏ng		
-6	1	154	0	1				500	1						Chung NhÚ Nguy™n Thπch (Kim) 		
-6	1	154	1	1				500	1						Chung NhÚ Nguy™n Thπch (MÈc) 		
-6	1	154	2	1				500	1						Chung NhÚ Nguy™n Thπch (ThÒy) 		
-6	1	154	3	1				500	1						Chung NhÚ Nguy™n Thπch (H·a) 		
-6	1	154	4	1				500	1						Chung NhÚ Nguy™n Thπch (ThÊ) 		
-6	1	383	0	1				20000	1	1					ßÂ phÊ Hoµng Kim - ßﬁnh QuËc Thanh Sa Tr≠Íng Sam		
-6	1	384	0	1				50000	1	2					ßÂ phÊ Hoµng Kim - ßﬁnh QuËc § Sa Ph∏t Qu∏n		
-6	1	385	0	1				20000	1	1					ßÂ phÊ Hoµng Kim - ßﬁnh QuËc X›ch Quy™n Nhuy‘n Ngoa		
-6	1	386	0	1				20000	1	1					ßÂ phÊ Hoµng Kim - ßﬁnh QuËc Tˆ ßªng HÈ uy”n		
-6	1	387	0	1				20000	1	1					ßÂ phÊ Hoµng Kim - ßﬁnh QuËc Ng©n Tµm Y™u Æ∏i		
-6	1	388	0	1				50000	1	2					ßÂ phÊ Hoµng Kim - An Bang B®ng Tinh Thπch Hπng Li™n		
-6	1	389	0	1				20000	1	2					ßÂ phÊ Hoµng Kim - An Bang CÛc Hoa Thπch Chÿ hoµn		
-6	1	390	0	1				20000	1	2					ßÂ phÊ Hoµng Kim - An Bang ßi“n Hoµng Thπch Ng‰c BÈi		
-6	1	391	0	1				20000	1	2					ßÂ phÊ Hoµng Kim - An Bang K™ Huy’t Thπch GiÌi Chÿ 		
-6	1	393	0	1				500	0						Xuy™n T©m L÷nh		
-6	1	394	0	1				500	0						ßÈc Th›ch l÷nh		
-6	1	395	0	1				500	0						Hµn B®ng l÷nh		
-6	1	396	0	1				500	0						ßﬁa H·a l÷nh		
-6	1	397	0	1				500	0						L´i K›ch l÷nh		
-6	1	130	0	1	3000000				1						ßπi Bπch C©u hoµn		
-6	1	401	0	1	100				0						T©n ThÒ thi’p		
-6	1	403	0	1	200000				0						MÀt ÆÂ n©ng c p Huy“n Tinh		
-6	1	404	0	1	500				0						MÀt ÆÂ n©ng c p l‘ VÀt n®m DÀu		
-1	0	0	0	5	4000				0						Cˆu Chuy”n Hoµn HÂn Æ¨n (V‚ l©m Æπi hÈi) 		
-1	1	0	0	5	4000				0						§ Æ«u Hoµn th«n Æ¨n (V‚ l©m Æπi hÈi) 		
-1	2	0	0	5	5000				0						NgÚ Hoa Ng‰c LÈ Hoµn (V‚ l©m Æπi hÈi) 		
-1	4	0	0	5	1000				0						Long ßµm H„a ßÈc Æ¨n (V‚ l©m Æπi hÈi) 		
-6	1	405	0	1	10000				0						MÀt ÆÂ trao ÆÊi kho∏ng thπch		
-6	1	406	0	1	500				0						MÀt ÆÂ ch’ tπo kh´i qu∏n		
-6	1	240	0	1					1						ßÂ phÊ Hoµng Kim - MÈng Long Kim Ti Ch›nh HÂng Cµ Sa		
-6	1	244	0	1					1						ßÂ phÊ Hoµng Kim - PhÙc Ma Tˆ Kim C´n		
-6	1	249	0	1					1						ßÂ phÊ Hoµng Kim - T¯ Kh´ng Gi∏ng Ma GiÌi ßao		
-6	1	254	0	1					1						ßÂ phÊ Hoµng Kim - H∏m Thi™n Kim Hoµn ßπi Nh∑n Th«n ChÔy		
-6	1	259	0	1					1						ßÂ phÊ Hoµng Kim - K’ Nghi÷p B´n L´i Toµn Long Th≠¨ng		
-6	1	260	0	1					1						ßÂ phÊ Hoµng Kim - K’ Nghi÷p Huy“n VÚ Hoµng Kim Kh∂i		
-6	1	264	0	1					1						ßÂ phÊ Hoµng Kim - Ng˘ Long L≠Óng Ng©n B∂o ßao		
-6	1	269	0	1					1						ßÂ phÊ Hoµng Kim - V´ Gian ˚ Thi™n Ki’m		
-6	1	277	0	1					1						ßÂ phÊ Hoµng Kim - V´ Ma T»y T≠Óng Ng‰c Kh u		
-6	1	278	0	1					1						ßÂ phÊ Hoµng Kim - M∂nh HÂng Truy Nhuy‘n Th∏p Hµi 		
-6	1	280	0	1					1						ßÂ phÊ Hoµng Kim - V´ Tr«n Thanh T©m H≠Ìng Thi÷n Ch©u		
-6	1	284	0	1					1						ßÂ phÊ Hoµng Kim - T™ Hoµng PhÙng Nghi ßao		
-6	1	289	0	1					1						ßÂ phÊ Hoµng Kim - B›ch H∂i Uy™n ¶¨ng Li™n Hoµn Æao		
-6	1	292	0	1					1						ßÂ phÊ Hoµng Kim - B›ch H∂i HÂng L®ng Ba		
-6	1	294	0	1					1						ßÂ phÊ Hoµng Kim - U Lung Kim Xµ Ph∏t ß∏i		
-6	1	298	0	1					1						ßÂ phÊ Hoµng Kim - U Lung M∆c ThÔ Nhuy‘n L˝ 		
-6	1	299	0	1					1						ßÂ phÊ Hoµng Kim - Minh ∂o Tµ S∏t ßÈc NhÀn		
-6	1	305	0	1					1						ßÂ phÊ Hoµng Kim - ChÛ Ph≠Óc Di÷t L´i C∂nh PhÔ 		
-6	1	309	0	1					1						ßÂ phÊ Hoµng Kim - B®ng Hµn ß¨n Chÿ Phi ßao		
-6	1	314	0	1					1						ßÂ phÊ Hoµng Kim - Thi™n Quang Hoa VÚ Mπn Thi™n		
-6	1	319	0	1					1						ßÂ phÊ Hoµng Kim - S©m Hoang Phi Tinh ßoπt HÂn		
-6	1	325	0	1					1						ßÂ phÊ Hoµng Kim - ßﬁa Ph∏ch Hæc Di÷m Xung Thi™n Li™n		
-6	1	330	0	1					1						ßÂ phÊ Hoµng Kim - ßÂng Cıu Gi∏ng Long C∏i Y		
-6	1	332	0	1					1						ßÂ phÊ Hoµng Kim - ßÂng Cıu Kh∏ng Long HÈ Uy”n		
-6	1	334	0	1					1						ßÂ phÊ Hoµng Kim - ßﬁch Kh∏i LÙc Ng‰c Tr≠Óng		
-6	1	339	0	1					1						ßÂ phÊ Hoµng Kim - Ma S∏t Qu˚ CËc U Minh Th≠¨ng		
-6	1	348	0	1					1						ßÂ phÊ Hoµng Kim - Ma Hoµng Kim Gi∏p Kh´i		
-6	1	349	0	1					1						ßÂ phÊ Hoµng Kim - Ma Hoµng ∏n Xu t HÊ Hπng Khuy™n		
-6	1	350	0	1					1						ßÂ phÊ Hoµng Kim - Ma Thﬁ s¨n  H∂i Phi HÂng L˝ 		
-6	1	357	0	1					1						ßÂ phÊ Hoµng Kim - L®ng Nhπc V´ C˘c Huy“n Ng‰c BÈi		
-6	1	359	0	1					1						ßÂ phÊ Hoµng Kim - CÀp Phong Ch©n VÚ Ki’m		
-6	1	360	0	1					1						ßÂ phÊ Hoµng Kim - CÀp Phong Tam Thanh PhÔ 		
-6	1	364	0	1					1						ßÂ phÊ Hoµng Kim - S≠¨ng Tinh Thi™n Ni™n Hµn Thi’t		
-6	1	370	0	1					1						ßÂ phÊ Hoµng Kim - L´i Khung Thi™n ßﬁa HÈ PhÔ 		
-6	1	374	0	1					1						ßÂ phÊ Hoµng Kim - VÙ ∂o Bæc Minh ßπo Qu∏n		
-6	1	380	0	1					1						ßÂ phÊ Hoµng Kim - ÆÈng S∏t Bπch Ng‰c Cµn Kh´n BÈi		
-6	1	381	0	1					1						ßÂ phÊ Hoµng Kim - ÆÈng S∏t Bπch Kim TÛ PhÙng GiÌi		
-6	1	382	0	1					1						ßÂ phÊ Hoµng Kim - ÆÈng S∏t Phÿ ThÛy Ng‰c Hπng Khuy™n		
-6	1	22	0	1					1	20					T»y TÒy Kinh		
-6	1	438	0	1					1	8					ThÊ Æﬁa phÔ (sˆ dÙng v´ hπn) 		
-6	1	439	0	1					1	8					T©m T©m T≠¨ng ∏nh PhÔ (sˆ dÙng v´ hπn) 		
-6	1	440	0	1			3		1						M∂nh S¨n Hµ X∑ Tæc (100) 		
-0	11	87	0	1					1						M∆t nπ - V≠¨ng T∏ 		
-0	11	88	0	1					1						M∆t nπ - Huy“n Gi∏c ßπi S≠ 		
-0	11	89	0	1					1						M∆t nπ - ß≠Íng B t Nhi‘m		
-0	11	90	0	1					1						M∆t nπ - Bπch Doanh Doanh		
-0	11	91	0	1					1						M∆t nπ - Thanh Tuy÷t S≠ Th∏i		
-0	11	92	0	1					1						M∆t nπ - Y™n Hi”u Tr∏i		
-0	11	93	0	1					1						M∆t nπ - Hµ Nh©n Ng∑ 		
-0	11	94	0	1					1						M∆t nπ - ß¨n T≠ Nam		
-0	11	95	0	1					1						M∆t nπ - Tuy“n C¨ Tˆ 		
-0	11	96	0	1					1						M∆t nπ - Hµn M´ng		
-0	11	70	0	1					1						M∆t nπ - §ng Giµ N´el		
-0	11	71	0	1					1						M∆t nπ - Thi™n S¯ Gi∏ng Sinh		
-0	11	33	0	1					1						M∆t nπ - HÂng HÂ 		
-6	1	447	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	448	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	449	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	450	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	451	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	452	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	453	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	454	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	455	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	456	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	457	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	458	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	459	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	460	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	461	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	462	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	463	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	464	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	465	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	466	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	467	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	468	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	469	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	470	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	471	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	472	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	473	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	474	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	475	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	476	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	477	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	478	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	479	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	480	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	481	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	482	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	483	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	484	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	485	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	486	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	487	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	488	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	489	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	490	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	491	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	492	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	493	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	494	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	495	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	496	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	497	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	498	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	499	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	500	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	501	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	502	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	503	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	504	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	505	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	506	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	507	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	508	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	509	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	510	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	511	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	512	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	513	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	514	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	515	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	516	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	517	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	518	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	519	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	520	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	521	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	522	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	523	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	524	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	525	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	526	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	527	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	528	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	529	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	530	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	531	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	532	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	533	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	534	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	535	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	536	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	537	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	538	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	539	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	540	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	541	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	542	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	543	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	544	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	545	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	546	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	547	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	548	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	549	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	550	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	551	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	552	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	553	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	554	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	555	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	556	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	557	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	558	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	559	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	560	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	561	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	562	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	563	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	564	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	565	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	566	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	567	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	568	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	569	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	570	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	571	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	572	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	573	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	574	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	575	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	576	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	577	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	578	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	579	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	580	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	581	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	582	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	583	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	584	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	585	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	586	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	587	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	588	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	589	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	590	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	591	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	592	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	593	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	594	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	595	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	596	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	597	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	598	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	599	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	600	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	601	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	602	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	603	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	604	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	605	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	606	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	607	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	608	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	609	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	610	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	611	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	612	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	613	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	614	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	615	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	616	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	617	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	618	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	619	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	620	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	621	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	622	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	623	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	624	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	625	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	626	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	627	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	628	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	629	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	630	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	631	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	632	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	633	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	634	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	635	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	636	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	637	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	638	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	639	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	640	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	641	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	642	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	643	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	644	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	645	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	646	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	647	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	648	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	649	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	650	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	651	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	652	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	653	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	654	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	655	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	656	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	657	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	658	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	659	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	660	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	661	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	662	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	663	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	664	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	665	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	666	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	667	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	668	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	669	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	670	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	671	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	672	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	673	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	674	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	675	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	676	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	677	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	678	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	679	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	680	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	681	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	682	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	683	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	684	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	685	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	686	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	687	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	688	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	689	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	690	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	691	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	692	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	693	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	694	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	695	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	696	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	697	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	698	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	699	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	700	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	701	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	702	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	703	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	704	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	705	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	706	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	707	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	708	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	709	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	710	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	711	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	712	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	713	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	714	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	715	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	716	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	717	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	718	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	719	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	720	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	721	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	722	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	723	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	724	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	725	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	726	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	727	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	728	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	729	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	730	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	731	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	732	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	733	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	734	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	735	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	736	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	737	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	738	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	739	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	740	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	741	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	742	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	743	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	744	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	745	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	746	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	747	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	748	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	749	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	750	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	751	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	752	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	753	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	754	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	755	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	756	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	757	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	758	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	759	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	760	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	761	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	762	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	763	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	764	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	765	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	766	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	767	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	768	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	769	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	770	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	771	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	772	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	773	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	774	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	775	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	776	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	777	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	778	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	779	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	780	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	781	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	782	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	783	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	784	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	785	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	786	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	787	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	788	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	789	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	790	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	791	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	792	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	793	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	794	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	795	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	796	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	797	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	798	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	799	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	800	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	801	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	802	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	803	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	804	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	805	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	806	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	807	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	808	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	809	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	810	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	811	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	812	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	813	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	814	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	815	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	816	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	817	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	818	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	819	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	820	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	821	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	822	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	823	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	824	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	825	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	826	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	827	0	1	100				1						MÀt ÆÂ luy÷n c p		
-6	1	128	0	1					1						CËng Nguy÷t PhÔ Dung		
-6	1	127	0	1					1						PhÙng Nguy÷t Qu∂ Dung		
-0	11	117	0	1					1						M∆t nπ - Thµnh Ni™n L´i Ki’m		
-0	11	118	0	1					1						M∆t nπ - Thµnh Ni™n Ti’u S≠¨ng		
-0	11	119	0	1					1						M∆t nπ - Thµnh Ni™n H·a NhÀn		
-0	11	120	0	1					1						M∆t nπ - Thµnh Ni™n H∂i ß≠Íng		
-0	11	121	0	1					1						M∆t nπ - Thµnh Ni™n Kim Phong		
-6	1	908	0	1					1						HÈp M∆t nπ 		
-6	1	909	0	1					1						HÈp M∆t nπ 		
-6	1	910	0	1					1						Bao D≠Óc hoµn 		
-6	1	911	0	1					1						MÀt ÆÂ Nhi÷m vÙ ng…u nhi™n (Huy“n Thi’t Ki’m) 		
-6	1	912	0	1					1						MÀt ÆÂ Nhi÷m vÙ ng…u nhi™n (ßπi Phong ßao) 		
-6	1	913	0	1					1						MÀt ÆÂ Nhi÷m vÙ ng…u nhi™n (Kim C´ BÊng) 		
-6	1	914	0	1					1						MÀt ÆÂ Nhi÷m vÙ ng…u nhi™n (Ph∏ Thi™n K›ch) 		
-6	1	915	0	1					1						MÀt ÆÂ Nhi÷m vÙ ng…u nhi™n (Ph∏ Thi™n ChÔy) 		
-6	1	916	0	1					1						MÀt ÆÂ Nhi÷m vÙ ng…u nhi™n (B∏ V≠¨ng Ti™u) 		
-6	1	917	0	1					1						MÀt ÆÂ Nhi÷m vÙ ng…u nhi™n (TÛy Nguy÷t ßao) 		
-6	1	918	0	1					1						MÀt ÆÂ Nhi÷m vÙ ng…u nhi™n (KhÊng T≠Ìc Linh) 		
-6	1	919	0	1					1						MÀt ÆÂ Nhi÷m vÙ ng…u nhi™n (Long PhÙng Huy’t Ng‰c Trπc) 		
-6	1	920	0	1					1						MÀt ÆÂ Nhi÷m vÙ ng…u nhi™n (Thi™n Tµm HÈ Uy”n) 		
-6	1	921	0	1					1						MÀt ÆÂ Nhi÷m vÙ ng…u nhi™n (Th´ng Thi™n Ph∏t Qu∏n) 		
-6	1	922	0	1					1						MÀt ÆÂ Nhi÷m vÙ ng…u nhi™n (Y”m NhÀt kh´i) 		
-6	1	923	0	1					1						MÀt ÆÂ Nhi÷m vÙ ng…u nhi™n (Bπch Kim y™u Æ∏i) 		
-6	1	924	0	1					1						MÀt ÆÂ Nhi÷m vÙ ng…u nhi™n (Thi™n Tµm Ngoa) 		
-6	1	925	0	1					1						MÀt ÆÂ Nhi÷m vÙ ng…u nhi™n (Phi PhÙng Ngoa) 		
-6	1	926	0	1					1						HÈp ßÂng hµnh MÀt tﬁch (Kim Cang B t ph∏)		
-6	1	927	0	1					1						HÈp ßÂng hµnh MÀt tﬁch (B∏ch ßÈc B t X©m)		
-6	1	928	0	1					1						HÈp ßÂng hµnh MÀt tﬁch (B®ng Tuy’t S¨ Dung)		
-6	1	929	0	1					1						HÈp ßÂng hµnh MÀt tﬁch (Ch©n H·a Kh∏ng L˘c)		
-6	1	930	0	1					1						HÈp ßÂng hµnh MÀt tﬁch (L´i ß◊nh HÈ gi∏p)		
-6	1	931	0	1					1						HÈp ßÂng hµnh MÀt tﬁch (B◊nh Hoµ Kh› Quy’t)		
-6	1	932	0	1					1						HÈp ßÂng hµnh MÀt tﬁch (H≠ Kh´ng Thi”m ∂nh)		
-6	1	933	0	1					1						HÈp ßÂng hµnh MÀt tﬁch (HÈi Th«n T‹nh t©m)		
-6	1	934	0	1					1						HÈp ßÂng hµnh MÀt tﬁch (V´ Ni÷m V´ Kinh)		
-6	1	935	0	1					1						HÈp ßÂng hµnh MÀt tﬁch (NgÚ Hµnh V´ T≠Ìng)		
-6	1	936	0	1					1						HÈp ßÂng hµnh MÀt tﬁch (Di Kh› Phi™u Tung)		
-6	1	937	0	1					1						HÈp ßÂng hµnh MÀt tﬁch (Hoa Kh› ßi÷p VÚ)		
-6	1	938	0	1					1						HÈp ßÂng hµnh MÀt tﬁch (V´ Nh©n V´ Ng∑)		
-6	1	939	0	1					1						HÈp ßÂng hµnh MÀt tﬁch (T›nh Ngπo Tam ß´ng)		
-6	1	940	0	1					1						HÈp ßÂng hµnh MÀt tﬁch (ßi”m Huy’t Ti÷t Mπch)		
-6	1	941	0	1					1						HÈp ßÂng hµnh MÀt tﬁch (Vπn ßÈc B t PhÙc)		
-6	1	942	0	1					1						HÈp ßÂng hµnh MÀt tﬁch (Th©n Khinh Nh≠ Y’n)		
-6	1	943	0	1					1						HÈp ßÂng hµnh MÀt tﬁch (Ng≠ng ¢m Quy Nguy™n)		
-6	1	944	0	1					1						HÈp ßÂng hµnh MÀt tﬁch (Dﬁch CËt Kinh)		
-6	1	945	0	1					1						HÈp ßÂng hµnh MÀt tﬁch (ThÛc Th©n ThuÀt)		
-6	1	946	0	1					1						HÈp ßÂng hµnh MÀt tﬁch (Ho∑n Th©n ThuÀt)		
-6	1	947	0	1					1						HÈp ßÂng hµnh MÀt tﬁch (Huy“n MÙc ßﬁnh Th©n ThuÀt)		
-6	1	948	0	1					1						HÈp ßÂng hµnh MÀt tﬁch (›ch Th‰ ¢m D≠¨ng)		
-6	1	949	0	1					1	20					HÈp ßÂng hµnh MÀt tﬁch (An PhÒ Chi Ng˜)		
-6	1	950	0	1					1						HÈp ßÂng hµnh MÀt tﬁch (Tam Sinh H˜u Hπnh)		
-6	1	951	0	1					1						HÈp ßÂng hµnh MÀt tﬁch (Qu˚ M™ Ma Ho∆c)		
-6	1	952	0	1					1						HÈp ßÂng hµnh MÀt tﬁch (ßoπt M÷nh Tri“n Nhi‘u)		
-6	1	953	0	1					1						HÈp ßÂng hµnh MÀt tﬁch (Y™u HÂ Tr∏i ∂nh)		
-6	1	954	0	1					1						HÈp ßÂng hµnh MÀt tﬁch (Ho∆c Th«n Loπn T©m)		
-6	1	955	0	1					1						HÈp ßÂng hµnh MÀt tﬁch (C´ Th©n To∏i ∂nh)		
-6	1	956	0	1					1						HÈp ßÂng hµnh MÀt tﬁch (Tˆ Vong Ki B∏n)		
-6	1	957	0	1					1						HÈp ßÂng hµnh MÀt tﬁch (Th©m HÂn Ni÷m X≠Ìng)		
-6	1	958	0	1					1						HÈp ßÂng hµnh MÀt tﬁch (CÀp HÂn ChÛ)		
-6	1	959	0	1					1						HÈp ßÂng hµnh MÀt tﬁch (H„a TÒy V´ ˝)		
-6	1	960	0	1					1						HÈp ßÂng hµnh MÀt tﬁch (Dung CËt V´ Tung)		
-6	1	961	0	1					1						HÈp ßÂng hµnh MÀt tﬁch (∏m ßÈc Chi ThÒ)		
-6	1	962	0	1					1						HÈp ßÂng hµnh MÀt tﬁch (Tam PhÙc Chi Kh›)		
-6	1	963	0	1					1	3					HÈp ßÂng hµnh MÀt tﬁch (K¸ n®ng kh∏ng t›nh) 		
-6	1	964	0	1					1	24					HÈp ßÂng hµnh MÀt tﬁch (K¸ n®ng th’ giÌi) 		
-6	1	965	0	1					1	3					HÈp ßÂng hµnh MÀt tﬁch (ßÂng bπn Kim) 		
-6	1	966	0	1					1	2					HÈp ßÂng hµnh MÀt tﬁch (ßÂng bπn MÈc) 		
-6	1	967	0	1					1	2					HÈp ßÂng hµnh MÀt tﬁch (ßÂng bπn ThÒy) 		
-6	1	968	0	1					1	2					HÈp ßÂng hµnh MÀt tﬁch (ßÂng bπn H·a) 		
-6	1	969	0	1					1	3					HÈp ßÂng hµnh MÀt tﬁch (ßÂng bπn ThÊ) 		
-6	1	970	0	1					1	8					HÈp ßπi Bπch C©u Hoµn		
-6	1	971	0	1					1	8					HÈp ßπi Bπch C©u hoµn		
-6	1	972	0	1					1						HÈp M∆t nπ (Thi’u Ni™n Kim Phong, Thanh Ni™n Kim Phong) 		
-6	1	973	0	1					1						HÈp M∆t nπ (Thi’u Ni™n H∂i ß≠Íng, Thanh Ni™n H∂i ß≠Íng) 		
-6	1	974	0	1					1						HÈp M∆t nπ (Thi’u Ni™n Ti’u S≠¨ng, Thanh Ni™n Ti’u S≠¨ng) 		
-6	1	975	0	1					1						HÈp M∆t nπ (Thi’u Ni™n H·a NhÀn, Thanh Ni™n H·a NhÀn) 		
-6	1	976	0	1					1						HÈp M∆t nπ (Thi’u Ni™n L´i Ki’m, Thanh Ni™n L´i Ki’m) 		
-6	1	977	0	1					1						ßπi Bπch C©u hoµn (K¸ n®ng) 		
-6	1	995	0	1					1						HÈp L´i TËc hoµn		
-6	1	996	0	1					1						HÈp Cµn Kh´n Na Di		
-6	1	997	0	1					1						HÈp Di H◊nh Ho∏n ∂nh		
-6	1	998	0	1					1						HÈp Huy“n Thi™n H∑m T‹nh		
-6	1	999	0	1					1						HÈp B®ng Phong H∑m T‹nh		
-6	1	1000	0	1					1						HÈp Kinh nghi÷m phÔ (cao c p) 		
-6	1	1001	0	1					1						HÈp L´i Th«n Ng‰c		
-6	1	1002	0	1					1						HÈp Huy“n B®ng Ng‰c		
-6	1	1003	0	1					1						HÈp B®ng S≠¨ng Hi÷u gi∏c 		
-6	1	1004	0	1					1						HÈp Bπo L´i Hi÷u gi∏c		
-0	11	122	0	1					1						M∆t nπ - Tinh Linh		
-0	11	123	0	1					1						M∆t nπ - T©n Ni™n Hi÷p Kh∏ch		
-0	11	124	0	1					1						M∆t nπ - T©n Ni™n Hi÷p N˜ 		
-0	11	126	0	1					1						M∆t nπ - Tu«n LÈc		
-6	1	1014	0	1					1						HÈp l‘ vÀt Xanh		
-6	1	1015	0	1					1						HÈp Hoa Tuy’t		
-6	1	1016	0	1					1						Thi÷p Nh≠ ˝ 		
-6	1	1018	0	1					1						HÈp hoa		
-0	11	127	0	1					1						M∆t nπ - Tinh Linh (xanh) 		
-0	11	128	0	1					1						M∆t nπ - Tinh Linh (t›m) 		
-0	11	129	0	1					1						M∆t nπ - Tinh Linh (Æ·) 		
-0	11	130	0	1					1						M∆t nπ - Tinh Linh (vµng) 		
-0	11	131	0	1					1						M∆t nπ - §ng Giµ N´el (xanh) 		
-0	11	132	0	1					1						M∆t nπ - §ng Giµ N´el (HÂng ph n) 		
-0	11	133	0	1					1						M∆t nπ - §ng Giµ N´el (træng) 		
-0	11	134	0	1					1						M∆t nπ - §ng Giµ N´el (vµng) 		
-0	11	135	0	1					1						M∆t nπ - Thi™n S¯ Gi∏ng Sinh (xanh) 		
-0	11	136	0	1					1						M∆t nπ - Thi™n S¯ Gi∏ng Sinh (HÂng ph n) 		
-0	11	137	0	1					1						M∆t nπ - Thi™n S¯ Gi∏ng Sinh (træng) 		
-0	11	138	0	1					1						M∆t nπ - Thi™n S¯ Gi∏ng Sinh (vµng) 		
-0	11	139	0	1			40		1	2					M∆t nπ - Tr≠¨ng T´ng Ch›nh		
-0	11	140	0	1			40		1	2					M∆t nπ - Di÷u Nh≠ 		
-0	11	141	0	1			40		1	2					M∆t nπ - Li‘u Thanh Thanh		
-0	11	142	0	1			40		1	2					M∆t nπ - Phi’n Kh∏ch		
-0	11	143	0	1			5		1	4					M∆t nπ - Lam Y Y		
-0	11	144	0	1			5		1	4					M∆t nπ - CÊ B∏ch		
-0	11	145	0	1			5		1	4					M∆t nπ - ßπo Thanh Ch©n Nh©n		
-0	11	146	0	1			5		1	4					M∆t nπ - Gia LuÀt Tﬁ Ly		
-0	11	147	0	1			5		1	4					M∆t nπ - Hoµn Nhan Tuy’t Y		
-0	11	148	0	1			5		1	4					M∆t nπ - ßoan MÈc Du÷ 		
-0	11	149	0	1			5		1	4					M∆t nπ - Chung Linh TÛ 		
-0	11	150	0	1			5		1	4					M∆t nπ - Hµ Linh Phi™u		
-0	11	151	0	1			5		1	4					M∆t nπ - Mπnh Th≠¨ng L≠¨ng		
-0	11	208	0	1			5		1	4					M∆t nπ - V≠¨ng T∏ 		
-0	11	209	0	1			5		1	4					M∆t nπ - Huy“n Gi∏c ßπi S≠ 		
-0	11	210	0	1			5		1	4					M∆t nπ - ß≠Íng B t Nhi‘m		
-0	11	211	0	1			5		1	4					M∆t nπ - Bπch Doanh Doanh		
-0	11	212	0	1			5		1	4					M∆t nπ - Thanh Tuy÷t S≠ Th∏i		
-0	11	213	0	1			5		1	4					M∆t nπ - Y™n Hi”u Tr∏i		
-0	11	214	0	1			5		1	4					M∆t nπ - Hµ Nh©n Ng∑ 		
-0	11	215	0	1			5		1	4					M∆t nπ - ß¨n T≠ Nam		
-0	11	216	0	1			5		1	4					M∆t nπ - Tuy“n C¨ Tˆ 		
-0	11	217	0	1			5		1	4					M∆t nπ - Hµn M´ng		
-0	11	238	0	1			5		1	4					M∆t nπ - Thµnh Ni™n L´i Ki’m		
-0	11	239	0	1			5		1	4					M∆t nπ - Thµnh Ni™n Ti’u S≠¨ng		
-0	11	240	0	1			5		1	4					M∆t nπ - Thµnh Ni™n H·a NhÀn		
-0	11	241	0	1			5		1	4					M∆t nπ - Thµnh Ni™n H∂i ß≠Íng		
-0	11	242	0	1			5		1	4					M∆t nπ - Thµnh Ni™n Kim Phong		
-0	11	244	0	1			5		1	4					M∆t nπ - T©n Ni™n Hi÷p Kh∏ch		
-0	11	245	0	1			5		1	4					M∆t nπ - T©n Ni™n Hi÷p N˜ 		
-0	11	247	0	1			6		1	5					M∆t nπ - Tu«n LÈc		
-0	11	243	0	1			6		1	5					M∆t nπ - Tinh Linh (LÙc) 		
-0	11	248	0	1			6		1	5					M∆t nπ - Tinh Linh (xanh) 		
-0	11	249	0	1			6		1	5					M∆t nπ - Tinh Linh (t›m) 		
-0	11	250	0	1			6		1	5					M∆t nπ - Tinh Linh (Æ·) 		
-0	11	251	0	1			6		1	5					M∆t nπ - Tinh Linh (vµng) 		
-0	11	252	0	1			5		1	4					M∆t nπ - §ng Giµ N´el (xanh) 		
-0	11	253	0	1			5		1	4					M∆t nπ - §ng Giµ N´el (HÂng ph n) 		
-0	11	254	0	1			5		1	4					M∆t nπ - §ng Giµ N´el (træng) 		
-0	11	255	0	1			5		1	4					M∆t nπ - §ng Giµ N´el (vµng) 		
-0	11	256	0	1			5		1	4					M∆t nπ - Thi™n S¯ Gi∏ng Sinh (xanh) 		
-0	11	257	0	1			5		1	4					M∆t nπ - Thi™n S¯ Gi∏ng Sinh (HÂng ph n) 		
-0	11	258	0	1			5		1	4					M∆t nπ - Thi™n S¯ Gi∏ng Sinh (træng) 		
-0	11	259	0	1			5		1	4					M∆t nπ - Thi™n S¯ Gi∏ng Sinh (vµng) 		
-0	11	260	0	1			6		1	5					M∆t nπ - T´ Tı Hinh		
-0	11	261	0	1			6		1	5					M∆t nπ - Hπ Thµnh		
-0	11	262	0	1			6		1	5					M∆t nπ - ß≠Íng Thi™n T©m		
-6	1	1049	0	1					1						HÈp Thi÷p  "Nh≠ ˝"		
-6	1	1053	0	1					1						Thi÷p mµu		
-6	1	1054	0	1					1						Thi÷p ph∏o hoa		
-6	1	1055	0	1					1						HÈp Thi÷p mµu		
-6	1	1056	0	1					1	5					HÈp Thi÷p ph∏o hoa		
-0	11	264	0	1			10		1						M∆t nπ - T´ Tı Hinh (###) 		
-0	11	265	0	1			10		1						M∆t nπ - Hπ Thµnh (###) 		
-0	11	266	0	1			10		1						M∆t nπ - ß≠Íng Thi™n T©m (###) 		
-6	1	1058	0	1			1		1						L‘ vÀt t◊nh nh©n		
-0	11	267	0	1			10		1						M∆t nπ		
-0	11	268	0	1			10		1						M∆t nπ		
-0	11	269	0	1			10		1						M∆t nπ		
-0	11	270	0	1			10		1						M∆t nπ		
-0	11	271	0	1			10		1						M∆t nπ		
-0	11	272	0	1			10		1						M∆t nπ		
-0	11	273	0	1			10		1						M∆t nπ		
-0	11	152	0	1			10		1						M∆t nπ		
-0	11	153	0	1			10		1						M∆t nπ		
-0	11	154	0	1			10		1						M∆t nπ		
-0	11	274	0	1			10		1						M∆t nπ		
-0	11	275	0	1			10		1						M∆t nπ		
-0	11	276	0	1			10		1						M∆t nπ		
-0	11	277	0	1			10		1						M∆t nπ		
-0	11	278	0	1			10		1						M∆t nπ		
-0	11	279	0	1			10		1						M∆t nπ		
-0	11	280	0	1			10		1						M∆t nπ		
-0	11	155	0	1			10		1						M∆t nπ		
-0	11	156	0	1			10		1						M∆t nπ		
-0	11	157	0	1			10		1						M∆t nπ		
-0	11	281	0	1			10		1						M∆t nπ		
-0	11	282	0	1			10		1						M∆t nπ		
-0	11	283	0	1			10		1						M∆t nπ		
-0	11	284	0	1			10		1						M∆t nπ		
-0	11	285	0	1			10		1						M∆t nπ		
-0	11	286	0	1			10		1						M∆t nπ		
-0	11	287	0	1			10		1						M∆t nπ		
-0	11	160	0	1			10		1						M∆t nπ		
-0	11	161	0	1			10		1						M∆t nπ		
-0	11	162	0	1			10		1						M∆t nπ		
-0	11	288	0	1			10		1						M∆t nπ		
-0	11	289	0	1			10		1						M∆t nπ		
-0	11	290	0	1			10		1						M∆t nπ		
-0	11	291	0	1			10		1						M∆t nπ		
-0	11	292	0	1			10		1						M∆t nπ		
-0	11	293	0	1			10		1						M∆t nπ		
-0	11	294	0	1			10		1						M∆t nπ		
-0	11	163	0	1			10		1						M∆t nπ		
-0	11	167	0	1			10		1						M∆t nπ		
-0	11	168	0	1			10		1						M∆t nπ		
-0	11	295	0	1			10		1						M∆t nπ		
-0	11	296	0	1			10		1						M∆t nπ		
-0	11	297	0	1			10		1						M∆t nπ		
-0	11	298	0	1			10		1						M∆t nπ		
-0	11	299	0	1			10		1						M∆t nπ		
-0	11	300	0	1			10		1						M∆t nπ		
-0	11	301	0	1			10		1						M∆t nπ		
-0	11	170	0	1			10		1						M∆t nπ		
-0	11	171	0	1			10		1						M∆t nπ		
-0	11	173	0	1			10		1						M∆t nπ		
-0	11	302	0	1			10		1						M∆t nπ		
-0	11	303	0	1			10		1						M∆t nπ		
-0	11	304	0	1			10		1						M∆t nπ		
-0	11	305	0	1			10		1						M∆t nπ		
-0	11	306	0	1			10		1						M∆t nπ		
-0	11	307	0	1			10		1						M∆t nπ		
-0	11	308	0	1			10		1						M∆t nπ		
-0	11	174	0	1			10		1						M∆t nπ		
-0	11	175	0	1			10		1						M∆t nπ		
-0	11	184	0	1			10		1						M∆t nπ		
-0	11	309	0	1			10		1						M∆t nπ		
-0	11	310	0	1			10		1						M∆t nπ		
-0	11	311	0	1			10		1						M∆t nπ		
-0	11	312	0	1			10		1						M∆t nπ		
-0	11	313	0	1			10		1						M∆t nπ		
-0	11	314	0	1			10		1						M∆t nπ		
-0	11	315	0	1			10		1						M∆t nπ		
-0	11	185	0	1			10		1						M∆t nπ		
-0	11	186	0	1			10		1						M∆t nπ		
-0	11	187	0	1			10		1						M∆t nπ		
-0	11	316	0	1			10		1						M∆t nπ		
-0	11	317	0	1			10		1						M∆t nπ		
-0	11	318	0	1			10		1						M∆t nπ		
-0	11	319	0	1			10		1						M∆t nπ		
-0	11	320	0	1			10		1						M∆t nπ		
-0	11	321	0	1			10		1						M∆t nπ		
-0	11	322	0	1			10		1						M∆t nπ		
-0	11	188	0	1			10		1						M∆t nπ		
-0	11	189	0	1			10		1						M∆t nπ		
-0	11	191	0	1			10		1						M∆t nπ		
-0	11	323	0	1			10		1						M∆t nπ		
-0	11	324	0	1			10		1						M∆t nπ		
-0	11	325	0	1			10		1						M∆t nπ		
-0	11	326	0	1			10		1						M∆t nπ		
-0	11	327	0	1			10		1						M∆t nπ		
-0	11	328	0	1			10		1						M∆t nπ		
-0	11	329	0	1			10		1						M∆t nπ		
-0	11	192	0	1			10		1						M∆t nπ		
-0	11	193	0	1			10		1						M∆t nπ		
-0	11	196	0	1			10		1						M∆t nπ		
-0	11	330	0	1			10		1						M∆t nπ		
-0	11	331	0	1			10		1						M∆t nπ		
-0	11	332	0	1			10		1						M∆t nπ		
-0	11	333	0	1			10		1						M∆t nπ		
-0	11	334	0	1			10		1						M∆t nπ		
-0	11	335	0	1			10		1						M∆t nπ		
-0	11	336	0	1			10		1						M∆t nπ		
-0	11	337	0	1			10		1						M∆t nπ		
-0	11	197	0	1			10		1						M∆t nπ		
-0	11	198	0	1			10		1						M∆t nπ		
-6	1	1082	0	1			15		1						HÂi thµnh phÔ (nh·) 		
-6	1	1083	0	1			60		1						HÂi thµnh phÔ (lÌn) 		
-6	1	1062	0	1	50000				1						ThŒ cho phﬂng t∏n g…u		
+6	1	37	0	1					1	6					Thi√™n V∆∞∆°ng Ch√πy Ph√°p. Quy·ªÉn 1		
+6	1	38	0	1					1	6					Thi√™n V∆∞∆°ng Th∆∞∆°ng ph√°p. Quy·ªÉn 2		
+6	1	39	0	1					1	3					Thi√™n V∆∞∆°ng ƒêao ph√°p.Quy·ªÉn 3		
+6	1	56	0	1					1	3					Thi·∫øu L√¢m Quy·ªÅn Ph√°p. Quy·ªÉn 1		
+6	1	57	0	1					1	3					Thi·∫øu L√¢m C√¥n ph√°p. Quy·ªÉn 2		
+6	1	58	0	1					1	6					Thi·∫øu L√¢m ƒêao ph√°p. Quy·ªÉn 3		
+6	1	45	0	1					1	6					Phi ƒêao thu·∫≠t. Nhi·∫øp H·ªìn Nguy·ªát ·∫£nh		
+6	1	46	0	1					1	3					Phi Ti√™u thu·∫≠t. C·ª≠u Cung Phi Tinh		
+6	1	27	0	1					1	6					T·ª• Ti·ªÖn thu·∫≠t. B·∫°o V≈© L√™ Hoa		
+6	1	28	0	1					1	3					H√£m Tƒ©nh thu·∫≠t.Lo·∫°n Ho√†n K√≠ch		
+6	1	47	0	1					1	3					Ng≈© ƒê·ªôc Ch∆∞·ªüng Ph√°p. Quy·ªÉn 1		
+6	1	48	0	1					1	6					Ng≈© ƒê·ªôc ƒêao ph√°p. Quy·ªÉn 2		
+6	1	49	0	1					1	3					Ng≈© ƒê·ªôc Nhi·∫øp T√¢m thu·∫≠t. Quy·ªÉn 3		
+6	1	42	0	1					1	3					Di·ªát Ki·∫øm M·∫≠t T·ªãch		
+6	1	43	0	1					1	6					Nga Mi  Ph·∫≠t Quang Ch∆∞·ªüng M·∫≠t T·ªãch		
+6	1	59	0	1					1	3					Ph·ªï ƒê·ªô M·∫≠t T·ªãch		
+6	1	40	0	1					1	6					Th√∫y Y√™n ƒêao ph√°p		
+6	1	41	0	1					1	3					Th√∫y Y√™n Song ƒëao		
+6	1	54	0	1					1	6					C√°i Bang Ch∆∞·ªüng Ph√°p		
+6	1	55	0	1					1	6					C√°i Bang C√¥n ph√°p		
+6	1	35	0	1					1	3					V√¢n Long K√≠ch. M√¢u ph√°p		
+6	1	36	0	1					1	9					L∆∞u Tinh. ƒêao ph√°p		
+6	1	53	0	1					1	3					Nhi·∫øp H·ªìn. Ch√∫ thu·∫≠t		
+6	1	33	0	1					1	6					Th√°i C·ª±c Quy·ªÅn Ph·ªï. Quy·ªÉn 3		
+6	1	34	0	1					1	6					Th√°i C·ª±c Ki·∫øm Ph·ªï. Quy·ªÉn 2		
+6	1	50	0	1					1	6					Ng·ª± Phong thu·∫≠t		
+6	1	51	0	1					1	3					Ng·ª± L√¥i thu·∫≠t		
+6	1	52	0	1					1	3					Ng·ª± T√¢m thu·∫≠t		
+6	1	12	0	1			60		1						B√†n Nh∆∞·ª£c T√¢m Kinh		
+0	11	0	0	1			10		1						M·∫∑t n·∫° - L·∫°c Quang		
+0	11	1	0	1			10		1						M·∫∑t n·∫° - Ng√¢n Nha		
+0	11	2	0	1			10		1						M·∫∑t n·∫° - S∆∞∆°ng ƒêao		
+0	11	3	0	1			10		1						M·∫∑t n·∫° - L√£nh ƒêao		
+0	11	4	0	1			10		1						M·∫∑t n·∫° - H√†n Th∆∞∆°ng		
+0	11	5	0	1			10		1						M·∫∑t n·∫° - B√¥n L√¥i		
+0	11	6	0	1			10		1						M·∫∑t n·∫° - ƒê·ªôc B·ªô 		
+0	11	7	0	1			10		1						M·∫∑t n·∫° - Gi√°ng Ch√πy		
+0	11	8	0	1			10		1						M·∫∑t n·∫° - X√≠ch Ch∆∞·ªüng		
+0	11	9	0	1			10		1						M·∫∑t n·∫° - Lang B·ªïng		
+0	11	10	0	1					1						M·∫∑t n·∫° - Tr∆∞∆°ng T√¥ng Ch√≠nh		
+0	11	11	0	1					1						M·∫∑t n·∫° - Di·ªáu Nh∆∞ 		
+0	11	12	0	1					1						M·∫∑t n·∫° - Li·ªÖu Thanh Thanh		
+0	11	13	0	1					1						M·∫∑t n·∫° - Phi·∫øn Kh√°ch		
+0	11	14	0	1					1						M·∫∑t n·∫° - Lam Y Y		
+0	11	15	0	1					1						M·∫∑t n·∫° - C·ªï B√°ch		
+6	1	130	0	1					1						ƒê·∫°i B·∫°ch C√¢u ho√†n		
+1	0	0	0	5	3000				0						C·ª≠u Chuy·ªÉn Ho√†n H·ªìn ƒëan		
+1	1	0	0	5	3000				0						√î ƒë·∫ßu Ho√†n th·∫ßn ƒëan		
+1	2	0	0	5	4000				0						Ng≈© Hoa Ng·ªçc L·ªô Ho√†n		
+0	11	16	0	1					1						M·∫∑t n·∫° - ƒê·∫°o Thanh Ch√¢n Nh√¢n		
+0	11	17	0	1					1						M·∫∑t n·∫° - Gia Lu·∫≠t T·ªã Ly		
+0	11	18	0	1					1						M·∫∑t n·∫° - Ho√†n Nhan Tuy·∫øt Y		
+0	11	19	0	1					1						M·∫∑t n·∫° - ƒêoan M·ªôc Du·ªá 		
+0	11	20	0	1					1						M·∫∑t n·∫° - Chung Linh T√∫ 		
+0	11	21	0	1					1						M·∫∑t n·∫° - H√† Linh Phi√™u		
+0	11	22	0	1					1						M·∫∑t n·∫° - M·∫°nh Th∆∞∆°ng L∆∞∆°ng		
+6	1	135	0	1	1888888				1						Thi·ªáp Ch√∫c Ph√∫c		
+6	1	136	0	1	1888888				1						Thi·ªáp Bang Ph√°i 		
+6	1	137	0	1	1888888				1						Thi·ªáp Sinh nh·∫≠t 		
+6	1	138	0	1	2999999				1						Thi·ªáp Hoa H·ªìng		
+6	1	139	0	1	1888888				1						Thi·ªáp Gi√°ng Sinh		
+6	1	140	0	1	1888888				1						Thi·ªáp NƒÉm m·ªõi		
+6	1	141	0	1	8888888				1						Thi·ªáp Vui v·∫ª 		
+6	1	155	0	1	5000				0						T·ªëng Kim Chi√™u th∆∞ 		
+6	1	159	0	1	5000				0						Chi·∫øn k·ª≥ 		
+6	1	156	0	1				1000	0						Chi·∫øn c·ªï 		
+6	1	157	0	1				800	0						L·ªánh b√†i		
+6	1	158	0	1				1500	0						Hi·ªáu gi√°c		
+6	1	178	0	1				400	0						T·ªëng Kim Ngo·∫°i Ph·ªï ho√†n		
+6	1	179	0	1				400	0						T·ªëng Kim Ngo·∫°i ƒê·ªôc ho√†n		
+6	1	180	0	1				400	0						T·ªëng Kim Ngo·∫°i BƒÉng ho√†n		
+6	1	181	0	1				400	0						T·ªëng Kim N·ªôi Ph·ªï ho√†n		
+6	1	182	0	1				400	0						T·ªëng Kim N·ªôi ƒê·ªôc ho√†n		
+6	1	183	0	1				400	0						T·ªëng Kim N·ªôi BƒÉng ho√†n		
+6	1	184	0	1				400	0						T·ªëng Kim N·ªôi H·ªèa ho√†n		
+6	1	185	0	1				400	0						T·ªëng Kim N·ªôi L√¥i ho√†n		
+6	1	186	0	1				300	0						T·ªëng Kim Tr∆∞·ªùng M·ªánh ho√†n		
+6	1	187	0	1				300	0						T·ªëng Kim Gia B√†o ho√†n		
+6	1	188	0	1				300	0						T·ªëng Kim Cao Thi·ªÉm ho√†n		
+6	1	189	0	1				300	0						T·ªëng Kim Cao Trung ho√†n		
+6	1	190	0	1				400	0						T·ªëng Kim Phi T·ªëc ho√†n		
+6	1	191	0	1				300	0						T·ªëng Kim Ph·ªï Ph√≤ng ho√†n		
+6	1	192	0	1				300	0						T·ªëng Kim BƒÉng Ph√≤ng ho√†n		
+6	1	193	0	1				300	0						Chuy√™n d√πng cho T·ªëng Kim L√¥i ph√≤ng ho√†n		
+6	1	194	0	1				300	0						Chuy√™n d√πng cho T·ªëng Kim H·ªèa ph√≤ng ho√†n		
+6	1	195	0	1				300	0						Chuy√™n d√πng cho T·ªëng Kim ƒê·ªôc ph√≤ng ho√†n		
+6	1	212	0	1				200	0						B·ªì c√¢u 		
+6	1	214	0	1				1000	0						Kh√°ng ƒê∆°n Chi Gi√°c 		
+6	1	215	0	1				800	0						C√†n Kh√¥n T·∫°o H√≥a ƒêan (ƒë·∫°i) 		
+6	1	216	0	1				300	0						C√†n Kh√¥n T·∫°o H√≥a ƒêan (trung) 		
+6	1	217	0	1				100	0						C√†n Kh√¥n T·∫°o H√≥a ƒêan (ti·ªÉu) 		
+1	0	0	0	5	2000				0						C·ª≠u Chuy·ªÉn Ho√†n H·ªìn ƒëan		
+1	1	0	0	5	2000				0						√î ƒë·∫ßu Ho√†n th·∫ßn ƒëan		
+1	2	0	0	5	3000				0						Ng≈© Hoa Ng·ªçc L·ªô Ho√†n		
+1	4	0	0	5	200				0						Long ƒê√†m H√≥a ƒê·ªôc ƒëan		
+4	507	1	0	1				5000	0						Nh·∫°c V∆∞∆°ng H·ªìn Th·∫°ch		
+6	1	236	0	1	3000000				0						Thi·ªáp  T√¨nh nh√¢n		
+6	0	20	0	1	20000				0						Mai Kh√¥i Hoa V≈© 		
+6	0	11	0	1	10000				0						Ph√°o Hoa		
+0	11	72	0	1	3000000				1						ƒê·∫ßu √¥ng ƒë·ªãa		
+0	11	73	0	1	3000000				1						Nam S∆∞ 		
+0	11	74	0	1	3000000				1						B·∫Øc S∆∞ 		
+0	11	75	0	1	2000000				1						M·∫∑t n·∫° -  Long Ch√¢u		
+0	11	76	0	1	2000000				1						M·∫∑t n·∫° -  ƒê·∫ßu R·ªìng		
+0	11	77	0	1	2000000				1						M·∫∑t n·∫° -  Th√¢n R·ªìng		
+0	11	78	0	1	2000000				1						M·∫∑t n·∫° -  ƒêu√¥i R·ªìng		
+0	11	27	0	1	2000000				1						M·∫∑t n·∫° - Tuy·∫øt B√°o		
+0	11	30	0	1	2000000				1						M·∫∑t n·∫° - Thanh Lang		
+0	11	35	0	1	2000000				1						M·∫∑t n·∫° - Nh√≠m		
+0	11	38	0	1	2000000				1						M·∫∑t n·∫° - G·∫•u n√¢u		
+0	11	40	0	1	2000000				1						M·∫∑t n·∫° - D√£ Ng∆∞u		
+0	11	43	0	1	2000000				1						M·∫∑t n·∫° - Nh√£n K√≠nh M√£ng x√† 		
+0	11	47	0	1	5000000				1						M·∫∑t n·∫° - Kim ƒêi√™u		
+0	11	54	0	1	2000000				1						M·∫∑t n·∫° - Kim Mi√™u		
+0	11	61	0	1	2000000				1						M·∫∑t n·∫° - Kim T∆° H·∫ßu		
+0	11	65	0	1	2000000				1						M·∫∑t n·∫° - H∆∞∆°u ƒë·ªëm		
+0	11	66	0	1	2000000				1						M·∫∑t n·∫° - Heo tr·∫Øng		
+6	1	147	0	1				150	1						Huy·ªÅn Tinh Kho√°ng Th·∫°ch-Ph·∫©m ch·∫•t: 1		
+6	1	147	0	2				500	1						Huy·ªÅn Tinh Kho√°ng Th·∫°ch-Ph·∫©m ch·∫•t: 2		
+6	1	147	0	3				2250	1						Huy·ªÅn Tinh Kho√°ng Th·∫°ch-Ph·∫©m ch·∫•t: 3		
+6	1	147	0	4				9000	1						Huy·ªÅn Tinh Kho√°ng Th·∫°ch-Ph·∫©m ch·∫•t: 4		
+6	1	147	0	5				35000	1						Huy·ªÅn Tinh Kho√°ng Th·∫°ch-Ph·∫©m ch·∫•t: 5		
+6	1	147	0	6				120000	1						Huy·ªÅn Tinh Kho√°ng Th·∫°ch-Ph·∫©m ch·∫•t: 6		
+6	1	149	0	1				500	1						Huy·ªÅn Thi·∫øt Nguy√™n Kho√°ng		
+6	1	150	0	1				500	1						Kh·ªïng T∆∞·ªõc Nguy√™n Th·∫°ch (Kim) 		
+6	1	150	1	1				500	1						Kh·ªïng T∆∞·ªõc Nguy√™n Th·∫°ch (M·ªôc) 		
+6	1	150	2	1				500	1						Kh·ªïng T∆∞·ªõc Nguy√™n Th·∫°ch (Th·ªßy) 		
+6	1	150	3	1				500	1						Kh·ªïng T∆∞·ªõc Nguy√™n Th·∫°ch (H·ªèa) 		
+6	1	150	4	1				500	1						Kh·ªïng T∆∞·ªõc Nguy√™n Th·∫°ch (Th·ªï) 		
+6	1	151	0	1				500	1						M·∫≠t Ng√¢n Nguy√™n Kho√°ng		
+6	1	152	0	1				500	1						Ph√π Dung Nguy√™n Th·∫°ch (Kim) 		
+6	1	152	1	1				500	1						Ph√π Dung Nguy√™n Th·∫°ch (M·ªôc) 		
+6	1	152	2	1				500	1						Ph√π Dung Nguy√™n Th·∫°ch (Th·ªßy) 		
+6	1	152	3	1				500	1						Ph√π Dung Nguy√™n Th·∫°ch (H·ªèa) 		
+6	1	152	4	1				500	1						Ph√π Dung Nguy√™n Th·∫°ch (Th·ªï) 		
+6	1	153	0	1				500	1						Chu Sa Nguy√™n Kho√°ng		
+6	1	154	0	1				500	1						Chung Nh≈© Nguy√™n Th·∫°ch (Kim) 		
+6	1	154	1	1				500	1						Chung Nh≈© Nguy√™n Th·∫°ch (M·ªôc) 		
+6	1	154	2	1				500	1						Chung Nh≈© Nguy√™n Th·∫°ch (Th·ªßy) 		
+6	1	154	3	1				500	1						Chung Nh≈© Nguy√™n Th·∫°ch (H·ªèa) 		
+6	1	154	4	1				500	1						Chung Nh≈© Nguy√™n Th·∫°ch (Th·ªï) 		
+6	1	383	0	1				20000	1	1					ƒê·ªì ph·ªï Ho√†ng Kim - ƒê·ªãnh Qu·ªëc Thanh Sa Tr∆∞·ªùng Sam		
+6	1	384	0	1				50000	1	2					ƒê·ªì ph·ªï Ho√†ng Kim - ƒê·ªãnh Qu·ªëc √î Sa Ph√°t Qu√°n		
+6	1	385	0	1				20000	1	1					ƒê·ªì ph·ªï Ho√†ng Kim - ƒê·ªãnh Qu·ªëc X√≠ch Quy√™n Nhuy·ªÖn Ngoa		
+6	1	386	0	1				20000	1	1					ƒê·ªì ph·ªï Ho√†ng Kim - ƒê·ªãnh Qu·ªëc T·ª≠ ƒê·∫±ng H·ªô uy·ªÉn		
+6	1	387	0	1				20000	1	1					ƒê·ªì ph·ªï Ho√†ng Kim - ƒê·ªãnh Qu·ªëc Ng√¢n T√†m Y√™u ƒë√°i		
+6	1	388	0	1				50000	1	2					ƒê·ªì ph·ªï Ho√†ng Kim - An Bang BƒÉng Tinh Th·∫°ch H·∫°ng Li√™n		
+6	1	389	0	1				20000	1	2					ƒê·ªì ph·ªï Ho√†ng Kim - An Bang C√∫c Hoa Th·∫°ch Ch·ªâ ho√†n		
+6	1	390	0	1				20000	1	2					ƒê·ªì ph·ªï Ho√†ng Kim - An Bang ƒêi·ªÅn Ho√†ng Th·∫°ch Ng·ªçc B·ªôi		
+6	1	391	0	1				20000	1	2					ƒê·ªì ph·ªï Ho√†ng Kim - An Bang K√™ Huy·∫øt Th·∫°ch Gi·ªõi Ch·ªâ 		
+6	1	393	0	1				500	0						Xuy√™n T√¢m L·ªánh		
+6	1	394	0	1				500	0						ƒê·ªôc Th√≠ch l·ªánh		
+6	1	395	0	1				500	0						H√†n BƒÉng l·ªánh		
+6	1	396	0	1				500	0						ƒê·ªãa H·ªèa l·ªánh		
+6	1	397	0	1				500	0						L√¥i K√≠ch l·ªánh		
+6	1	130	0	1	3000000				1						ƒê·∫°i B·∫°ch C√¢u ho√†n		
+6	1	401	0	1	100				0						T√¢n Th·ªß thi·∫øp		
+6	1	403	0	1	200000				0						M·∫≠t ƒë·ªì n√¢ng c·∫•p Huy·ªÅn Tinh		
+6	1	404	0	1	500				0						M·∫≠t ƒë·ªì n√¢ng c·∫•p l·ªÖ V·∫≠t nƒÉm D·∫≠u		
+1	0	0	0	5	4000				0						C·ª≠u Chuy·ªÉn Ho√†n H·ªìn ƒë∆°n (V√µ l√¢m ƒë·∫°i h·ªôi) 		
+1	1	0	0	5	4000				0						√î ƒë·∫ßu Ho√†n th·∫ßn ƒë∆°n (V√µ l√¢m ƒë·∫°i h·ªôi) 		
+1	2	0	0	5	5000				0						Ng≈© Hoa Ng·ªçc L·ªô Ho√†n (V√µ l√¢m ƒë·∫°i h·ªôi) 		
+1	4	0	0	5	1000				0						Long ƒê√†m H√≥a ƒê·ªôc ƒë∆°n (V√µ l√¢m ƒë·∫°i h·ªôi) 		
+6	1	405	0	1	10000				0						M·∫≠t ƒë·ªì trao ƒë·ªïi kho√°ng th·∫°ch		
+6	1	406	0	1	500				0						M·∫≠t ƒë·ªì ch·∫ø t·∫°o kh√¥i qu√°n		
+6	1	240	0	1					1						ƒê·ªì ph·ªï Ho√†ng Kim - M·ªông Long Kim Ti Ch√≠nh H·ªìng C√† Sa		
+6	1	244	0	1					1						ƒê·ªì ph·ªï Ho√†ng Kim - Ph·ª•c Ma T·ª≠ Kim C√¥n		
+6	1	249	0	1					1						ƒê·ªì ph·ªï Ho√†ng Kim - T·ª© Kh√¥ng Gi√°ng Ma Gi·ªõi ƒêao		
+6	1	254	0	1					1						ƒê·ªì ph·ªï Ho√†ng Kim - H√°m Thi√™n Kim Ho√†n ƒê·∫°i Nh√£n Th·∫ßn Ch√πy		
+6	1	259	0	1					1						ƒê·ªì ph·ªï Ho√†ng Kim - K·∫ø Nghi·ªáp B√¥n L√¥i To√†n Long Th∆∞∆°ng		
+6	1	260	0	1					1						ƒê·ªì ph·ªï Ho√†ng Kim - K·∫ø Nghi·ªáp Huy·ªÅn V≈© Ho√†ng Kim Kh·∫£i		
+6	1	264	0	1					1						ƒê·ªì ph·ªï Ho√†ng Kim - Ng·ª± Long L∆∞·ª£ng Ng√¢n B·∫£o ƒêao		
+6	1	269	0	1					1						ƒê·ªì ph·ªï Ho√†ng Kim - V√¥ Gian ·ª∑ Thi√™n Ki·∫øm		
+6	1	277	0	1					1						ƒê·ªì ph·ªï Ho√†ng Kim - V√¥ Ma T·∫©y T∆∞·ª£ng Ng·ªçc Kh·∫•u		
+6	1	278	0	1					1						ƒê·ªì ph·ªï Ho√†ng Kim - M·∫£nh H·ªìng Truy Nhuy·ªÖn Th√°p H√†i 		
+6	1	280	0	1					1						ƒê·ªì ph·ªï Ho√†ng Kim - V√¥ Tr·∫ßn Thanh T√¢m H∆∞·ªõng Thi·ªán Ch√¢u		
+6	1	284	0	1					1						ƒê·ªì ph·ªï Ho√†ng Kim - T√™ Ho√†ng Ph·ª•ng Nghi ƒêao		
+6	1	289	0	1					1						ƒê·ªì ph·ªï Ho√†ng Kim - B√≠ch H·∫£i Uy√™n ∆Ø∆°ng Li√™n Ho√†n ƒëao		
+6	1	292	0	1					1						ƒê·ªì ph·ªï Ho√†ng Kim - B√≠ch H·∫£i H·ªìng LƒÉng Ba		
+6	1	294	0	1					1						ƒê·ªì ph·ªï Ho√†ng Kim - U Lung Kim X√† Ph√°t ƒê√°i		
+6	1	298	0	1					1						ƒê·ªì ph·ªï Ho√†ng Kim - U Lung M·∫∑c Th√π Nhuy·ªÖn L√Ω 		
+6	1	299	0	1					1						ƒê·ªì ph·ªï Ho√†ng Kim - Minh ·∫£o T√† S√°t ƒê·ªôc Nh·∫≠n		
+6	1	305	0	1					1						ƒê·ªì ph·ªï Ho√†ng Kim - Ch√∫ Ph∆∞·ª£c Di·ªát L√¥i C·∫£nh Ph√π 		
+6	1	309	0	1					1						ƒê·ªì ph·ªï Ho√†ng Kim - BƒÉng H√†n ƒê∆°n Ch·ªâ Phi ƒêao		
+6	1	314	0	1					1						ƒê·ªì ph·ªï Ho√†ng Kim - Thi√™n Quang Hoa V≈© M·∫°n Thi√™n		
+6	1	319	0	1					1						ƒê·ªì ph·ªï Ho√†ng Kim - S√¢m Hoang Phi Tinh ƒêo·∫°t H·ªìn		
+6	1	325	0	1					1						ƒê·ªì ph·ªï Ho√†ng Kim - ƒê·ªãa Ph√°ch H·∫Øc Di·ªám Xung Thi√™n Li√™n		
+6	1	330	0	1					1						ƒê·ªì ph·ªï Ho√†ng Kim - ƒê·ªìng C·ª´u Gi√°ng Long C√°i Y		
+6	1	332	0	1					1						ƒê·ªì ph·ªï Ho√†ng Kim - ƒê·ªìng C·ª´u Kh√°ng Long H·ªô Uy·ªÉn		
+6	1	334	0	1					1						ƒê·ªì ph·ªï Ho√†ng Kim - ƒê·ªãch Kh√°i L·ª•c Ng·ªçc Tr∆∞·ª£ng		
+6	1	339	0	1					1						ƒê·ªì ph·ªï Ho√†ng Kim - Ma S√°t Qu·ª∑ C·ªëc U Minh Th∆∞∆°ng		
+6	1	348	0	1					1						ƒê·ªì ph·ªï Ho√†ng Kim - Ma Ho√†ng Kim Gi√°p Kh√¥i		
+6	1	349	0	1					1						ƒê·ªì ph·ªï Ho√†ng Kim - Ma Ho√†ng √°n Xu·∫•t H·ªï H·∫°ng Khuy√™n		
+6	1	350	0	1					1						ƒê·ªì ph·ªï Ho√†ng Kim - Ma Th·ªã s∆°n  H·∫£i Phi H·ªìng L√Ω 		
+6	1	357	0	1					1						ƒê·ªì ph·ªï Ho√†ng Kim - LƒÉng Nh·∫°c V√¥ C·ª±c Huy·ªÅn Ng·ªçc B·ªôi		
+6	1	359	0	1					1						ƒê·ªì ph·ªï Ho√†ng Kim - C·∫≠p Phong Ch√¢n V≈© Ki·∫øm		
+6	1	360	0	1					1						ƒê·ªì ph·ªï Ho√†ng Kim - C·∫≠p Phong Tam Thanh Ph√π 		
+6	1	364	0	1					1						ƒê·ªì ph·ªï Ho√†ng Kim - S∆∞∆°ng Tinh Thi√™n Ni√™n H√†n Thi·∫øt		
+6	1	370	0	1					1						ƒê·ªì ph·ªï Ho√†ng Kim - L√¥i Khung Thi√™n ƒê·ªãa H·ªô Ph√π 		
+6	1	374	0	1					1						ƒê·ªì ph·ªï Ho√†ng Kim - V·ª• ·∫£o B·∫Øc Minh ƒê·∫°o Qu√°n		
+6	1	380	0	1					1						ƒê·ªì ph·ªï Ho√†ng Kim - ƒë·ªông S√°t B·∫°ch Ng·ªçc C√†n Kh√¥n B·ªôi		
+6	1	381	0	1					1						ƒê·ªì ph·ªï Ho√†ng Kim - ƒë·ªông S√°t B·∫°ch Kim T√∫ Ph·ª•ng Gi·ªõi		
+6	1	382	0	1					1						ƒê·ªì ph·ªï Ho√†ng Kim - ƒë·ªông S√°t Ph·ªâ Th√∫y Ng·ªçc H·∫°ng Khuy√™n		
+6	1	22	0	1					1	20					T·∫©y T·ªßy Kinh		
+6	1	438	0	1					1	8					Th·ªï ƒë·ªãa ph√π (s·ª≠ d·ª•ng v√¥ h·∫°n) 		
+6	1	439	0	1					1	8					T√¢m T√¢m T∆∞∆°ng √°nh Ph√π (s·ª≠ d·ª•ng v√¥ h·∫°n) 		
+6	1	440	0	1			3		1						M·∫£nh S∆°n H√† X√£ T·∫Øc (100) 		
+0	11	87	0	1					1						M·∫∑t n·∫° - V∆∞∆°ng T√° 		
+0	11	88	0	1					1						M·∫∑t n·∫° - Huy·ªÅn Gi√°c ƒê·∫°i S∆∞ 		
+0	11	89	0	1					1						M·∫∑t n·∫° - ƒê∆∞·ªùng B·∫•t Nhi·ªÖm		
+0	11	90	0	1					1						M·∫∑t n·∫° - B·∫°ch Doanh Doanh		
+0	11	91	0	1					1						M·∫∑t n·∫° - Thanh Tuy·ªát S∆∞ Th√°i		
+0	11	92	0	1					1						M·∫∑t n·∫° - Y√™n Hi·ªÉu Tr√°i		
+0	11	93	0	1					1						M·∫∑t n·∫° - H√† Nh√¢n Ng√£ 		
+0	11	94	0	1					1						M·∫∑t n·∫° - ƒê∆°n T∆∞ Nam		
+0	11	95	0	1					1						M·∫∑t n·∫° - Tuy·ªÅn C∆° T·ª≠ 		
+0	11	96	0	1					1						M·∫∑t n·∫° - H√†n M√¥ng		
+0	11	70	0	1					1						M·∫∑t n·∫° - √îng Gi√† N√¥el		
+0	11	71	0	1					1						M·∫∑t n·∫° - Thi√™n S·ª© Gi√°ng Sinh		
+0	11	33	0	1					1						M·∫∑t n·∫° - H·ªìng H·ªì 		
+6	1	447	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	448	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	449	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	450	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	451	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	452	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	453	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	454	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	455	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	456	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	457	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	458	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	459	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	460	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	461	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	462	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	463	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	464	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	465	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	466	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	467	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	468	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	469	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	470	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	471	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	472	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	473	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	474	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	475	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	476	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	477	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	478	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	479	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	480	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	481	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	482	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	483	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	484	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	485	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	486	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	487	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	488	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	489	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	490	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	491	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	492	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	493	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	494	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	495	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	496	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	497	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	498	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	499	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	500	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	501	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	502	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	503	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	504	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	505	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	506	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	507	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	508	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	509	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	510	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	511	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	512	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	513	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	514	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	515	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	516	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	517	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	518	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	519	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	520	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	521	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	522	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	523	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	524	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	525	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	526	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	527	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	528	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	529	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	530	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	531	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	532	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	533	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	534	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	535	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	536	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	537	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	538	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	539	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	540	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	541	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	542	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	543	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	544	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	545	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	546	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	547	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	548	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	549	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	550	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	551	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	552	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	553	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	554	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	555	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	556	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	557	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	558	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	559	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	560	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	561	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	562	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	563	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	564	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	565	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	566	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	567	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	568	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	569	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	570	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	571	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	572	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	573	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	574	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	575	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	576	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	577	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	578	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	579	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	580	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	581	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	582	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	583	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	584	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	585	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	586	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	587	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	588	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	589	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	590	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	591	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	592	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	593	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	594	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	595	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	596	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	597	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	598	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	599	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	600	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	601	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	602	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	603	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	604	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	605	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	606	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	607	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	608	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	609	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	610	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	611	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	612	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	613	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	614	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	615	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	616	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	617	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	618	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	619	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	620	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	621	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	622	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	623	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	624	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	625	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	626	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	627	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	628	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	629	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	630	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	631	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	632	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	633	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	634	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	635	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	636	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	637	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	638	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	639	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	640	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	641	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	642	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	643	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	644	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	645	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	646	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	647	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	648	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	649	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	650	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	651	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	652	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	653	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	654	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	655	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	656	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	657	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	658	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	659	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	660	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	661	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	662	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	663	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	664	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	665	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	666	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	667	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	668	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	669	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	670	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	671	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	672	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	673	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	674	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	675	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	676	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	677	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	678	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	679	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	680	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	681	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	682	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	683	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	684	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	685	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	686	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	687	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	688	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	689	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	690	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	691	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	692	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	693	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	694	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	695	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	696	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	697	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	698	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	699	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	700	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	701	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	702	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	703	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	704	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	705	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	706	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	707	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	708	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	709	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	710	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	711	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	712	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	713	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	714	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	715	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	716	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	717	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	718	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	719	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	720	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	721	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	722	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	723	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	724	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	725	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	726	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	727	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	728	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	729	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	730	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	731	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	732	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	733	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	734	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	735	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	736	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	737	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	738	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	739	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	740	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	741	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	742	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	743	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	744	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	745	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	746	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	747	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	748	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	749	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	750	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	751	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	752	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	753	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	754	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	755	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	756	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	757	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	758	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	759	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	760	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	761	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	762	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	763	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	764	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	765	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	766	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	767	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	768	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	769	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	770	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	771	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	772	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	773	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	774	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	775	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	776	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	777	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	778	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	779	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	780	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	781	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	782	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	783	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	784	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	785	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	786	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	787	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	788	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	789	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	790	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	791	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	792	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	793	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	794	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	795	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	796	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	797	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	798	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	799	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	800	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	801	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	802	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	803	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	804	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	805	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	806	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	807	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	808	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	809	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	810	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	811	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	812	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	813	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	814	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	815	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	816	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	817	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	818	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	819	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	820	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	821	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	822	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	823	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	824	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	825	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	826	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	827	0	1	100				1						M·∫≠t ƒë·ªì luy·ªán c·∫•p		
+6	1	128	0	1					1						C·ªëng Nguy·ªát Ph√π Dung		
+6	1	127	0	1					1						Ph·ª•ng Nguy·ªát Qu·∫£ Dung		
+0	11	117	0	1					1						M·∫∑t n·∫° - Th√†nh Ni√™n L√¥i Ki·∫øm		
+0	11	118	0	1					1						M·∫∑t n·∫° - Th√†nh Ni√™n Ti·∫øu S∆∞∆°ng		
+0	11	119	0	1					1						M·∫∑t n·∫° - Th√†nh Ni√™n H·ªèa Nh·∫≠n		
+0	11	120	0	1					1						M·∫∑t n·∫° - Th√†nh Ni√™n H·∫£i ƒê∆∞·ªùng		
+0	11	121	0	1					1						M·∫∑t n·∫° - Th√†nh Ni√™n Kim Phong		
+6	1	908	0	1					1						H·ªôp M·∫∑t n·∫° 		
+6	1	909	0	1					1						H·ªôp M·∫∑t n·∫° 		
+6	1	910	0	1					1						Bao D∆∞·ª£c ho√†n 		
+6	1	911	0	1					1						M·∫≠t ƒë·ªì Nhi·ªám v·ª• ng·∫´u nhi√™n (Huy·ªÅn Thi·∫øt Ki·∫øm) 		
+6	1	912	0	1					1						M·∫≠t ƒë·ªì Nhi·ªám v·ª• ng·∫´u nhi√™n (ƒê·∫°i Phong ƒêao) 		
+6	1	913	0	1					1						M·∫≠t ƒë·ªì Nhi·ªám v·ª• ng·∫´u nhi√™n (Kim C√¥ B·ªïng) 		
+6	1	914	0	1					1						M·∫≠t ƒë·ªì Nhi·ªám v·ª• ng·∫´u nhi√™n (Ph√° Thi√™n K√≠ch) 		
+6	1	915	0	1					1						M·∫≠t ƒë·ªì Nhi·ªám v·ª• ng·∫´u nhi√™n (Ph√° Thi√™n Ch√πy) 		
+6	1	916	0	1					1						M·∫≠t ƒë·ªì Nhi·ªám v·ª• ng·∫´u nhi√™n (B√° V∆∞∆°ng Ti√™u) 		
+6	1	917	0	1					1						M·∫≠t ƒë·ªì Nhi·ªám v·ª• ng·∫´u nhi√™n (T√∫y Nguy·ªát ƒêao) 		
+6	1	918	0	1					1						M·∫≠t ƒë·ªì Nhi·ªám v·ª• ng·∫´u nhi√™n (Kh·ªïng T∆∞·ªõc Linh) 		
+6	1	919	0	1					1						M·∫≠t ƒë·ªì Nhi·ªám v·ª• ng·∫´u nhi√™n (Long Ph·ª•ng Huy·∫øt Ng·ªçc Tr·∫°c) 		
+6	1	920	0	1					1						M·∫≠t ƒë·ªì Nhi·ªám v·ª• ng·∫´u nhi√™n (Thi√™n T√†m H·ªô Uy·ªÉn) 		
+6	1	921	0	1					1						M·∫≠t ƒë·ªì Nhi·ªám v·ª• ng·∫´u nhi√™n (Th√¥ng Thi√™n Ph√°t Qu√°n) 		
+6	1	922	0	1					1						M·∫≠t ƒë·ªì Nhi·ªám v·ª• ng·∫´u nhi√™n (Y·ªÉm Nh·∫≠t kh√¥i) 		
+6	1	923	0	1					1						M·∫≠t ƒë·ªì Nhi·ªám v·ª• ng·∫´u nhi√™n (B·∫°ch Kim y√™u ƒë√°i) 		
+6	1	924	0	1					1						M·∫≠t ƒë·ªì Nhi·ªám v·ª• ng·∫´u nhi√™n (Thi√™n T√†m Ngoa) 		
+6	1	925	0	1					1						M·∫≠t ƒë·ªì Nhi·ªám v·ª• ng·∫´u nhi√™n (Phi Ph·ª•ng Ngoa) 		
+6	1	926	0	1					1						H·ªôp ƒê·ªìng h√†nh M·∫≠t t·ªãch (Kim Cang B·∫•t ph√°)		
+6	1	927	0	1					1						H·ªôp ƒê·ªìng h√†nh M·∫≠t t·ªãch (B√°ch ƒê·ªôc B·∫•t X√¢m)		
+6	1	928	0	1					1						H·ªôp ƒê·ªìng h√†nh M·∫≠t t·ªãch (BƒÉng Tuy·∫øt S∆° Dung)		
+6	1	929	0	1					1						H·ªôp ƒê·ªìng h√†nh M·∫≠t t·ªãch (Ch√¢n H·ªèa Kh√°ng L·ª±c)		
+6	1	930	0	1					1						H·ªôp ƒê·ªìng h√†nh M·∫≠t t·ªãch (L√¥i ƒê√¨nh H·ªô gi√°p)		
+6	1	931	0	1					1						H·ªôp ƒê·ªìng h√†nh M·∫≠t t·ªãch (B√¨nh Ho√† Kh√≠ Quy·∫øt)		
+6	1	932	0	1					1						H·ªôp ƒê·ªìng h√†nh M·∫≠t t·ªãch (H∆∞ Kh√¥ng Thi·ªÉm ·∫£nh)		
+6	1	933	0	1					1						H·ªôp ƒê·ªìng h√†nh M·∫≠t t·ªãch (H·ªôi Th·∫ßn Tƒ©nh t√¢m)		
+6	1	934	0	1					1						H·ªôp ƒê·ªìng h√†nh M·∫≠t t·ªãch (V√¥ Ni·ªám V√¥ Kinh)		
+6	1	935	0	1					1						H·ªôp ƒê·ªìng h√†nh M·∫≠t t·ªãch (Ng≈© H√†nh V√¥ T∆∞·ªõng)		
+6	1	936	0	1					1						H·ªôp ƒê·ªìng h√†nh M·∫≠t t·ªãch (Di Kh√≠ Phi√™u Tung)		
+6	1	937	0	1					1						H·ªôp ƒê·ªìng h√†nh M·∫≠t t·ªãch (Hoa Kh√≠ ƒêi·ªáp V≈©)		
+6	1	938	0	1					1						H·ªôp ƒê·ªìng h√†nh M·∫≠t t·ªãch (V√¥ Nh√¢n V√¥ Ng√£)		
+6	1	939	0	1					1						H·ªôp ƒê·ªìng h√†nh M·∫≠t t·ªãch (T√≠nh Ng·∫°o Tam ƒê√¥ng)		
+6	1	940	0	1					1						H·ªôp ƒê·ªìng h√†nh M·∫≠t t·ªãch (ƒêi·ªÉm Huy·∫øt Ti·ªát M·∫°ch)		
+6	1	941	0	1					1						H·ªôp ƒê·ªìng h√†nh M·∫≠t t·ªãch (V·∫°n ƒê·ªôc B·∫•t Ph·ª•c)		
+6	1	942	0	1					1						H·ªôp ƒê·ªìng h√†nh M·∫≠t t·ªãch (Th√¢n Khinh Nh∆∞ Y·∫øn)		
+6	1	943	0	1					1						H·ªôp ƒê·ªìng h√†nh M·∫≠t t·ªãch (Ng∆∞ng √Çm Quy Nguy√™n)		
+6	1	944	0	1					1						H·ªôp ƒê·ªìng h√†nh M·∫≠t t·ªãch (D·ªãch C·ªët Kinh)		
+6	1	945	0	1					1						H·ªôp ƒê·ªìng h√†nh M·∫≠t t·ªãch (Th√∫c Th√¢n Thu·∫≠t)		
+6	1	946	0	1					1						H·ªôp ƒê·ªìng h√†nh M·∫≠t t·ªãch (Ho√£n Th√¢n Thu·∫≠t)		
+6	1	947	0	1					1						H·ªôp ƒê·ªìng h√†nh M·∫≠t t·ªãch (Huy·ªÅn M·ª•c ƒê·ªãnh Th√¢n Thu·∫≠t)		
+6	1	948	0	1					1						H·ªôp ƒê·ªìng h√†nh M·∫≠t t·ªãch (√≠ch Th·ªç √Çm D∆∞∆°ng)		
+6	1	949	0	1					1	20					H·ªôp ƒê·ªìng h√†nh M·∫≠t t·ªãch (An Ph·ªß Chi Ng·ªØ)		
+6	1	950	0	1					1						H·ªôp ƒê·ªìng h√†nh M·∫≠t t·ªãch (Tam Sinh H·ªØu H·∫°nh)		
+6	1	951	0	1					1						H·ªôp ƒê·ªìng h√†nh M·∫≠t t·ªãch (Qu·ª∑ M√™ Ma Ho·∫∑c)		
+6	1	952	0	1					1						H·ªôp ƒê·ªìng h√†nh M·∫≠t t·ªãch (ƒêo·∫°t M·ªánh Tri·ªÅn Nhi·ªÖu)		
+6	1	953	0	1					1						H·ªôp ƒê·ªìng h√†nh M·∫≠t t·ªãch (Y√™u H·ªì Tr√°i ·∫£nh)		
+6	1	954	0	1					1						H·ªôp ƒê·ªìng h√†nh M·∫≠t t·ªãch (Ho·∫∑c Th·∫ßn Lo·∫°n T√¢m)		
+6	1	955	0	1					1						H·ªôp ƒê·ªìng h√†nh M·∫≠t t·ªãch (C√¥ Th√¢n To√°i ·∫£nh)		
+6	1	956	0	1					1						H·ªôp ƒê·ªìng h√†nh M·∫≠t t·ªãch (T·ª≠ Vong Ki B√°n)		
+6	1	957	0	1					1						H·ªôp ƒê·ªìng h√†nh M·∫≠t t·ªãch (Th√¢m H·ªìn Ni·ªám X∆∞·ªõng)		
+6	1	958	0	1					1						H·ªôp ƒê·ªìng h√†nh M·∫≠t t·ªãch (C·∫≠p H·ªìn Ch√∫)		
+6	1	959	0	1					1						H·ªôp ƒê·ªìng h√†nh M·∫≠t t·ªãch (H√≥a T·ªßy V√¥ √Ω)		
+6	1	960	0	1					1						H·ªôp ƒê·ªìng h√†nh M·∫≠t t·ªãch (Dung C·ªët V√¥ Tung)		
+6	1	961	0	1					1						H·ªôp ƒê·ªìng h√†nh M·∫≠t t·ªãch (√°m ƒê·ªôc Chi Th·ªß)		
+6	1	962	0	1					1						H·ªôp ƒê·ªìng h√†nh M·∫≠t t·ªãch (Tam Ph·ª•c Chi Kh√≠)		
+6	1	963	0	1					1	3					H·ªôp ƒê·ªìng h√†nh M·∫≠t t·ªãch (K·ªπ nƒÉng kh√°ng t√≠nh) 		
+6	1	964	0	1					1	24					H·ªôp ƒê·ªìng h√†nh M·∫≠t t·ªãch (K·ªπ nƒÉng th·∫ø gi·ªõi) 		
+6	1	965	0	1					1	3					H·ªôp ƒê·ªìng h√†nh M·∫≠t t·ªãch (ƒê·ªìng b·∫°n Kim) 		
+6	1	966	0	1					1	2					H·ªôp ƒê·ªìng h√†nh M·∫≠t t·ªãch (ƒê·ªìng b·∫°n M·ªôc) 		
+6	1	967	0	1					1	2					H·ªôp ƒê·ªìng h√†nh M·∫≠t t·ªãch (ƒê·ªìng b·∫°n Th·ªßy) 		
+6	1	968	0	1					1	2					H·ªôp ƒê·ªìng h√†nh M·∫≠t t·ªãch (ƒê·ªìng b·∫°n H·ªèa) 		
+6	1	969	0	1					1	3					H·ªôp ƒê·ªìng h√†nh M·∫≠t t·ªãch (ƒê·ªìng b·∫°n Th·ªï) 		
+6	1	970	0	1					1	8					H·ªôp ƒê·∫°i B·∫°ch C√¢u Ho√†n		
+6	1	971	0	1					1	8					H·ªôp ƒê·∫°i B·∫°ch C√¢u ho√†n		
+6	1	972	0	1					1						H·ªôp M·∫∑t n·∫° (Thi·∫øu Ni√™n Kim Phong, Thanh Ni√™n Kim Phong) 		
+6	1	973	0	1					1						H·ªôp M·∫∑t n·∫° (Thi·∫øu Ni√™n H·∫£i ƒê∆∞·ªùng, Thanh Ni√™n H·∫£i ƒê∆∞·ªùng) 		
+6	1	974	0	1					1						H·ªôp M·∫∑t n·∫° (Thi·∫øu Ni√™n Ti·∫øu S∆∞∆°ng, Thanh Ni√™n Ti·∫øu S∆∞∆°ng) 		
+6	1	975	0	1					1						H·ªôp M·∫∑t n·∫° (Thi·∫øu Ni√™n H·ªèa Nh·∫≠n, Thanh Ni√™n H·ªèa Nh·∫≠n) 		
+6	1	976	0	1					1						H·ªôp M·∫∑t n·∫° (Thi·∫øu Ni√™n L√¥i Ki·∫øm, Thanh Ni√™n L√¥i Ki·∫øm) 		
+6	1	977	0	1					1						ƒê·∫°i B·∫°ch C√¢u ho√†n (K·ªπ nƒÉng) 		
+6	1	995	0	1					1						H·ªôp L√¥i T·ªëc ho√†n		
+6	1	996	0	1					1						H·ªôp C√†n Kh√¥n Na Di		
+6	1	997	0	1					1						H·ªôp Di H√¨nh Ho√°n ·∫£nh		
+6	1	998	0	1					1						H·ªôp Huy·ªÅn Thi√™n H√£m Tƒ©nh		
+6	1	999	0	1					1						H·ªôp BƒÉng Phong H√£m Tƒ©nh		
+6	1	1000	0	1					1						H·ªôp Kinh nghi·ªám ph√π (cao c·∫•p) 		
+6	1	1001	0	1					1						H·ªôp L√¥i Th·∫ßn Ng·ªçc		
+6	1	1002	0	1					1						H·ªôp Huy·ªÅn BƒÉng Ng·ªçc		
+6	1	1003	0	1					1						H·ªôp BƒÉng S∆∞∆°ng Hi·ªáu gi√°c 		
+6	1	1004	0	1					1						H·ªôp B·∫°o L√¥i Hi·ªáu gi√°c		
+0	11	122	0	1					1						M·∫∑t n·∫° - Tinh Linh		
+0	11	123	0	1					1						M·∫∑t n·∫° - T√¢n Ni√™n Hi·ªáp Kh√°ch		
+0	11	124	0	1					1						M·∫∑t n·∫° - T√¢n Ni√™n Hi·ªáp N·ªØ 		
+0	11	126	0	1					1						M·∫∑t n·∫° - Tu·∫ßn L·ªôc		
+6	1	1014	0	1					1						H·ªôp l·ªÖ v·∫≠t Xanh		
+6	1	1015	0	1					1						H·ªôp Hoa Tuy·∫øt		
+6	1	1016	0	1					1						Thi·ªáp Nh∆∞ √Ω 		
+6	1	1018	0	1					1						H·ªôp hoa		
+0	11	127	0	1					1						M·∫∑t n·∫° - Tinh Linh (xanh) 		
+0	11	128	0	1					1						M·∫∑t n·∫° - Tinh Linh (t√≠m) 		
+0	11	129	0	1					1						M·∫∑t n·∫° - Tinh Linh (ƒë·ªè) 		
+0	11	130	0	1					1						M·∫∑t n·∫° - Tinh Linh (v√†ng) 		
+0	11	131	0	1					1						M·∫∑t n·∫° - √îng Gi√† N√¥el (xanh) 		
+0	11	132	0	1					1						M·∫∑t n·∫° - √îng Gi√† N√¥el (H·ªìng ph·∫•n) 		
+0	11	133	0	1					1						M·∫∑t n·∫° - √îng Gi√† N√¥el (tr·∫Øng) 		
+0	11	134	0	1					1						M·∫∑t n·∫° - √îng Gi√† N√¥el (v√†ng) 		
+0	11	135	0	1					1						M·∫∑t n·∫° - Thi√™n S·ª© Gi√°ng Sinh (xanh) 		
+0	11	136	0	1					1						M·∫∑t n·∫° - Thi√™n S·ª© Gi√°ng Sinh (H·ªìng ph·∫•n) 		
+0	11	137	0	1					1						M·∫∑t n·∫° - Thi√™n S·ª© Gi√°ng Sinh (tr·∫Øng) 		
+0	11	138	0	1					1						M·∫∑t n·∫° - Thi√™n S·ª© Gi√°ng Sinh (v√†ng) 		
+0	11	139	0	1			40		1	2					M·∫∑t n·∫° - Tr∆∞∆°ng T√¥ng Ch√≠nh		
+0	11	140	0	1			40		1	2					M·∫∑t n·∫° - Di·ªáu Nh∆∞ 		
+0	11	141	0	1			40		1	2					M·∫∑t n·∫° - Li·ªÖu Thanh Thanh		
+0	11	142	0	1			40		1	2					M·∫∑t n·∫° - Phi·∫øn Kh√°ch		
+0	11	143	0	1			5		1	4					M·∫∑t n·∫° - Lam Y Y		
+0	11	144	0	1			5		1	4					M·∫∑t n·∫° - C·ªï B√°ch		
+0	11	145	0	1			5		1	4					M·∫∑t n·∫° - ƒê·∫°o Thanh Ch√¢n Nh√¢n		
+0	11	146	0	1			5		1	4					M·∫∑t n·∫° - Gia Lu·∫≠t T·ªã Ly		
+0	11	147	0	1			5		1	4					M·∫∑t n·∫° - Ho√†n Nhan Tuy·∫øt Y		
+0	11	148	0	1			5		1	4					M·∫∑t n·∫° - ƒêoan M·ªôc Du·ªá 		
+0	11	149	0	1			5		1	4					M·∫∑t n·∫° - Chung Linh T√∫ 		
+0	11	150	0	1			5		1	4					M·∫∑t n·∫° - H√† Linh Phi√™u		
+0	11	151	0	1			5		1	4					M·∫∑t n·∫° - M·∫°nh Th∆∞∆°ng L∆∞∆°ng		
+0	11	208	0	1			5		1	4					M·∫∑t n·∫° - V∆∞∆°ng T√° 		
+0	11	209	0	1			5		1	4					M·∫∑t n·∫° - Huy·ªÅn Gi√°c ƒê·∫°i S∆∞ 		
+0	11	210	0	1			5		1	4					M·∫∑t n·∫° - ƒê∆∞·ªùng B·∫•t Nhi·ªÖm		
+0	11	211	0	1			5		1	4					M·∫∑t n·∫° - B·∫°ch Doanh Doanh		
+0	11	212	0	1			5		1	4					M·∫∑t n·∫° - Thanh Tuy·ªát S∆∞ Th√°i		
+0	11	213	0	1			5		1	4					M·∫∑t n·∫° - Y√™n Hi·ªÉu Tr√°i		
+0	11	214	0	1			5		1	4					M·∫∑t n·∫° - H√† Nh√¢n Ng√£ 		
+0	11	215	0	1			5		1	4					M·∫∑t n·∫° - ƒê∆°n T∆∞ Nam		
+0	11	216	0	1			5		1	4					M·∫∑t n·∫° - Tuy·ªÅn C∆° T·ª≠ 		
+0	11	217	0	1			5		1	4					M·∫∑t n·∫° - H√†n M√¥ng		
+0	11	238	0	1			5		1	4					M·∫∑t n·∫° - Th√†nh Ni√™n L√¥i Ki·∫øm		
+0	11	239	0	1			5		1	4					M·∫∑t n·∫° - Th√†nh Ni√™n Ti·∫øu S∆∞∆°ng		
+0	11	240	0	1			5		1	4					M·∫∑t n·∫° - Th√†nh Ni√™n H·ªèa Nh·∫≠n		
+0	11	241	0	1			5		1	4					M·∫∑t n·∫° - Th√†nh Ni√™n H·∫£i ƒê∆∞·ªùng		
+0	11	242	0	1			5		1	4					M·∫∑t n·∫° - Th√†nh Ni√™n Kim Phong		
+0	11	244	0	1			5		1	4					M·∫∑t n·∫° - T√¢n Ni√™n Hi·ªáp Kh√°ch		
+0	11	245	0	1			5		1	4					M·∫∑t n·∫° - T√¢n Ni√™n Hi·ªáp N·ªØ 		
+0	11	247	0	1			6		1	5					M·∫∑t n·∫° - Tu·∫ßn L·ªôc		
+0	11	243	0	1			6		1	5					M·∫∑t n·∫° - Tinh Linh (L·ª•c) 		
+0	11	248	0	1			6		1	5					M·∫∑t n·∫° - Tinh Linh (xanh) 		
+0	11	249	0	1			6		1	5					M·∫∑t n·∫° - Tinh Linh (t√≠m) 		
+0	11	250	0	1			6		1	5					M·∫∑t n·∫° - Tinh Linh (ƒë·ªè) 		
+0	11	251	0	1			6		1	5					M·∫∑t n·∫° - Tinh Linh (v√†ng) 		
+0	11	252	0	1			5		1	4					M·∫∑t n·∫° - √îng Gi√† N√¥el (xanh) 		
+0	11	253	0	1			5		1	4					M·∫∑t n·∫° - √îng Gi√† N√¥el (H·ªìng ph·∫•n) 		
+0	11	254	0	1			5		1	4					M·∫∑t n·∫° - √îng Gi√† N√¥el (tr·∫Øng) 		
+0	11	255	0	1			5		1	4					M·∫∑t n·∫° - √îng Gi√† N√¥el (v√†ng) 		
+0	11	256	0	1			5		1	4					M·∫∑t n·∫° - Thi√™n S·ª© Gi√°ng Sinh (xanh) 		
+0	11	257	0	1			5		1	4					M·∫∑t n·∫° - Thi√™n S·ª© Gi√°ng Sinh (H·ªìng ph·∫•n) 		
+0	11	258	0	1			5		1	4					M·∫∑t n·∫° - Thi√™n S·ª© Gi√°ng Sinh (tr·∫Øng) 		
+0	11	259	0	1			5		1	4					M·∫∑t n·∫° - Thi√™n S·ª© Gi√°ng Sinh (v√†ng) 		
+0	11	260	0	1			6		1	5					M·∫∑t n·∫° - T√¥ T·ª´ Hinh		
+0	11	261	0	1			6		1	5					M·∫∑t n·∫° - H·∫° Th√†nh		
+0	11	262	0	1			6		1	5					M·∫∑t n·∫° - ƒê∆∞·ªùng Thi√™n T√¢m		
+6	1	1049	0	1					1						H·ªôp Thi·ªáp  "Nh∆∞ √Ω"		
+6	1	1053	0	1					1						Thi·ªáp m√†u		
+6	1	1054	0	1					1						Thi·ªáp ph√°o hoa		
+6	1	1055	0	1					1						H·ªôp Thi·ªáp m√†u		
+6	1	1056	0	1					1	5					H·ªôp Thi·ªáp ph√°o hoa		
+0	11	264	0	1			10		1						M·∫∑t n·∫° - T√¥ T·ª´ Hinh (###) 		
+0	11	265	0	1			10		1						M·∫∑t n·∫° - H·∫° Th√†nh (###) 		
+0	11	266	0	1			10		1						M·∫∑t n·∫° - ƒê∆∞·ªùng Thi√™n T√¢m (###) 		
+6	1	1058	0	1			1		1						L·ªÖ v·∫≠t t√¨nh nh√¢n		
+0	11	267	0	1			10		1						M·∫∑t n·∫°		
+0	11	268	0	1			10		1						M·∫∑t n·∫°		
+0	11	269	0	1			10		1						M·∫∑t n·∫°		
+0	11	270	0	1			10		1						M·∫∑t n·∫°		
+0	11	271	0	1			10		1						M·∫∑t n·∫°		
+0	11	272	0	1			10		1						M·∫∑t n·∫°		
+0	11	273	0	1			10		1						M·∫∑t n·∫°		
+0	11	152	0	1			10		1						M·∫∑t n·∫°		
+0	11	153	0	1			10		1						M·∫∑t n·∫°		
+0	11	154	0	1			10		1						M·∫∑t n·∫°		
+0	11	274	0	1			10		1						M·∫∑t n·∫°		
+0	11	275	0	1			10		1						M·∫∑t n·∫°		
+0	11	276	0	1			10		1						M·∫∑t n·∫°		
+0	11	277	0	1			10		1						M·∫∑t n·∫°		
+0	11	278	0	1			10		1						M·∫∑t n·∫°		
+0	11	279	0	1			10		1						M·∫∑t n·∫°		
+0	11	280	0	1			10		1						M·∫∑t n·∫°		
+0	11	155	0	1			10		1						M·∫∑t n·∫°		
+0	11	156	0	1			10		1						M·∫∑t n·∫°		
+0	11	157	0	1			10		1						M·∫∑t n·∫°		
+0	11	281	0	1			10		1						M·∫∑t n·∫°		
+0	11	282	0	1			10		1						M·∫∑t n·∫°		
+0	11	283	0	1			10		1						M·∫∑t n·∫°		
+0	11	284	0	1			10		1						M·∫∑t n·∫°		
+0	11	285	0	1			10		1						M·∫∑t n·∫°		
+0	11	286	0	1			10		1						M·∫∑t n·∫°		
+0	11	287	0	1			10		1						M·∫∑t n·∫°		
+0	11	160	0	1			10		1						M·∫∑t n·∫°		
+0	11	161	0	1			10		1						M·∫∑t n·∫°		
+0	11	162	0	1			10		1						M·∫∑t n·∫°		
+0	11	288	0	1			10		1						M·∫∑t n·∫°		
+0	11	289	0	1			10		1						M·∫∑t n·∫°		
+0	11	290	0	1			10		1						M·∫∑t n·∫°		
+0	11	291	0	1			10		1						M·∫∑t n·∫°		
+0	11	292	0	1			10		1						M·∫∑t n·∫°		
+0	11	293	0	1			10		1						M·∫∑t n·∫°		
+0	11	294	0	1			10		1						M·∫∑t n·∫°		
+0	11	163	0	1			10		1						M·∫∑t n·∫°		
+0	11	167	0	1			10		1						M·∫∑t n·∫°		
+0	11	168	0	1			10		1						M·∫∑t n·∫°		
+0	11	295	0	1			10		1						M·∫∑t n·∫°		
+0	11	296	0	1			10		1						M·∫∑t n·∫°		
+0	11	297	0	1			10		1						M·∫∑t n·∫°		
+0	11	298	0	1			10		1						M·∫∑t n·∫°		
+0	11	299	0	1			10		1						M·∫∑t n·∫°		
+0	11	300	0	1			10		1						M·∫∑t n·∫°		
+0	11	301	0	1			10		1						M·∫∑t n·∫°		
+0	11	170	0	1			10		1						M·∫∑t n·∫°		
+0	11	171	0	1			10		1						M·∫∑t n·∫°		
+0	11	173	0	1			10		1						M·∫∑t n·∫°		
+0	11	302	0	1			10		1						M·∫∑t n·∫°		
+0	11	303	0	1			10		1						M·∫∑t n·∫°		
+0	11	304	0	1			10		1						M·∫∑t n·∫°		
+0	11	305	0	1			10		1						M·∫∑t n·∫°		
+0	11	306	0	1			10		1						M·∫∑t n·∫°		
+0	11	307	0	1			10		1						M·∫∑t n·∫°		
+0	11	308	0	1			10		1						M·∫∑t n·∫°		
+0	11	174	0	1			10		1						M·∫∑t n·∫°		
+0	11	175	0	1			10		1						M·∫∑t n·∫°		
+0	11	184	0	1			10		1						M·∫∑t n·∫°		
+0	11	309	0	1			10		1						M·∫∑t n·∫°		
+0	11	310	0	1			10		1						M·∫∑t n·∫°		
+0	11	311	0	1			10		1						M·∫∑t n·∫°		
+0	11	312	0	1			10		1						M·∫∑t n·∫°		
+0	11	313	0	1			10		1						M·∫∑t n·∫°		
+0	11	314	0	1			10		1						M·∫∑t n·∫°		
+0	11	315	0	1			10		1						M·∫∑t n·∫°		
+0	11	185	0	1			10		1						M·∫∑t n·∫°		
+0	11	186	0	1			10		1						M·∫∑t n·∫°		
+0	11	187	0	1			10		1						M·∫∑t n·∫°		
+0	11	316	0	1			10		1						M·∫∑t n·∫°		
+0	11	317	0	1			10		1						M·∫∑t n·∫°		
+0	11	318	0	1			10		1						M·∫∑t n·∫°		
+0	11	319	0	1			10		1						M·∫∑t n·∫°		
+0	11	320	0	1			10		1						M·∫∑t n·∫°		
+0	11	321	0	1			10		1						M·∫∑t n·∫°		
+0	11	322	0	1			10		1						M·∫∑t n·∫°		
+0	11	188	0	1			10		1						M·∫∑t n·∫°		
+0	11	189	0	1			10		1						M·∫∑t n·∫°		
+0	11	191	0	1			10		1						M·∫∑t n·∫°		
+0	11	323	0	1			10		1						M·∫∑t n·∫°		
+0	11	324	0	1			10		1						M·∫∑t n·∫°		
+0	11	325	0	1			10		1						M·∫∑t n·∫°		
+0	11	326	0	1			10		1						M·∫∑t n·∫°		
+0	11	327	0	1			10		1						M·∫∑t n·∫°		
+0	11	328	0	1			10		1						M·∫∑t n·∫°		
+0	11	329	0	1			10		1						M·∫∑t n·∫°		
+0	11	192	0	1			10		1						M·∫∑t n·∫°		
+0	11	193	0	1			10		1						M·∫∑t n·∫°		
+0	11	196	0	1			10		1						M·∫∑t n·∫°		
+0	11	330	0	1			10		1						M·∫∑t n·∫°		
+0	11	331	0	1			10		1						M·∫∑t n·∫°		
+0	11	332	0	1			10		1						M·∫∑t n·∫°		
+0	11	333	0	1			10		1						M·∫∑t n·∫°		
+0	11	334	0	1			10		1						M·∫∑t n·∫°		
+0	11	335	0	1			10		1						M·∫∑t n·∫°		
+0	11	336	0	1			10		1						M·∫∑t n·∫°		
+0	11	337	0	1			10		1						M·∫∑t n·∫°		
+0	11	197	0	1			10		1						M·∫∑t n·∫°		
+0	11	198	0	1			10		1						M·∫∑t n·∫°		
+6	1	1082	0	1			15		1						H·ªìi th√†nh ph√π (nh·ªè) 		
+6	1	1083	0	1			60		1						H·ªìi th√†nh ph√π (l·ªõn) 		
+6	1	1062	0	1	50000				1						Th·∫ª cho ph√≤ng t√°n g·∫´u		

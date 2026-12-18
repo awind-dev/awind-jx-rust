@@ -1,33 +1,33 @@
-Id	WeaponType	SkillId
-1	Tay kh´ng	53
-2	Æ¨n thÒ ki’m 1	53
-3	Æ¨n thÒ ki’m 2	53
-4	Æ¨n thÒ ki’m 3	53
-5	Æ¨n thÒ Æao 1	53
-6	Æ¨n thÒ Æao 2	53
-7	Æ¨n thÒ Æao 3	53
-8	Loπi tr≠Íng th≠¨ng 1	1
-9	Loπi tr≠Íng th≠¨ng 2	1
-10	Loπi tr≠Íng th≠¨ng 3	1
-11	Loπi tr≠Íng c´n 1	1
-12	Loπi tr≠Íng c´n 2	1
-13	Loπi tr≠Íng c´n 3	1
-14	Loπi Song ki’m 1	53
-15	Loπi Song ki’m 2	53
-16	Loπi Song ki’m 3	53
-17	Loπi Song chÔy 1	53
-18	Loπi Song chÔy 2	53
-19	Loπi Song chÔy 3	53
-20	∏m kh› 	2
-21	Æ¨n thÒ ki’m 4	53
-22	Æ¨n thÒ ki’m 5	53
-23	Æ¨n thÒ Æao 4	53
-24	Æ¨n thÒ Æao 5	53
-25	Loπi tr≠Íng th≠¨ng 4	1
-26	Loπi tr≠Íng th≠¨ng 5	1
-27	Loπi tr≠Íng c´n 4	1
-28	Loπi tr≠Íng c´n 5	1
-29	Loπi Song ki’m 4	53
-30	Loπi Song ki’m 5	53
-31	Loπi Song chÔy 4	53
-32	Loπi Song chÔy 5	53
+ÔªøId	WeaponType	SkillId
+1	Tay kh√¥ng	53
+2	ƒë∆°n th·ªß ki·∫øm 1	53
+3	ƒë∆°n th·ªß ki·∫øm 2	53
+4	ƒë∆°n th·ªß ki·∫øm 3	53
+5	ƒë∆°n th·ªß ƒëao 1	53
+6	ƒë∆°n th·ªß ƒëao 2	53
+7	ƒë∆°n th·ªß ƒëao 3	53
+8	Lo·∫°i tr∆∞·ªùng th∆∞∆°ng 1	1
+9	Lo·∫°i tr∆∞·ªùng th∆∞∆°ng 2	1
+10	Lo·∫°i tr∆∞·ªùng th∆∞∆°ng 3	1
+11	Lo·∫°i tr∆∞·ªùng c√¥n 1	1
+12	Lo·∫°i tr∆∞·ªùng c√¥n 2	1
+13	Lo·∫°i tr∆∞·ªùng c√¥n 3	1
+14	Lo·∫°i Song ki·∫øm 1	53
+15	Lo·∫°i Song ki·∫øm 2	53
+16	Lo·∫°i Song ki·∫øm 3	53
+17	Lo·∫°i Song ch√πy 1	53
+18	Lo·∫°i Song ch√πy 2	53
+19	Lo·∫°i Song ch√πy 3	53
+20	√°m kh√≠ 	2
+21	ƒë∆°n th·ªß ki·∫øm 4	53
+22	ƒë∆°n th·ªß ki·∫øm 5	53
+23	ƒë∆°n th·ªß ƒëao 4	53
+24	ƒë∆°n th·ªß ƒëao 5	53
+25	Lo·∫°i tr∆∞·ªùng th∆∞∆°ng 4	1
+26	Lo·∫°i tr∆∞·ªùng th∆∞∆°ng 5	1
+27	Lo·∫°i tr∆∞·ªùng c√¥n 4	1
+28	Lo·∫°i tr∆∞·ªùng c√¥n 5	1
+29	Lo·∫°i Song ki·∫øm 4	53
+30	Lo·∫°i Song ki·∫øm 5	53
+31	Lo·∫°i Song ch√πy 4	53
+32	Lo·∫°i Song ch√πy 5	53

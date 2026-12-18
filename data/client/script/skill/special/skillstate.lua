@@ -1,4 +1,4 @@
---��״̬ͨ�ýű������ݵȼ�����ֵƽ������
+﻿--加状态通用脚本，根据等级，数值平滑上升
 if not STRING_HEAD then
 	Include("/script/lib/string.lua")
 end

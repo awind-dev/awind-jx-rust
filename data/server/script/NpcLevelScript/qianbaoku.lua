@@ -1,4 +1,4 @@
-Include("\\script\\npclevelscript\\property.lua")
+锘縄nclude("\\script\\npclevelscript\\property.lua")
 
 function GetNpcLevelData(Series,Level, StyleName, ParamStr)
 	if(ParamStr=="") then
@@ -176,7 +176,7 @@ function GetNpcLevelData(Series,Level, StyleName, ParamStr)
 		return ParamStr
 	end
 	
-	if(StyleName=="Skill1" ) then --近程五行攻击
+	if(StyleName=="Skill1" ) then --杩戠▼浜旇鏀诲嚮
 		if(Series==0) then
 			return 321
 		elseif(Series==1) then
@@ -191,7 +191,7 @@ function GetNpcLevelData(Series,Level, StyleName, ParamStr)
 		return 365
 	end
 	
-	if(StyleName=="Skill2" ) then --近程五行攻击
+	if(StyleName=="Skill2" ) then --杩戠▼浜旇鏀诲嚮
 		if(Series==0) then
 			return 325
 		elseif(Series==1) then
@@ -206,7 +206,7 @@ function GetNpcLevelData(Series,Level, StyleName, ParamStr)
 		return 368
 	end
 
-	if(StyleName=="Skill3" ) then --近程五行攻击
+	if(StyleName=="Skill3" ) then --杩戠▼浜旇鏀诲嚮
 		if(Series==0) then
 			return 325
 		elseif(Series==1) then
@@ -221,7 +221,7 @@ function GetNpcLevelData(Series,Level, StyleName, ParamStr)
 		return 372
 	end
 	
-	if(StyleName=="Skill4" ) then --近程五行攻击
+	if(StyleName=="Skill4" ) then --杩戠▼浜旇鏀诲嚮
 		if(Series==0) then
 			return 40
 		elseif(Series==1) then

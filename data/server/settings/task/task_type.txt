@@ -1,5 +1,5 @@
-TaskType	ConditionFile	EntityFile	AwardFile	TalkFile
-NgÉu nhiªn_§èi tho¹i	settings\task\random\talk\condition.txt	settings\task\random\talk\entity.txt	settings\task\random\talk\award.txt	settings\task\random\talk\talk.txt
-NgÉu nhiªn_Thu thËp	settings\task\random\coll\condition.txt	settings\task\random\coll\entity.txt	settings\task\random\coll\award.txt	settings\task\random\coll\talk.txt
-NgÉu nhiªn_S¸t qu¸i	settings\task\random\kill\condition.txt	settings\task\random\kill\entity.txt	settings\task\random\kill\award.txt	settings\task\random\kill\talk.txt
-NgÉu nhiªn_MËt §å	settings\task\random\next\condition.txt	settings\task\random\next\entity.txt	settings\task\random\next\award.txt	settings\task\random\next\talk.txt
+ï»¿TaskType	ConditionFile	EntityFile	AwardFile	TalkFile
+Ngáº«u nhiÃªn_Äá»‘i thoáº¡i	settings\task\random\talk\condition.txt	settings\task\random\talk\entity.txt	settings\task\random\talk\award.txt	settings\task\random\talk\talk.txt
+Ngáº«u nhiÃªn_Thu tháº­p	settings\task\random\coll\condition.txt	settings\task\random\coll\entity.txt	settings\task\random\coll\award.txt	settings\task\random\coll\talk.txt
+Ngáº«u nhiÃªn_SÃ¡t quÃ¡i	settings\task\random\kill\condition.txt	settings\task\random\kill\entity.txt	settings\task\random\kill\award.txt	settings\task\random\kill\talk.txt
+Ngáº«u nhiÃªn_Máº­t Äá»“	settings\task\random\next\condition.txt	settings\task\random\next\entity.txt	settings\task\random\next\award.txt	settings\task\random\next\talk.txt

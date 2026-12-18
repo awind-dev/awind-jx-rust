@@ -1,4 +1,4 @@
---description: Îäµ±ÅÉ³öÊ¦ÈÎÎñ Îäµ±É½±¦Ïä1
+ï»¿--description: æ­¦å½“æ´¾å‡ºå¸ˆä»»åŠ¡ æ­¦å½“å±±å®ç®±1
 --author: yuanlan	
 --date: 2003/5/17
 
@@ -11,25 +11,25 @@ UTask_wdsub03 = GetTask(18);
 UTask_wdsub04 = GetTask(19);
 	
 if (UTask_wd < 62) then	
-Say("Î´½ÓÈÎÎñ£¬ÄãÎŞ·¨´ò¿ª´Ë±¦Ïä¡£", 0)
+Say("æœªæ¥ä»»åŠ¡ï¼Œä½ æ— æ³•æ‰“å¼€æ­¤å®ç®±ã€‚", 0)
 end;
 	
 if (UTask_wd == 62) then
 	if (UTask_wdsub02 == 0) then 
-		Say("±¦Ïä£º×î½üÇ°ÏßËÎ¾üÓªÖĞ<color=Red>ÎÁÒß<color>ÂûÑÓ£¬ĞèÒªµ½<color=Red>ÏåÑô³Ç<color>ÖĞÕÒ<color=Red>Ò©µêÀÏ°å<color>°ïÃ¦½â¾ö¡£", 0)
-		Msg2Player("×î½üÇ°ÏßËÎ¾üÓªÖĞÎÁÒßÂûÑÓ£¬ĞèÒªµ½ÏåÑô³ÇÖĞÕÒÒ©µêÀÏ°å°ïÃ¦½â¾ö¡£")
+		Say("å®ç®±ï¼šæœ€è¿‘å‰çº¿å®‹å†›è¥ä¸­<color=Red>ç˜Ÿç–«<color>è”“å»¶ï¼Œéœ€è¦åˆ°<color=Red>è¥„é˜³åŸ<color>ä¸­æ‰¾<color=Red>è¯åº—è€æ¿<color>å¸®å¿™è§£å†³ã€‚", 0)
+		Msg2Player("æœ€è¿‘å‰çº¿å®‹å†›è¥ä¸­ç˜Ÿç–«è”“å»¶ï¼Œéœ€è¦åˆ°è¥„é˜³åŸä¸­æ‰¾è¯åº—è€æ¿å¸®å¿™è§£å†³ã€‚")
 		SetTask(17, 2)	
 	return	
 	end
 	if (UTask_wdsub02 > 0) and (UTask_wdsub02 < 8)then 
-		Say("±¦Ïä£º<color=Red>ÎÁÒß<color>»¹ÔÚÂûÑÓÖĞ¡­¡­", 0)
-		Msg2Player("ÎÁÒß»¹ÔÚÂûÑÓÖĞ¡­¡­")
+		Say("å®ç®±ï¼š<color=Red>ç˜Ÿç–«<color>è¿˜åœ¨è”“å»¶ä¸­â€¦â€¦", 0)
+		Msg2Player("ç˜Ÿç–«è¿˜åœ¨è”“å»¶ä¸­â€¦â€¦")
 	return	
 	end
 	if (UTask_wdsub02 == 8) then 
-		AddEventItem("ÓñÇåÕæ¾­")
-		Say("<color=Red>ÎÁÒß<color>ÒÑ³ı£¬´ò¿ª±¦Ïä£¬·¢ÏÖÒ»±¾<color=Red>¡¶ÓñÇåÕæ¾­¡·<color>¡£", 0)
-		Msg2Player("ÎÁÒßÒÑ³ı£¬µÃµ½¡¶ÓñÇåÕæ¾­¡·Ò»²¿¡£")
+		AddEventItem("ç‰æ¸…çœŸç»")
+		Say("<color=Red>ç˜Ÿç–«<color>å·²é™¤ï¼Œæ‰“å¼€å®ç®±ï¼Œå‘ç°ä¸€æœ¬<color=Red>ã€Šç‰æ¸…çœŸç»ã€‹<color>ã€‚", 0)
+		Msg2Player("ç˜Ÿç–«å·²é™¤ï¼Œå¾—åˆ°ã€Šç‰æ¸…çœŸç»ã€‹ä¸€éƒ¨ã€‚")
 		SetTask(17, 10)
 		if (UTask_wdsub03 == 10) and (UTask_wdsub04 == 10) then 		
 			SetTask(5, 65)	
@@ -37,12 +37,12 @@ if (UTask_wd == 62) then
 	return	
 	end
 	if (UTask_wdsub02 == 10) then 
-		Say("±¦ÏäÒÑ¿Õ¡£", 0)		
+		Say("å®ç®±å·²ç©ºã€‚", 0)		
 	end
 end
 
 if (UTask_wd > 62) then	
-Say("±¦ÏäÒÑ¿Õ¡£", 0)
+Say("å®ç®±å·²ç©ºã€‚", 0)
 end;
 
 end;

@@ -1,9 +1,9 @@
--- Ôö¼ÓÑªÁ¿¡¢ÄÚÁ¦µÈ×´Ì¬Á¿ÉÏÏŞµÄ¼¼ÄÜ¼¶±ğ¹«Ê½
--- ×´Ì¬Á¿ÉÏÏŞÔö¼Ó£¨ÊıÖµ£©¹«Ê½£ºÖğ¼¶µİÔö100µã×´Ì¬Á¿
+ï»¿-- å¢åŠ è¡€é‡ã€å†…åŠ›ç­‰çŠ¶æ€é‡ä¸Šé™çš„æŠ€èƒ½çº§åˆ«å…¬å¼
+-- çŠ¶æ€é‡ä¸Šé™å¢åŠ ï¼ˆæ•°å€¼ï¼‰å…¬å¼ï¼šé€çº§é€’å¢100ç‚¹çŠ¶æ€é‡
 
 Include("\\script\\skill\\param2string.lua")
 
-DEFAULT_ENHANCE_TIME = 5*60*18;	-- Ä¬ÈÏ×´Ì¬Á¿Ìá¸ß×´Ì¬Î¬³ÖÊ±¼ä£¨300Ãë£©£¬¿É¸ù¾İ¾ßÌåÊ¹ÓÃĞèÒªÔÚµ÷ÓÃAddSkillStateÊ±Ö¸¶¨Ê±¼ä
+DEFAULT_ENHANCE_TIME = 5*60*18;	-- é»˜è®¤çŠ¶æ€é‡æé«˜çŠ¶æ€ç»´æŒæ—¶é—´ï¼ˆ300ç§’ï¼‰ï¼Œå¯æ ¹æ®å…·ä½“ä½¿ç”¨éœ€è¦åœ¨è°ƒç”¨AddSkillStateæ—¶æŒ‡å®šæ—¶é—´
 
 function GetSkillLevelData(levelname, data, level)
 	if (levelname == "lifemax_p") then
@@ -16,7 +16,7 @@ function GetSkillLevelData(levelname, data, level)
 	return strNull
 end
 
--- ×´Ì¬Á¿Ôö¼Ó£¨ÊıÖµ£©¹«Ê½
+-- çŠ¶æ€é‡å¢åŠ ï¼ˆæ•°å€¼ï¼‰å…¬å¼
 function GetLife_P(level)
 	local life_add = 10 + 10*level
 	return Param2String(life_add, DEFAULT_ENHANCE_TIME, 0);

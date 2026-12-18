@@ -1,112 +1,112 @@
-Num	Name	Quality	Genre	Detail	Particular	Level	GoodsFive	Magiclevel	TaskValue
-100	Ti�n Th�o L� 	0	6	1	71	0	1	0	10000
-200	Ti�n Th�o L� 	0	6	1	71	0	1	0	10000
-300	Ti�n Th�o L� 	0	6	1	71	0	1	0	10000
-400	Ti�n Th�o L� 	0	6	1	71	0	1	0	10000
-500	Ti�n Th�o L� 	0	6	1	71	0	1	0	10000
-600	Ti�n Th�o L� 	0	6	1	71	0	1	0	10000
-700	Ti�n Th�o L� 	0	6	1	71	0	1	0	10000
-800	Ti�n Th�o L� 	0	6	1	71	0	1	0	10000
-900	Ti�n Th�o L� 	0	6	1	71	0	1	0	10000
-1000	T� Th�y Tinh	0	4	239	1	0	1	0	10000
-1000	Lam Th�y Tinh	0	4	238	1	0	1	0	10000
-1000	L�c Th�y Tinh	0	4	240	1	0	1	0	10000
-1100	Ti�n Th�o L� 	0	6	1	71	0	1	0	10000
-1200	Ti�n Th�o L� 	0	6	1	71	0	1	0	10000
-1300	Ti�n Th�o L� 	0	6	1	71	0	1	0	10000
-1400	Ti�n Th�o L� 	0	6	1	71	0	1	0	10000
-1500	Ti�n Th�o L� 	0	6	1	71	0	1	0	10000
-1600	Ti�n Th�o L� 	0	6	1	71	0	1	0	10000
-1700	Ti�n Th�o L� 	0	6	1	71	0	1	0	10000
-1800	Ti�n Th�o L� 	0	6	1	71	0	1	0	10000
-1900	Ti�n Th�o L� 	0	6	1	71	0	1	0	10000
-2000	Tinh H�ng B�o Th�ch	0	4	353	1	0	1	0	10000
-2100	Ti�n Th�o L� 	0	6	1	71	0	1	0	10000
-2200	Ti�n Th�o L� 	0	6	1	71	0	1	0	10000
-2300	Ti�n Th�o L� 	0	6	1	71	0	1	0	10000
-2400	Ti�n Th�o L� 	0	6	1	71	0	1	0	10000
-2500	Ti�n Th�o L� 	0	6	1	71	0	1	0	10000
-2600	Ti�n Th�o L� 	0	6	1	71	0	1	0	10000
-2700	Ti�n Th�o L� 	0	6	1	71	0	1	0	10000
-2800	Ti�n Th�o L� 	0	6	1	71	0	1	0	10000
-2900	Ti�n Th�o L� 	0	6	1	71	0	1	0	10000
-3000	T�y T�y Kinh	0	6	1	22	0	1	0	10000
-3100	Ti�n Th�o L� 	0	6	1	71	0	1	0	10000
-3200	Ti�n Th�o L� 	0	6	1	71	0	1	0	10000
-3300	Ti�n Th�o L� 	0	6	1	71	0	1	0	10000
-3400	Ti�n Th�o L� 	0	6	1	71	0	1	0	10000
-3500	Ti�n Th�o L� 	0	6	1	71	0	1	0	10000
-3600	Ti�n Th�o L� 	0	6	1	71	0	1	0	10000
-3700	Ti�n Th�o L� 	0	6	1	71	0	1	0	10000
-3800	Ti�n Th�o L� 	0	6	1	71	0	1	0	10000
-3900	Ti�n Th�o L� 	0	6	1	71	0	1	0	10000
-4000	V� L�m M�t T�ch	0	6	1	26	0	1	0	10000
-4100	Ti�n Th�o L� 	0	6	1	71	0	1	0	10000
-4200	Ti�n Th�o L� 	0	6	1	71	0	1	0	10000
-4300	Ti�n Th�o L� 	0	6	1	71	0	1	0	10000
-4400	Ti�n Th�o L� 	0	6	1	71	0	1	0	10000
-4500	Ti�n Th�o L� 	0	6	1	71	0	1	0	10000
-4600	Ti�n Th�o L� 	0	6	1	71	0	1	0	10000
-4700	Ti�n Th�o L� 	0	6	1	71	0	1	0	10000
-4800	Ti�n Th�o L� 	0	6	1	71	0	1	0	10000
-4900	Ti�n Th�o L� 	0	6	1	71	0	1	0	10000
-5000	T�y T�y Kinh	0	6	1	22	0	1	0	10000
-5100	Ti�n Th�o L� 	0	6	1	71	0	1	0	10000
-5200	Ti�n Th�o L� 	0	6	1	71	0	1	0	10000
-5300	Ti�n Th�o L� 	0	6	1	71	0	1	0	10000
-5400	Ti�n Th�o L� 	0	6	1	71	0	1	0	10000
-5500	Ti�n Th�o L� 	0	6	1	71	0	1	0	10000
-5600	Ti�n Th�o L� 	0	6	1	71	0	1	0	10000
-5700	Ti�n Th�o L� 	0	6	1	71	0	1	0	10000
-5800	Ti�n Th�o L� 	0	6	1	71	0	1	0	10000
-5900	Ti�n Th�o L� 	0	6	1	71	0	1	0	10000
-6000	��nh Qu�c � Sa Ph�t Qu�n	1	160	0	0	0	1	0	10000
-6000	��nh Qu�c Thanh Sa Tr��ng Sam	1	159	0	0	0	1	0	10000
-6000	��nh Qu�c T� ��ng H� uy�n	1	162	0	0	0	1	0	10000
-6000	��nh Qu�c X�ch Quy�n Nhuy�n Ngoa	1	161	0	0	0	1	0	10000
-6000	��nh Qu�c Ng�n T�m Y�u ��i	1	163	0	0	0	1	0	10000
-6100	Ti�n Th�o L� 	0	6	1	71	0	1	0	10000
-6200	Ti�n Th�o L� 	0	6	1	71	0	1	0	10000
-6300	Ti�n Th�o L� 	0	6	1	71	0	1	0	10000
-6400	Ti�n Th�o L� 	0	6	1	71	0	1	0	10000
-6500	Ti�n Th�o L� 	0	6	1	71	0	1	0	10000
-6600	Ti�n Th�o L� 	0	6	1	71	0	1	0	10000
-6700	Ti�n Th�o L� 	0	6	1	71	0	1	0	10000
-6800	Ti�n Th�o L� 	0	6	1	71	0	1	0	10000
-6900	Ti�n Th�o L� 	0	6	1	71	0	1	0	10000
-7000	An Bang B�ng Tinh Th�ch H�ng Li�n	1	164	0	0	0	1	0	10000
-7000	An Bang K� Huy�t Th�ch Gi�i Ch� 	1	167	0	0	0	1	0	10000
-7000	An Bang �i�n Ho�ng Th�ch Ng�c B�i	1	166	0	0	0	1	0	10000
-7000	An Bang C�c Hoa Th�ch Ch� ho�n	1	165	0	0	0	1	0	10000
-7100	Ti�n Th�o L� 	0	6	1	71	0	1	0	10000
-7200	Ti�n Th�o L� 	0	6	1	71	0	1	0	10000
-7300	Ti�n Th�o L� 	0	6	1	71	0	1	0	10000
-7400	Ti�n Th�o L� 	0	6	1	71	0	1	0	10000
-7500	Ti�n Th�o L� 	0	6	1	71	0	1	0	10000
-7600	Ti�n Th�o L� 	0	6	1	71	0	1	0	10000
-7700	Ti�n Th�o L� 	0	6	1	71	0	1	0	10000
-7800	Ti�n Th�o L� 	0	6	1	71	0	1	0	10000
-7900	Ti�n Th�o L� 	0	6	1	71	0	1	0	10000
-8000	M�ng Long Kim Ti Ch�nh H�ng C� Sa	1	2	0	0	0	1	0	10000
-8000	T� Kh�ng Gi�ng Ma Gi�i �ao	1	11	0	0	0	1	0	10000
-8000	Ph�c Ma T� Kim C�n	1	6	0	0	0	1	0	10000
-8000	K� Nghi�p B�n L�i To�n Long th��ng	1	21	0	0	0	1	0	10000
-8000	Ng� Long L��ng Ng�n B�o �ao	1	26	0	0	0	1	0	10000
-8000	��a Ph�ch H�c Di�m Xung Thi�n Li�n	1	87	0	0	0	1	0	10000
-8000	B�ng H�n ��n Ch� Phi �ao	1	71	0	0	0	1	0	10000
-8000	S�m Hoang Phi Tinh �o�t H�n	1	81	0	0	0	1	0	10000
-8000	Thi�n Quang ��nh T�m Ng�ng Th�n Ph� 	1	77	0	0	0	1	0	10000
-8000	Ch� Ph��c Di�t L�i C�nh Ph� 	1	67	0	0	0	1	0	10000
-8000	Minh �o T� S�t ��c Nh�n	1	61	0	0	0	1	0	10000
-8000	T� Ho�ng Ph�ng Nghi �ao	1	46	0	0	0	1	0	10000
-8000	B�ch H�i Uy�n ��ng Li�n Ho�n �ao	1	51	0	0	0	1	0	10000
-8000	V� Ma H�ng Truy Nhuy�n Th�p h�i	1	40	0	0	0	1	0	10000
-8000	V� Ma T�y T��ng Ng�c Kh�u 	1	39	0	0	0	1	0	10000
-8000	C�p Phong Tam Thanh Ph� 	1	122	0	0	0	1	0	10000
-8000	V� �o B�c Minh ��o qu�n	1	136	0	0	0	1	0	10000
-8000	S��ng Tinh Thi�n Ni�n H�n Thi�t	1	126	0	0	0	1	0	10000
-8000	L�i Khung Thi�n ��a H� ph� 	1	132	0	0	0	1	0	10000
-8000	Ma Th� s�n  H�i Phi H�ng L� 	1	115	0	0	0	1	0	10000
-8000	Ma Ho�ng �n Xu�t H� H�ng Khuy�n	1	107	0	0	0	1	0	10000
-8000	��ng C�u Kh�ng Long H� Uy�n	1	94	0	0	0	1	0	10000
-8000	��ch Kh�i L�c Ng�c Tr��ng	1	96	0	0	0	1	0	10000
+﻿Num	Name	Quality	Genre	Detail	Particular	Level	GoodsFive	Magiclevel	TaskValue
+100	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+200	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+300	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+400	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+500	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+600	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+700	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+800	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+900	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+1000	Tử Thủy Tinh	0	4	239	1	0	1	0	10000
+1000	Lam Thủy Tinh	0	4	238	1	0	1	0	10000
+1000	Lục Thủy Tinh	0	4	240	1	0	1	0	10000
+1100	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+1200	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+1300	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+1400	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+1500	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+1600	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+1700	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+1800	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+1900	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+2000	Tinh Hồng Bảo Thạch	0	4	353	1	0	1	0	10000
+2100	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+2200	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+2300	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+2400	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+2500	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+2600	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+2700	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+2800	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+2900	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+3000	Tẩy Tủy Kinh	0	6	1	22	0	1	0	10000
+3100	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+3200	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+3300	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+3400	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+3500	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+3600	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+3700	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+3800	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+3900	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+4000	Võ Lâm Mật Tịch	0	6	1	26	0	1	0	10000
+4100	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+4200	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+4300	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+4400	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+4500	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+4600	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+4700	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+4800	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+4900	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+5000	Tẩy Tủy Kinh	0	6	1	22	0	1	0	10000
+5100	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+5200	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+5300	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+5400	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+5500	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+5600	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+5700	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+5800	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+5900	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+6000	Định Quốc Ô Sa Phát Quán	1	160	0	0	0	1	0	10000
+6000	Định Quốc Thanh Sa Trường Sam	1	159	0	0	0	1	0	10000
+6000	Định Quốc Tử Đằng Hộ uyển	1	162	0	0	0	1	0	10000
+6000	Định Quốc Xích Quyên Nhuyễn Ngoa	1	161	0	0	0	1	0	10000
+6000	Định Quốc Ngân Tàm Yêu đái	1	163	0	0	0	1	0	10000
+6100	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+6200	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+6300	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+6400	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+6500	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+6600	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+6700	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+6800	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+6900	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+7000	An Bang Băng Tinh Thạch Hạng Liên	1	164	0	0	0	1	0	10000
+7000	An Bang Kê Huyết Thạch Giới Chỉ 	1	167	0	0	0	1	0	10000
+7000	An Bang Điền Hoàng Thạch Ngọc Bội	1	166	0	0	0	1	0	10000
+7000	An Bang Cúc Hoa Thạch Chỉ hoàn	1	165	0	0	0	1	0	10000
+7100	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+7200	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+7300	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+7400	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+7500	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+7600	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+7700	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+7800	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+7900	Tiên Thảo Lộ 	0	6	1	71	0	1	0	10000
+8000	Mộng Long Kim Ti Chính Hồng Cà Sa	1	2	0	0	0	1	0	10000
+8000	Tứ Không Giáng Ma Giới đao	1	11	0	0	0	1	0	10000
+8000	Phục Ma Tử Kim Côn	1	6	0	0	0	1	0	10000
+8000	Kế Nghiệp Bôn Lôi Toàn Long thương	1	21	0	0	0	1	0	10000
+8000	Ngự Long Lượng Ngân Bảo đao	1	26	0	0	0	1	0	10000
+8000	Địa Phách Hắc Diệm Xung Thiên Liên	1	87	0	0	0	1	0	10000
+8000	Băng Hàn Đơn Chỉ Phi Đao	1	71	0	0	0	1	0	10000
+8000	Sâm Hoang Phi Tinh Đoạt Hồn	1	81	0	0	0	1	0	10000
+8000	Thiên Quang Định Tâm Ngưng Thần Phù 	1	77	0	0	0	1	0	10000
+8000	Chú Phược Diệt Lôi Cảnh Phù 	1	67	0	0	0	1	0	10000
+8000	Minh ảo Tà Sát Độc Nhận	1	61	0	0	0	1	0	10000
+8000	Tê Hoàng Phụng Nghi đao	1	46	0	0	0	1	0	10000
+8000	Bích Hải Uyên Ương Liên Hoàn đao	1	51	0	0	0	1	0	10000
+8000	Vô Ma Hồng Truy Nhuyễn Tháp hài	1	40	0	0	0	1	0	10000
+8000	Vô Ma Tẩy Tượng Ngọc Khấu 	1	39	0	0	0	1	0	10000
+8000	Cập Phong Tam Thanh Phù 	1	122	0	0	0	1	0	10000
+8000	Vụ ảo Bắc Minh Đạo quán	1	136	0	0	0	1	0	10000
+8000	Sương Tinh Thiên Niên Hàn Thiết	1	126	0	0	0	1	0	10000
+8000	Lôi Khung Thiên Địa Hộ phù 	1	132	0	0	0	1	0	10000
+8000	Ma Thị sơn  Hải Phi Hồng Lý 	1	115	0	0	0	1	0	10000
+8000	Ma Hoàng án Xuất Hổ Hạng Khuyên	1	107	0	0	0	1	0	10000
+8000	Đồng Cừu Kháng Long Hộ Uyển	1	94	0	0	0	1	0	10000
+8000	Địch Khái Lục Ngọc Trượng	1	96	0	0	0	1	0	10000

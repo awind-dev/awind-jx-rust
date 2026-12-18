@@ -1,4 +1,4 @@
---description: Îäµ±ÅÉÈóÄï
+ï»¿--description: æ­¦å½“æ´¾æ¶¦å¨˜
 --author: yuanlan	
 --date: 2003/5/15
 
@@ -11,7 +11,7 @@ function main()
 
 UTask_wd = GetTask(5);
 
-if (UTask_wd == 42) then wdnpc07_UTask_42() return end;				--40¼¶ÈÎÎñ
+if (UTask_wd == 42) then wdnpc07_UTask_42() return end;				--40çº§ä»»åŠ¡
 
 wdnpc07_Default()
 	   	

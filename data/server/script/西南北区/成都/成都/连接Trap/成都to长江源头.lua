@@ -1,5 +1,5 @@
---���ϱ��� �ɶ�to����Դͷ
---Trap ID�����ϱ��� 48
+﻿--西南北区 成都to长江源头
+--Trap ID：西南北区 48
 
 function main(sel)
 

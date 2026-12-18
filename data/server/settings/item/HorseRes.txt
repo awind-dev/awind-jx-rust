@@ -1,82 +1,82 @@
 ﻿马匹编号	马匹部件编号	说明
-1	0	D遪g th� nh蕋 cho bi誸 kh玭g c� trang b�. C遪 l筰 u v� ngh躠
-2	10	Ph� th玭g Ho祅g M� 
-3	10	Ph� th玭g Ho祅g M� 
-4	10	Ph� th玭g Ho祅g M� 
-5	10	Ph� th玭g Ho祅g M� 
-6	10	Ph� th玭g Ho祅g M� 
-7	10	Ph� th玭g Ho祅g M� 
-8	10	Ph� th玭g Ho祅g M� 
-9	10	Ph� th玭g Ho祅g M� 
-10	10	Ph� th玭g Ho祅g M� 
-11	10	Ph� th玭g Ho祅g M� 
-12	6	Ph� Th玭g Thanh M� 
-13	6	Ph� Th玭g Thanh M� 
-14	6	Ph� Th玭g Thanh M� 
-15	6	Ph� Th玭g Thanh M� 
-16	6	Ph� Th玭g Thanh M� 
-17	6	Ph� Th玭g Thanh M� 
-18	6	Ph� Th玭g Thanh M� 
-19	6	Ph� Th玭g Thanh M� 
-20	6	Ph� Th玭g Thanh M� 
-21	6	Ph� Th玭g Thanh M� 
-22	9	Ph� Th玭g B筩h M� 
-23	9	Ph� Th玭g B筩h M� 
-24	9	Ph� Th玭g B筩h M� 
-25	9	Ph� Th玭g B筩h M� 
-26	9	Ph� Th玭g B筩h M� 
-27	9	Ph� Th玭g B筩h M� 
-28	9	Ph� Th玭g B筩h M� 
-29	9	Ph� Th玭g B筩h M� 
-30	9	Ph� Th玭g B筩h M� 
-31	9	Ph� Th玭g B筩h M� 
-32	5	Ph� Th玭g H綾 M� 
-33	5	Ph� Th玭g H綾 M� 
-34	5	Ph� Th玭g H綾 M� 
-35	5	Ph� Th玭g H綾 M� 
-36	5	Ph� Th玭g H綾 M� 
-37	5	Ph� Th玭g H綾 M� 
-38	5	Ph� Th玭g H綾 M� 
-39	5	Ph� Th玭g H綾 M� 
-40	5	Ph� Th玭g H綾 M� 
-41	5	Ph� Th玭g H綾 M� 
-42	8	Ph� Th玭g H錸g M� 
-43	8	Ph� Th玭g H錸g M� 
-44	8	Ph� Th玭g H錸g M� 
-45	8	Ph� Th玭g H錸g M� 
-46	8	Ph� Th玭g H錸g M� 
-47	8	Ph� Th玭g H錸g M� 
-48	8	Ph� Th玭g H錸g M� 
-49	8	Ph� Th玭g H錸g M� 
-50	8	Ph� Th玭g H錸g M� 
-51	8	Ph� Th玭g H錸g M� 
-52	7	� V﹏ Чp Tuy誸
-53	2	X輈h Th� 
-54	11	Tuy謙 秐h
-55	4	лch L� 
-56	3	Chi誹 D� Ng鋍 S� T� 
-57	7	� V﹏ Чp Tuy誸
-58	2	X輈h Th� 
-59	11	Tuy謙 秐h
-60	4	лch L� 
-61	3	Chi誹 D� Ng鋍 S� T� 
-62	12	B玭 Ti猽
-63	12	B玭 Ti猽
-64	12	B玭 Ti猽
-65	12	B玭 Ti猽
-66	12	B玭 Ti猽
-67	12	B玭 Ti猽
-68	12	B玭 Ti猽
-69	12	B玭 Ti猽
-70	12	B玭 Ti猽
-71	12	B玭 Ti猽
-72	13	Phi猲 V� 
-73	13	Phi猲 V� 
-74	13	Phi猲 V� 
-75	13	Phi猲 V� 
-76	13	Phi猲 V� 
-77	13	Phi猲 V� 
-78	13	Phi猲 V� 
-79	13	Phi猲 V� 
-80	13	Phi猲 V� 
-81	13	Phi猲 V� 
+1	0	Dòng thứ nhất cho biết không có trang bị. Còn lại đều vô nghĩa
+2	10	Phổ thông Hoàng Mã 
+3	10	Phổ thông Hoàng Mã 
+4	10	Phổ thông Hoàng Mã 
+5	10	Phổ thông Hoàng Mã 
+6	10	Phổ thông Hoàng Mã 
+7	10	Phổ thông Hoàng Mã 
+8	10	Phổ thông Hoàng Mã 
+9	10	Phổ thông Hoàng Mã 
+10	10	Phổ thông Hoàng Mã 
+11	10	Phổ thông Hoàng Mã 
+12	6	Phổ Thông Thanh Mã 
+13	6	Phổ Thông Thanh Mã 
+14	6	Phổ Thông Thanh Mã 
+15	6	Phổ Thông Thanh Mã 
+16	6	Phổ Thông Thanh Mã 
+17	6	Phổ Thông Thanh Mã 
+18	6	Phổ Thông Thanh Mã 
+19	6	Phổ Thông Thanh Mã 
+20	6	Phổ Thông Thanh Mã 
+21	6	Phổ Thông Thanh Mã 
+22	9	Phổ Thông Bạch Mã 
+23	9	Phổ Thông Bạch Mã 
+24	9	Phổ Thông Bạch Mã 
+25	9	Phổ Thông Bạch Mã 
+26	9	Phổ Thông Bạch Mã 
+27	9	Phổ Thông Bạch Mã 
+28	9	Phổ Thông Bạch Mã 
+29	9	Phổ Thông Bạch Mã 
+30	9	Phổ Thông Bạch Mã 
+31	9	Phổ Thông Bạch Mã 
+32	5	Phổ Thông Hắc Mã 
+33	5	Phổ Thông Hắc Mã 
+34	5	Phổ Thông Hắc Mã 
+35	5	Phổ Thông Hắc Mã 
+36	5	Phổ Thông Hắc Mã 
+37	5	Phổ Thông Hắc Mã 
+38	5	Phổ Thông Hắc Mã 
+39	5	Phổ Thông Hắc Mã 
+40	5	Phổ Thông Hắc Mã 
+41	5	Phổ Thông Hắc Mã 
+42	8	Phổ Thông Hồng Mã 
+43	8	Phổ Thông Hồng Mã 
+44	8	Phổ Thông Hồng Mã 
+45	8	Phổ Thông Hồng Mã 
+46	8	Phổ Thông Hồng Mã 
+47	8	Phổ Thông Hồng Mã 
+48	8	Phổ Thông Hồng Mã 
+49	8	Phổ Thông Hồng Mã 
+50	8	Phổ Thông Hồng Mã 
+51	8	Phổ Thông Hồng Mã 
+52	7	Ô Vân Đạp Tuyết
+53	2	Xích Thố 
+54	11	Tuyệt ảnh
+55	4	Đích Lô 
+56	3	Chiếu Dạ Ngọc Sư Tử 
+57	7	Ô Vân Đạp Tuyết
+58	2	Xích Thố 
+59	11	Tuyệt ảnh
+60	4	Đích Lô 
+61	3	Chiếu Dạ Ngọc Sư Tử 
+62	12	Bôn Tiêu
+63	12	Bôn Tiêu
+64	12	Bôn Tiêu
+65	12	Bôn Tiêu
+66	12	Bôn Tiêu
+67	12	Bôn Tiêu
+68	12	Bôn Tiêu
+69	12	Bôn Tiêu
+70	12	Bôn Tiêu
+71	12	Bôn Tiêu
+72	13	Phiên Vũ 
+73	13	Phiên Vũ 
+74	13	Phiên Vũ 
+75	13	Phiên Vũ 
+76	13	Phiên Vũ 
+77	13	Phiên Vũ 
+78	13	Phiên Vũ 
+79	13	Phiên Vũ 
+80	13	Phiên Vũ 
+81	13	Phiên Vũ 

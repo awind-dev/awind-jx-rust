@@ -1,108 +1,108 @@
-TaskID	TaskName	EventID	TaskType	CanCancel	TaskText
-ID nhiÖm vô 	Tªn nhiÖm vô 	ID sù kiÖn	TÊt c¶ c¸c vÊn ®Ò liªn quan ®Õn sù kiÖn	 cã thÓ hñy bá	Miªu t¶ s¬ l­îc nhiÖm vô 
-101	NgÉu nhiªn_§èi tho¹i_Thóy Yªn Hµ Mé TuyÕt	3	NgÉu nhiªn_§èi tho¹i	0	NhiÖm vô tÆng hoa cho Hµ Mé TuyÕt
-102	NgÉu nhiªn_§èi tho¹i__ Chñ d­îc ®iÕm (T­¬ng D­¬ng) 	3	NgÉu nhiªn_§èi tho¹i	0	Giao 10 Ngò Hoa Ngäc Lé Hoµn cho chñ D­îc §iÕm T­¬ng D­¬ng
-103	NgÉu nhiªn_§èi tho¹i_VÖ binh nha m«n	3	NgÉu nhiªn_§èi tho¹i	0	NhiÖm vô chuyÓn lêi cho_VÖ binh nha m«n
-104	NgÉu nhiªn_§èi tho¹i_Häc trß thî rÌn (Thµnh §«) 	3	NgÉu nhiªn_§èi tho¹i	0	NhiÖm vô ®­a ph¸o hoa cho häc trß thî rÌn
-105	NgÉu nhiªn_§èi tho¹i_ T©n NhŞ ThÈm (Thµnh §«) 	3	NgÉu nhiªn_§èi tho¹i	0	NhiÖm vô ®­a 3 ¤ §Çu Hoµn ThÇn §¬n cho T©n NhŞ ThÈm (Thµnh §«) 
-106	NgÉu nhiªn_§èi tho¹i__DŞch Quan_D­¬ng Ch©u	3	NgÉu nhiªn_§èi tho¹i	0	NhiÖm vô chuyÓn lêi gióp DŞch Quan D­¬ng Ch©u
-107	NgÉu nhiªn_§èi tho¹i__DŞch Quan_D­¬ng Ch©u_01	3	NgÉu nhiªn_§èi tho¹i	0	NhiÖm vô chuyÓn lêi gióp DŞch Quan D­¬ng Ch©u
-108	NgÉu nhiªn_§èi tho¹i_ThÈm Phong (D­¬ng Ch©u) 	3	NgÉu nhiªn_§èi tho¹i	0	NhiÖm vô chuyÓn lêi gióp ThÈm Phong (D­¬ng Ch©u) 
-109	NgÉu nhiªn_§èi tho¹i_ThÈm Phong (D­¬ng Ch©u) _01	3	NgÉu nhiªn_§èi tho¹i	0	NhiÖm vô chuyÓn lêi gióp ThÈm Phong (D­¬ng Ch©u) 
+ï»¿TaskID	TaskName	EventID	TaskType	CanCancel	TaskText
+ID nhiá»‡m vá»¥ 	TÃªn nhiá»‡m vá»¥ 	ID sá»± kiá»‡n	Táº¥t cáº£ cÃ¡c váº¥n Ä‘á» liÃªn quan Ä‘áº¿n sá»± kiá»‡n	 cÃ³ thá»ƒ há»§y bá»	MiÃªu táº£ sÆ¡ lÆ°á»£c nhiá»‡m vá»¥ 
+101	Ngáº«u nhiÃªn_Äá»‘i thoáº¡i_ThÃºy YÃªn HÃ  Má»™ Tuyáº¿t	3	Ngáº«u nhiÃªn_Äá»‘i thoáº¡i	0	Nhiá»‡m vá»¥ táº·ng hoa cho HÃ  Má»™ Tuyáº¿t
+102	Ngáº«u nhiÃªn_Äá»‘i thoáº¡i__ Chá»§ dÆ°á»£c Ä‘iáº¿m (TÆ°Æ¡ng DÆ°Æ¡ng) 	3	Ngáº«u nhiÃªn_Äá»‘i thoáº¡i	0	Giao 10 NgÅ© Hoa Ngá»c Lá»™ HoÃ n cho chá»§ DÆ°á»£c Äiáº¿m TÆ°Æ¡ng DÆ°Æ¡ng
+103	Ngáº«u nhiÃªn_Äá»‘i thoáº¡i_Vá»‡ binh nha mÃ´n	3	Ngáº«u nhiÃªn_Äá»‘i thoáº¡i	0	Nhiá»‡m vá»¥ chuyá»ƒn lá»i cho_Vá»‡ binh nha mÃ´n
+104	Ngáº«u nhiÃªn_Äá»‘i thoáº¡i_Há»c trÃ² thá»£ rÃ¨n (ThÃ nh ÄÃ´) 	3	Ngáº«u nhiÃªn_Äá»‘i thoáº¡i	0	Nhiá»‡m vá»¥ Ä‘Æ°a phÃ¡o hoa cho há»c trÃ² thá»£ rÃ¨n
+105	Ngáº«u nhiÃªn_Äá»‘i thoáº¡i_ TÃ¢n Nhá»‹ Tháº©m (ThÃ nh ÄÃ´) 	3	Ngáº«u nhiÃªn_Äá»‘i thoáº¡i	0	Nhiá»‡m vá»¥ Ä‘Æ°a 3 Ã” Äáº§u HoÃ n Tháº§n ÄÆ¡n cho TÃ¢n Nhá»‹ Tháº©m (ThÃ nh ÄÃ´) 
+106	Ngáº«u nhiÃªn_Äá»‘i thoáº¡i__Dá»‹ch Quan_DÆ°Æ¡ng ChÃ¢u	3	Ngáº«u nhiÃªn_Äá»‘i thoáº¡i	0	Nhiá»‡m vá»¥ chuyá»ƒn lá»i giÃºp Dá»‹ch Quan DÆ°Æ¡ng ChÃ¢u
+107	Ngáº«u nhiÃªn_Äá»‘i thoáº¡i__Dá»‹ch Quan_DÆ°Æ¡ng ChÃ¢u_01	3	Ngáº«u nhiÃªn_Äá»‘i thoáº¡i	0	Nhiá»‡m vá»¥ chuyá»ƒn lá»i giÃºp Dá»‹ch Quan DÆ°Æ¡ng ChÃ¢u
+108	Ngáº«u nhiÃªn_Äá»‘i thoáº¡i_Tháº©m Phong (DÆ°Æ¡ng ChÃ¢u) 	3	Ngáº«u nhiÃªn_Äá»‘i thoáº¡i	0	Nhiá»‡m vá»¥ chuyá»ƒn lá»i giÃºp Tháº©m Phong (DÆ°Æ¡ng ChÃ¢u) 
+109	Ngáº«u nhiÃªn_Äá»‘i thoáº¡i_Tháº©m Phong (DÆ°Æ¡ng ChÃ¢u) _01	3	Ngáº«u nhiÃªn_Äá»‘i thoáº¡i	0	Nhiá»‡m vá»¥ chuyá»ƒn lá»i giÃºp Tháº©m Phong (DÆ°Æ¡ng ChÃ¢u) 
 
-201	NgÉu nhiªn_Thu thËp_Tr­êng MÖnh hoµn	3	NgÉu nhiªn_Thu thËp	0	Mang 2 Tr­êng MÖnh hoµn cho vÖ binh L©m An.
-202	NgÉu nhiªn_Thu thËp_Gia Bµo hoµn	3	NgÉu nhiªn_Thu thËp	0	Mang 2 Gia Bµo Hoµn cho vÖ binh L©m An 
-204	NgÉu nhiªn_Thu thËp_Cao ThiÓm hoµn	3	NgÉu nhiªn_Thu thËp	0	Mang 2 Cao ThiÓm hoµn cho vÖ binh L©m An 
-205	NgÉu nhiªn_Thu thËp_Cao Trung hoµn	3	NgÉu nhiªn_Thu thËp	0	Mang 2 Cao Trung hoµn cho vÖ binh L©m An 
-207	NgÉu nhiªn_Thu thËp_B¨ng Phßng hoµn	3	NgÉu nhiªn_Thu thËp	0	Mang 2 B¨ng Phßng hoµn cho vÖ binh L©m An 
-208	NgÉu nhiªn_Thu thËp_L«i phßng hoµn	3	NgÉu nhiªn_Thu thËp	0	Mang 2 L«i phßng hoµn cho vÖ binh L©m An 
-209	NgÉu nhiªn_Thu thËp_Háa phßng hoµn	3	NgÉu nhiªn_Thu thËp	0	Mang 2 Háa phßng hoµn cho vÖ binh L©m An 
-210	NgÉu nhiªn_Thu thËp_§éc phßng hoµn	3	NgÉu nhiªn_Thu thËp	0	Mang 2 §éc phßng hoµn cho vÖ binh L©m An 
-211	NgÉu nhiªn_Thu thËp_HuyÒn ThiÕt Nguyªn Kho¸ng	3	NgÉu nhiªn_Thu thËp	0	Mang 3 HuyÒn ThiÕt Nguyªn Kho¸ng cho Thî rÌn Thµnh §« 
-212	NgÉu nhiªn_Thu thËp_Khæng T­íc Nguyªn Th¹ch 	3	NgÉu nhiªn_Thu thËp	0	Mang 2 Khæng T­íc Nguyªn Th¹ch cho Thî rÌn Thµnh §« 
-213	NgÉu nhiªn_Thu thËp_MËt Ng©n Nguyªn Kho¸ng	3	NgÉu nhiªn_Thu thËp	0	Mang 3 MËt Ng©n Nguyªn Kho¸ng cho Thî rÌn Thµnh §« 
-214	NgÉu nhiªn_Thu thËp_Phï Dung Nguyªn Th¹ch 	3	NgÉu nhiªn_Thu thËp	0	Mang 2 Phï Dung Nguyªn Th¹ch cho Thî rÌn Thµnh §« 
-215	NgÉu nhiªn_Thu thËp_Chu Sa Nguyªn Kho¸ng	3	NgÉu nhiªn_Thu thËp	0	Mang 3 Chu Sa Nguyªn Kho¸ng cho Thî rÌn Thµnh §« 
-216	NgÉu nhiªn_Thu thËp_Chung Nhò Nguyªn Th¹ch 	3	NgÉu nhiªn_Thu thËp	0	Mang 2 Chung Nhò Nguyªn Th¹ch cho Thî rÌn Thµnh §« 
-217	NgÉu nhiªn_Thu thËp_S¸t Thñ Gi¶n cÊp 90 (Kim) 	3	NgÉu nhiªn_Thu thËp	0	Thu thËp_S¸t Thñ Gi¶n cÊp 90 (Kim) cho NhiÕp Thİ TrÇn (T­¬ng D­¬ng) 
-218	NgÉu nhiªn_Thu thËp__S¸t Thñ Gi¶n cÊp 90 (Méc) 	3	NgÉu nhiªn_Thu thËp	0	Thu thËp_S¸t Thñ Gi¶n cÊp 90 (Méc) cho NhiÕp Thİ TrÇn (T­¬ng D­¬ng) 
-219	NgÉu nhiªn_Thu thËp_ S¸t Thñ Gi¶n cÊp 90 (Thñy) 	3	NgÉu nhiªn_Thu thËp	0	Thu thËp_S¸t Thñ Gi¶n cÊp 90 (Thñy) cho NhiÕp Thİ TrÇn (T­¬ng D­¬ng) 
-220	NgÉu nhiªn_Thu thËp_ S¸t Thñ Gi¶n cÊp 90 (Háa) 	3	NgÉu nhiªn_Thu thËp	0	Thu thËp_S¸t Thñ Gi¶n cÊp 90 (Háa) cho NhiÕp Thİ TrÇn (T­¬ng D­¬ng) 
-221	NgÉu nhiªn_Thu thËp_ S¸t Thñ Gi¶n cÊp 90 (Thæ) 	3	NgÉu nhiªn_Thu thËp	0	Thu thËp_S¸t Thñ Gi¶n cÊp 90 (Thæ) cho NhiÕp Thİ TrÇn (T­¬ng D­¬ng) 
-222	NgÉu nhiªn_Thu thËp_Ph¸o Hoa	3	NgÉu nhiªn_Thu thËp	0	Thu thËp_5 ph¸o hoa cho Häc trß thî rÌn (Thµnh §«) 
-224	NgÉu nhiªn_Thu thËp_T©m T©m	3	NgÉu nhiªn_Thu thËp	0	Thu thËp_1 T©m T©m T­¬ng ¸nh phï cho NguyÖt L·o (Giang T©n th«n) 
-225	NgÉu nhiªn_Thu thËp_Thiªn s¬n  B¶o Lé 	3	NgÉu nhiªn_Thu thËp	0	Thu thËp_1 Thiªn s¬n  B¶o Lé cho Chñ D­îc §iÕm (Long M«n) 
-226	NgÉu nhiªn_Thu thËp_B¸ch Qu¶ Lé 	3	NgÉu nhiªn_Thu thËp	0	Thu thËp_1 B¸ch Qu¶ Lé cho Chñ D­îc §iÕm (L©m An) 
-227	NgÉu nhiªn_Thu thËp_TiÓu Phóc Duyªn	3	NgÉu nhiªn_Thu thËp	0	Thu thËp_1 TiÓu Phóc Duyªn Lé  cho LÔ Quan (BiÖn Kinh) 
-228	NgÉu nhiªn_Thu thËp_§¹i Phóc Duyªn	3	NgÉu nhiªn_Thu thËp	0	Thu thËp_1 §¹i Phóc Duyªn Lé  cho LÔ Quan (BiÖn Kinh) 
+201	Ngáº«u nhiÃªn_Thu tháº­p_TrÆ°á»ng Má»‡nh hoÃ n	3	Ngáº«u nhiÃªn_Thu tháº­p	0	Mang 2 TrÆ°á»ng Má»‡nh hoÃ n cho vá»‡ binh LÃ¢m An.
+202	Ngáº«u nhiÃªn_Thu tháº­p_Gia BÃ o hoÃ n	3	Ngáº«u nhiÃªn_Thu tháº­p	0	Mang 2 Gia BÃ o HoÃ n cho vá»‡ binh LÃ¢m An 
+204	Ngáº«u nhiÃªn_Thu tháº­p_Cao Thiá»ƒm hoÃ n	3	Ngáº«u nhiÃªn_Thu tháº­p	0	Mang 2 Cao Thiá»ƒm hoÃ n cho vá»‡ binh LÃ¢m An 
+205	Ngáº«u nhiÃªn_Thu tháº­p_Cao Trung hoÃ n	3	Ngáº«u nhiÃªn_Thu tháº­p	0	Mang 2 Cao Trung hoÃ n cho vá»‡ binh LÃ¢m An 
+207	Ngáº«u nhiÃªn_Thu tháº­p_BÄƒng PhÃ²ng hoÃ n	3	Ngáº«u nhiÃªn_Thu tháº­p	0	Mang 2 BÄƒng PhÃ²ng hoÃ n cho vá»‡ binh LÃ¢m An 
+208	Ngáº«u nhiÃªn_Thu tháº­p_LÃ´i phÃ²ng hoÃ n	3	Ngáº«u nhiÃªn_Thu tháº­p	0	Mang 2 LÃ´i phÃ²ng hoÃ n cho vá»‡ binh LÃ¢m An 
+209	Ngáº«u nhiÃªn_Thu tháº­p_Há»a phÃ²ng hoÃ n	3	Ngáº«u nhiÃªn_Thu tháº­p	0	Mang 2 Há»a phÃ²ng hoÃ n cho vá»‡ binh LÃ¢m An 
+210	Ngáº«u nhiÃªn_Thu tháº­p_Äá»™c phÃ²ng hoÃ n	3	Ngáº«u nhiÃªn_Thu tháº­p	0	Mang 2 Äá»™c phÃ²ng hoÃ n cho vá»‡ binh LÃ¢m An 
+211	Ngáº«u nhiÃªn_Thu tháº­p_Huyá»n Thiáº¿t NguyÃªn KhoÃ¡ng	3	Ngáº«u nhiÃªn_Thu tháº­p	0	Mang 3 Huyá»n Thiáº¿t NguyÃªn KhoÃ¡ng cho Thá»£ rÃ¨n ThÃ nh ÄÃ´ 
+212	Ngáº«u nhiÃªn_Thu tháº­p_Khá»•ng TÆ°á»›c NguyÃªn Tháº¡ch 	3	Ngáº«u nhiÃªn_Thu tháº­p	0	Mang 2 Khá»•ng TÆ°á»›c NguyÃªn Tháº¡ch cho Thá»£ rÃ¨n ThÃ nh ÄÃ´ 
+213	Ngáº«u nhiÃªn_Thu tháº­p_Máº­t NgÃ¢n NguyÃªn KhoÃ¡ng	3	Ngáº«u nhiÃªn_Thu tháº­p	0	Mang 3 Máº­t NgÃ¢n NguyÃªn KhoÃ¡ng cho Thá»£ rÃ¨n ThÃ nh ÄÃ´ 
+214	Ngáº«u nhiÃªn_Thu tháº­p_PhÃ¹ Dung NguyÃªn Tháº¡ch 	3	Ngáº«u nhiÃªn_Thu tháº­p	0	Mang 2 PhÃ¹ Dung NguyÃªn Tháº¡ch cho Thá»£ rÃ¨n ThÃ nh ÄÃ´ 
+215	Ngáº«u nhiÃªn_Thu tháº­p_Chu Sa NguyÃªn KhoÃ¡ng	3	Ngáº«u nhiÃªn_Thu tháº­p	0	Mang 3 Chu Sa NguyÃªn KhoÃ¡ng cho Thá»£ rÃ¨n ThÃ nh ÄÃ´ 
+216	Ngáº«u nhiÃªn_Thu tháº­p_Chung NhÅ© NguyÃªn Tháº¡ch 	3	Ngáº«u nhiÃªn_Thu tháº­p	0	Mang 2 Chung NhÅ© NguyÃªn Tháº¡ch cho Thá»£ rÃ¨n ThÃ nh ÄÃ´ 
+217	Ngáº«u nhiÃªn_Thu tháº­p_SÃ¡t Thá»§ Giáº£n cáº¥p 90 (Kim) 	3	Ngáº«u nhiÃªn_Thu tháº­p	0	Thu tháº­p_SÃ¡t Thá»§ Giáº£n cáº¥p 90 (Kim) cho Nhiáº¿p ThÃ­ Tráº§n (TÆ°Æ¡ng DÆ°Æ¡ng) 
+218	Ngáº«u nhiÃªn_Thu tháº­p__SÃ¡t Thá»§ Giáº£n cáº¥p 90 (Má»™c) 	3	Ngáº«u nhiÃªn_Thu tháº­p	0	Thu tháº­p_SÃ¡t Thá»§ Giáº£n cáº¥p 90 (Má»™c) cho Nhiáº¿p ThÃ­ Tráº§n (TÆ°Æ¡ng DÆ°Æ¡ng) 
+219	Ngáº«u nhiÃªn_Thu tháº­p_ SÃ¡t Thá»§ Giáº£n cáº¥p 90 (Thá»§y) 	3	Ngáº«u nhiÃªn_Thu tháº­p	0	Thu tháº­p_SÃ¡t Thá»§ Giáº£n cáº¥p 90 (Thá»§y) cho Nhiáº¿p ThÃ­ Tráº§n (TÆ°Æ¡ng DÆ°Æ¡ng) 
+220	Ngáº«u nhiÃªn_Thu tháº­p_ SÃ¡t Thá»§ Giáº£n cáº¥p 90 (Há»a) 	3	Ngáº«u nhiÃªn_Thu tháº­p	0	Thu tháº­p_SÃ¡t Thá»§ Giáº£n cáº¥p 90 (Há»a) cho Nhiáº¿p ThÃ­ Tráº§n (TÆ°Æ¡ng DÆ°Æ¡ng) 
+221	Ngáº«u nhiÃªn_Thu tháº­p_ SÃ¡t Thá»§ Giáº£n cáº¥p 90 (Thá»•) 	3	Ngáº«u nhiÃªn_Thu tháº­p	0	Thu tháº­p_SÃ¡t Thá»§ Giáº£n cáº¥p 90 (Thá»•) cho Nhiáº¿p ThÃ­ Tráº§n (TÆ°Æ¡ng DÆ°Æ¡ng) 
+222	Ngáº«u nhiÃªn_Thu tháº­p_PhÃ¡o Hoa	3	Ngáº«u nhiÃªn_Thu tháº­p	0	Thu tháº­p_5 phÃ¡o hoa cho Há»c trÃ² thá»£ rÃ¨n (ThÃ nh ÄÃ´) 
+224	Ngáº«u nhiÃªn_Thu tháº­p_TÃ¢m TÃ¢m	3	Ngáº«u nhiÃªn_Thu tháº­p	0	Thu tháº­p_1 TÃ¢m TÃ¢m TÆ°Æ¡ng Ã¡nh phÃ¹ cho Nguyá»‡t LÃ£o (Giang TÃ¢n thÃ´n) 
+225	Ngáº«u nhiÃªn_Thu tháº­p_ThiÃªn sÆ¡n  Báº£o Lá»™ 	3	Ngáº«u nhiÃªn_Thu tháº­p	0	Thu tháº­p_1 ThiÃªn sÆ¡n  Báº£o Lá»™ cho Chá»§ DÆ°á»£c Äiáº¿m (Long MÃ´n) 
+226	Ngáº«u nhiÃªn_Thu tháº­p_BÃ¡ch Quáº£ Lá»™ 	3	Ngáº«u nhiÃªn_Thu tháº­p	0	Thu tháº­p_1 BÃ¡ch Quáº£ Lá»™ cho Chá»§ DÆ°á»£c Äiáº¿m (LÃ¢m An) 
+227	Ngáº«u nhiÃªn_Thu tháº­p_Tiá»ƒu PhÃºc DuyÃªn	3	Ngáº«u nhiÃªn_Thu tháº­p	0	Thu tháº­p_1 Tiá»ƒu PhÃºc DuyÃªn Lá»™  cho Lá»… Quan (Biá»‡n Kinh) 
+228	Ngáº«u nhiÃªn_Thu tháº­p_Äáº¡i PhÃºc DuyÃªn	3	Ngáº«u nhiÃªn_Thu tháº­p	0	Thu tháº­p_1 Äáº¡i PhÃºc DuyÃªn Lá»™  cho Lá»… Quan (Biá»‡n Kinh) 
 
-301	NgÉu nhiªn_S¸t qu¸i_TÈu Th¹ch	3	NgÉu nhiªn_S¸t qu¸i	0	§Õn M¹c Cao QuËt ®¸nh TÈu Th¹ch 
-302	NgÉu nhiªn_S¸t qu¸i_Phi Sa	3	NgÉu nhiªn_S¸t qu¸i	0	§Õn M¹c Cao QuËt ®¸nh Phi Sa 
-303	NgÉu nhiªn_S¸t qu¸i_M¹c TÆc	3	NgÉu nhiªn_S¸t qu¸i	0	§Õn M¹c Cao QuËt ®¸nh M¹c TÆc
-304	NgÉu nhiªn_S¸t qu¸i_Sa §¹o	3	NgÉu nhiªn_S¸t qu¸i	0	§Õn M¹c Cao QuËt ®¸nh Sa §¹o
-305	NgÉu nhiªn_S¸t qu¸i_§ao Tr¶m (Tr­êng B¹ch b¾c) 	3	NgÉu nhiªn_S¸t qu¸i	0	§Õn Tr­êng B¹ch b¾c ®¸nh 24 tªn §ao Tr¶m
-306	NgÉu nhiªn_S¸t qu¸i_ L¹c Quang (Tr­êng B¹ch b¾c) 	3	NgÉu nhiªn_S¸t qu¸i	0	§Õn Tr­êng B¹ch b¾c ®¸nh 24 tªn L¹c Quang
-307	NgÉu nhiªn_S¸t qu¸i_ Hµn Th­¬ng (Tr­êng B¹ch b¾c) 	3	NgÉu nhiªn_S¸t qu¸i	0	§Õn Tr­êng B¹ch b¾c ®¸nh 24 tªn Hµn Th­¬ng
-308	NgÉu nhiªn_S¸t qu¸i_§o¹t Ph¸ch (Tr­êng B¹ch b¾c) 	3	NgÉu nhiªn_S¸t qu¸i	0	§Õn Tr­êng B¹ch b¾c ®¸nh 24 tªn §o¹t Ph¸ch
-309	NgÉu nhiªn_S¸t qu¸i_ S¶n Vò 	3	NgÉu nhiªn_S¸t qu¸i	0	§Õn Tr­êng B¹ch nam ®¸nh 24 tªn S¶n Vò 
-310	NgÉu nhiªn_S¸t qu¸i_ Gi¸ng Chïy 	3	NgÉu nhiªn_S¸t qu¸i	0	§Õn Tr­êng B¹ch nam ®¸nh 24 tªnGi¸ng Chïy
-311	NgÉu nhiªn_S¸t qu¸i_ L·nh §ao 	3	NgÉu nhiªn_S¸t qu¸i	0	§Õn Tr­êng B¹ch nam ®¸nh 24 tªn L·nh §ao
-312	NgÉu nhiªn_S¸t qu¸i_ S­¬ng §ao 	3	NgÉu nhiªn_S¸t qu¸i	0	§Õn Tr­êng B¹ch nam ®¸nh 24 tªn S­¬ng §ao
-313	NgÉu nhiªn_S¸t qu¸i_ tÇng 3 Sa M¹c_ TËt Vò 	3	NgÉu nhiªn_S¸t qu¸i	0	§Õn tÇng 3 Sa M¹c ®¸nh 24 tªn TËt Vò 
-314	NgÉu nhiªn_S¸t qu¸i_ tÇng 3 Sa M¹c_ TËt Viªm	3	NgÉu nhiªn_S¸t qu¸i	0	§Õn tÇng 3 Sa M¹c ®¸nh 24 tªn TËt Viªm
-315	NgÉu nhiªn_S¸t qu¸i_tÇng 3 Sa M¹c_ TËt Vò 	3	NgÉu nhiªn_S¸t qu¸i	0	§Õn tÇng 3 Sa M¹c ®¸nh 24 tªn  TËt Vò 
-316	NgÉu nhiªn_S¸t qu¸i_tÇng 3 Sa M¹c_ TËt Phong	3	NgÉu nhiªn_S¸t qu¸i	0	§Õn tÇng 3 Sa M¹c ®¸nh 24 tªn  TËt Phong
-317	NgÉu nhiªn_S¸t qu¸i_tÇng 3 Sa M¹c_ TËt §iÖn	3	NgÉu nhiªn_S¸t qu¸i	0	§Õn tÇng 3 Sa M¹c ®¸nh 24 tªn TËt §iÖn
-318	NgÉu nhiªn_S¸t qu¸i_tÇng 2 Sa M¹c_ L­u V©n	3	NgÉu nhiªn_S¸t qu¸i	0	§Õn tÇng 2 Sa M¹c ®¸nh 24 tªn  L­u V©n
-319	NgÉu nhiªn_S¸t qu¸i_tÇng 2 Sa M¹c_ L­u Quang	3	NgÉu nhiªn_S¸t qu¸i	0	§Õn tÇng 2 Sa M¹c ®¸nh 24 tªn  L­u Quang
-320	NgÉu nhiªn_S¸t qu¸i_tÇng 2 Sa M¹c_ L­u Phong	3	NgÉu nhiªn_S¸t qu¸i	0	§Õn tÇng 2 Sa M¹c ®¸nh 24 tªn  L­u Phong
-321	NgÉu nhiªn_S¸t qu¸i_tÇng 4 D­îc V­¬ng_ KÕ Chñy	3	NgÉu nhiªn_S¸t qu¸i	0	§Õn tÇng 4 D­îc V­¬ng ®éng ®¸nh 24 tªn KÕ Trñy
-322	NgÉu nhiªn_S¸t qu¸i_tÇng 4 D­îc V­¬ng_ Xuyªn s¬n 	3	NgÉu nhiªn_S¸t qu¸i	0	§Õn tÇng 4 D­îc V­¬ng ®éng ®¸nh 24 tªn Xuyªn s¬n.
-323	NgÉu nhiªn_S¸t qu¸i_tÇng 4 D­îc V­¬ng_ §ao Kh¸ch	3	NgÉu nhiªn_S¸t qu¸i	0	§Õn tÇng 4 D­îc V­¬ng ®éng ®¸nh 24 tªn §ao Kh¸ch
-324	NgÉu nhiªn_S¸t qu¸i_H¾c C©n (Kho¶ Lang ®éng) 	3	NgÉu nhiªn_S¸t qu¸i	0	§Õn Kho¶ Lang ®éng ®¸nh 24 tªn H¾c C©n
-325	NgÉu nhiªn_S¸t qu¸i_ Lang Bæng (Kho¶ Lang ®éng) 	3	NgÉu nhiªn_S¸t qu¸i	0	§Õn Kho¶ Lang ®éng ®¸nh 24 tªn Lang Bæng
-326	NgÉu nhiªn_S¸t qu¸i_¶nh C«n (Kho¶ Lang ®éng) 	3	NgÉu nhiªn_S¸t qu¸i	0	§Õn Kho¶ Lang ®éng ®¸nh 24 tªn ¶nh C«n
-327	NgÉu nhiªn_S¸t qu¸i_§ao Kh¸ch (TiÕn Cóc ®éng) 	3	NgÉu nhiªn_S¸t qu¸i	0	§Õn TiÕn Cóc ®éng ®¸nh 24 tªn §ao Kh¸ch
-328	NgÉu nhiªn_S¸t qu¸i_§o¹t MÖnh Liªm (TiÕn Cóc ®éng) 	3	NgÉu nhiªn_S¸t qu¸i	0	§Õn TiÕn Cóc ®éng ®¸nh 24 tªn §o¹t MÖnh Liªm
-329	NgÉu nhiªn_S¸t qu¸i_ B¸o §èm (TiÕn Cóc ®éng) 	3	NgÉu nhiªn_S¸t qu¸i	0	§Õn TiÕn Cóc ®éng ®¸nh 24 tªn B¸o §èm
-330	NgÉu nhiªn_S¸t qu¸i_Voi (C¸n Viªn ®éng) 	3	NgÉu nhiªn_S¸t qu¸i	0	§Õn C¸n Viªn §«ng ®¸nh 24 con Voi
-331	NgÉu nhiªn_S¸t qu¸i_Voi Hoµng Hµ (C¸n Viªn ®éng) 	3	NgÉu nhiªn_S¸t qu¸i	0	§Õn C¸n Viªn §«ng ®¸nh 24 con Voi Hoµng Hµ 
-332	NgÉu nhiªn_S¸t qu¸i_Nh·n Kİnh Xµ (C¸n Viªn ®éng) 	3	NgÉu nhiªn_S¸t qu¸i	0	§Õn C¸n Viªn §«ng ®¸nh 24 con Nh·n Kİnh Xµ 
+301	Ngáº«u nhiÃªn_SÃ¡t quÃ¡i_Táº©u Tháº¡ch	3	Ngáº«u nhiÃªn_SÃ¡t quÃ¡i	0	Äáº¿n Máº¡c Cao Quáº­t Ä‘Ã¡nh Táº©u Tháº¡ch 
+302	Ngáº«u nhiÃªn_SÃ¡t quÃ¡i_Phi Sa	3	Ngáº«u nhiÃªn_SÃ¡t quÃ¡i	0	Äáº¿n Máº¡c Cao Quáº­t Ä‘Ã¡nh Phi Sa 
+303	Ngáº«u nhiÃªn_SÃ¡t quÃ¡i_Máº¡c Táº·c	3	Ngáº«u nhiÃªn_SÃ¡t quÃ¡i	0	Äáº¿n Máº¡c Cao Quáº­t Ä‘Ã¡nh Máº¡c Táº·c
+304	Ngáº«u nhiÃªn_SÃ¡t quÃ¡i_Sa Äáº¡o	3	Ngáº«u nhiÃªn_SÃ¡t quÃ¡i	0	Äáº¿n Máº¡c Cao Quáº­t Ä‘Ã¡nh Sa Äáº¡o
+305	Ngáº«u nhiÃªn_SÃ¡t quÃ¡i_Äao Tráº£m (TrÆ°á»ng Báº¡ch báº¯c) 	3	Ngáº«u nhiÃªn_SÃ¡t quÃ¡i	0	Äáº¿n TrÆ°á»ng Báº¡ch báº¯c Ä‘Ã¡nh 24 tÃªn Äao Tráº£m
+306	Ngáº«u nhiÃªn_SÃ¡t quÃ¡i_ Láº¡c Quang (TrÆ°á»ng Báº¡ch báº¯c) 	3	Ngáº«u nhiÃªn_SÃ¡t quÃ¡i	0	Äáº¿n TrÆ°á»ng Báº¡ch báº¯c Ä‘Ã¡nh 24 tÃªn Láº¡c Quang
+307	Ngáº«u nhiÃªn_SÃ¡t quÃ¡i_ HÃ n ThÆ°Æ¡ng (TrÆ°á»ng Báº¡ch báº¯c) 	3	Ngáº«u nhiÃªn_SÃ¡t quÃ¡i	0	Äáº¿n TrÆ°á»ng Báº¡ch báº¯c Ä‘Ã¡nh 24 tÃªn HÃ n ThÆ°Æ¡ng
+308	Ngáº«u nhiÃªn_SÃ¡t quÃ¡i_Äoáº¡t PhÃ¡ch (TrÆ°á»ng Báº¡ch báº¯c) 	3	Ngáº«u nhiÃªn_SÃ¡t quÃ¡i	0	Äáº¿n TrÆ°á»ng Báº¡ch báº¯c Ä‘Ã¡nh 24 tÃªn Äoáº¡t PhÃ¡ch
+309	Ngáº«u nhiÃªn_SÃ¡t quÃ¡i_ Sáº£n VÅ© 	3	Ngáº«u nhiÃªn_SÃ¡t quÃ¡i	0	Äáº¿n TrÆ°á»ng Báº¡ch nam Ä‘Ã¡nh 24 tÃªn Sáº£n VÅ© 
+310	Ngáº«u nhiÃªn_SÃ¡t quÃ¡i_ GiÃ¡ng ChÃ¹y 	3	Ngáº«u nhiÃªn_SÃ¡t quÃ¡i	0	Äáº¿n TrÆ°á»ng Báº¡ch nam Ä‘Ã¡nh 24 tÃªnGiÃ¡ng ChÃ¹y
+311	Ngáº«u nhiÃªn_SÃ¡t quÃ¡i_ LÃ£nh Äao 	3	Ngáº«u nhiÃªn_SÃ¡t quÃ¡i	0	Äáº¿n TrÆ°á»ng Báº¡ch nam Ä‘Ã¡nh 24 tÃªn LÃ£nh Äao
+312	Ngáº«u nhiÃªn_SÃ¡t quÃ¡i_ SÆ°Æ¡ng Äao 	3	Ngáº«u nhiÃªn_SÃ¡t quÃ¡i	0	Äáº¿n TrÆ°á»ng Báº¡ch nam Ä‘Ã¡nh 24 tÃªn SÆ°Æ¡ng Äao
+313	Ngáº«u nhiÃªn_SÃ¡t quÃ¡i_ táº§ng 3 Sa Máº¡c_ Táº­t VÅ© 	3	Ngáº«u nhiÃªn_SÃ¡t quÃ¡i	0	Äáº¿n táº§ng 3 Sa Máº¡c Ä‘Ã¡nh 24 tÃªn Táº­t VÅ© 
+314	Ngáº«u nhiÃªn_SÃ¡t quÃ¡i_ táº§ng 3 Sa Máº¡c_ Táº­t ViÃªm	3	Ngáº«u nhiÃªn_SÃ¡t quÃ¡i	0	Äáº¿n táº§ng 3 Sa Máº¡c Ä‘Ã¡nh 24 tÃªn Táº­t ViÃªm
+315	Ngáº«u nhiÃªn_SÃ¡t quÃ¡i_táº§ng 3 Sa Máº¡c_ Táº­t VÅ© 	3	Ngáº«u nhiÃªn_SÃ¡t quÃ¡i	0	Äáº¿n táº§ng 3 Sa Máº¡c Ä‘Ã¡nh 24 tÃªn  Táº­t VÅ© 
+316	Ngáº«u nhiÃªn_SÃ¡t quÃ¡i_táº§ng 3 Sa Máº¡c_ Táº­t Phong	3	Ngáº«u nhiÃªn_SÃ¡t quÃ¡i	0	Äáº¿n táº§ng 3 Sa Máº¡c Ä‘Ã¡nh 24 tÃªn  Táº­t Phong
+317	Ngáº«u nhiÃªn_SÃ¡t quÃ¡i_táº§ng 3 Sa Máº¡c_ Táº­t Äiá»‡n	3	Ngáº«u nhiÃªn_SÃ¡t quÃ¡i	0	Äáº¿n táº§ng 3 Sa Máº¡c Ä‘Ã¡nh 24 tÃªn Táº­t Äiá»‡n
+318	Ngáº«u nhiÃªn_SÃ¡t quÃ¡i_táº§ng 2 Sa Máº¡c_ LÆ°u VÃ¢n	3	Ngáº«u nhiÃªn_SÃ¡t quÃ¡i	0	Äáº¿n táº§ng 2 Sa Máº¡c Ä‘Ã¡nh 24 tÃªn  LÆ°u VÃ¢n
+319	Ngáº«u nhiÃªn_SÃ¡t quÃ¡i_táº§ng 2 Sa Máº¡c_ LÆ°u Quang	3	Ngáº«u nhiÃªn_SÃ¡t quÃ¡i	0	Äáº¿n táº§ng 2 Sa Máº¡c Ä‘Ã¡nh 24 tÃªn  LÆ°u Quang
+320	Ngáº«u nhiÃªn_SÃ¡t quÃ¡i_táº§ng 2 Sa Máº¡c_ LÆ°u Phong	3	Ngáº«u nhiÃªn_SÃ¡t quÃ¡i	0	Äáº¿n táº§ng 2 Sa Máº¡c Ä‘Ã¡nh 24 tÃªn  LÆ°u Phong
+321	Ngáº«u nhiÃªn_SÃ¡t quÃ¡i_táº§ng 4 DÆ°á»£c VÆ°Æ¡ng_ Káº¿ Chá»§y	3	Ngáº«u nhiÃªn_SÃ¡t quÃ¡i	0	Äáº¿n táº§ng 4 DÆ°á»£c VÆ°Æ¡ng Ä‘á»™ng Ä‘Ã¡nh 24 tÃªn Káº¿ Trá»§y
+322	Ngáº«u nhiÃªn_SÃ¡t quÃ¡i_táº§ng 4 DÆ°á»£c VÆ°Æ¡ng_ XuyÃªn sÆ¡n 	3	Ngáº«u nhiÃªn_SÃ¡t quÃ¡i	0	Äáº¿n táº§ng 4 DÆ°á»£c VÆ°Æ¡ng Ä‘á»™ng Ä‘Ã¡nh 24 tÃªn XuyÃªn sÆ¡n.
+323	Ngáº«u nhiÃªn_SÃ¡t quÃ¡i_táº§ng 4 DÆ°á»£c VÆ°Æ¡ng_ Äao KhÃ¡ch	3	Ngáº«u nhiÃªn_SÃ¡t quÃ¡i	0	Äáº¿n táº§ng 4 DÆ°á»£c VÆ°Æ¡ng Ä‘á»™ng Ä‘Ã¡nh 24 tÃªn Äao KhÃ¡ch
+324	Ngáº«u nhiÃªn_SÃ¡t quÃ¡i_Háº¯c CÃ¢n (Khoáº£ Lang Ä‘á»™ng) 	3	Ngáº«u nhiÃªn_SÃ¡t quÃ¡i	0	Äáº¿n Khoáº£ Lang Ä‘á»™ng Ä‘Ã¡nh 24 tÃªn Háº¯c CÃ¢n
+325	Ngáº«u nhiÃªn_SÃ¡t quÃ¡i_ Lang Bá»•ng (Khoáº£ Lang Ä‘á»™ng) 	3	Ngáº«u nhiÃªn_SÃ¡t quÃ¡i	0	Äáº¿n Khoáº£ Lang Ä‘á»™ng Ä‘Ã¡nh 24 tÃªn Lang Bá»•ng
+326	Ngáº«u nhiÃªn_SÃ¡t quÃ¡i_áº£nh CÃ´n (Khoáº£ Lang Ä‘á»™ng) 	3	Ngáº«u nhiÃªn_SÃ¡t quÃ¡i	0	Äáº¿n Khoáº£ Lang Ä‘á»™ng Ä‘Ã¡nh 24 tÃªn áº£nh CÃ´n
+327	Ngáº«u nhiÃªn_SÃ¡t quÃ¡i_Äao KhÃ¡ch (Tiáº¿n CÃºc Ä‘á»™ng) 	3	Ngáº«u nhiÃªn_SÃ¡t quÃ¡i	0	Äáº¿n Tiáº¿n CÃºc Ä‘á»™ng Ä‘Ã¡nh 24 tÃªn Äao KhÃ¡ch
+328	Ngáº«u nhiÃªn_SÃ¡t quÃ¡i_Äoáº¡t Má»‡nh LiÃªm (Tiáº¿n CÃºc Ä‘á»™ng) 	3	Ngáº«u nhiÃªn_SÃ¡t quÃ¡i	0	Äáº¿n Tiáº¿n CÃºc Ä‘á»™ng Ä‘Ã¡nh 24 tÃªn Äoáº¡t Má»‡nh LiÃªm
+329	Ngáº«u nhiÃªn_SÃ¡t quÃ¡i_ BÃ¡o Äá»‘m (Tiáº¿n CÃºc Ä‘á»™ng) 	3	Ngáº«u nhiÃªn_SÃ¡t quÃ¡i	0	Äáº¿n Tiáº¿n CÃºc Ä‘á»™ng Ä‘Ã¡nh 24 tÃªn BÃ¡o Äá»‘m
+330	Ngáº«u nhiÃªn_SÃ¡t quÃ¡i_Voi (CÃ¡n ViÃªn Ä‘á»™ng) 	3	Ngáº«u nhiÃªn_SÃ¡t quÃ¡i	0	Äáº¿n CÃ¡n ViÃªn ÄÃ´ng Ä‘Ã¡nh 24 con Voi
+331	Ngáº«u nhiÃªn_SÃ¡t quÃ¡i_Voi HoÃ ng HÃ  (CÃ¡n ViÃªn Ä‘á»™ng) 	3	Ngáº«u nhiÃªn_SÃ¡t quÃ¡i	0	Äáº¿n CÃ¡n ViÃªn ÄÃ´ng Ä‘Ã¡nh 24 con Voi HoÃ ng HÃ  
+332	Ngáº«u nhiÃªn_SÃ¡t quÃ¡i_NhÃ£n KÃ­nh XÃ  (CÃ¡n ViÃªn Ä‘á»™ng) 	3	Ngáº«u nhiÃªn_SÃ¡t quÃ¡i	0	Äáº¿n CÃ¡n ViÃªn ÄÃ´ng Ä‘Ã¡nh 24 con NhÃ£n KÃ­nh XÃ  
 
-501	NgÉu nhiªn_MËt §å_Thu thËp D­îc hoµn 	4	NgÉu nhiªn_MËt §å	0	Thu thËp ®ñ D­îc hoµn (PK) cho vÖ binh L©m An
-502	NgÉu nhiªn_MËt §å_Thu thËp S¸t Thñ Gi¶n	4	NgÉu nhiªn_MËt §å	0	Thu thËp S¸t Thñ Gi¶n cÊp 90 cho NhiÕp Thİ TrÇn (T­¬ng D­¬ng) 
-503	NgÉu nhiªn_MËt §å_Thu thËp Kho¸ng Th¹ch	4	NgÉu nhiªn_MËt §å	0	Thu thËp mét bé Kho¸ng Th¹ch cho Thî rÌn Thµnh §«
-504	NgÉu nhiªn_MËt §å_Thu thËp Hoa hång	4	NgÉu nhiªn_MËt §å	0	Thu thËp 9 Hoa hång cho LÔ Quan (Thµnh §«) 
-507	NgÉu nhiªn_MËt §å_Thu thËp MËt tŞch kü n¨ng (§­êng M«n) 	4	NgÉu nhiªn_MËt §å	0	Thu thËp MËt tŞch kü n¨ng §­êng M«n cho Qu¶n gia §­êng M«n
-508	NgÉu nhiªn_MËt §å_Thu thËp MËt tŞch kü n¨ng (Ngò §éc) 	4	NgÉu nhiªn_MËt §å	0	Thu thËp MËt tŞch kü n¨ng Ngò §éc cho Qu¶n gia §­êng M«n 
-509	NgÉu nhiªn_MËt §å_Thu thËp MËt tŞch kü n¨ng (Nga Mi) 	4	NgÉu nhiªn_MËt §å	0	Thu thËp MËt tŞch kü n¨ng Nga Mi cho Qu¶n gia §­êng M«n
-510	NgÉu nhiªn_MËt §å_Thu thËpThóy Yªn MËt tŞch kü n¨ng	4	NgÉu nhiªn_MËt §å	0	Thu thËp MËt tŞch kü n¨ng Thóy Yªn cho Qu¶n gia §­êng M«n
-511	NgÉu nhiªn_MËt §å_Thu thËpC¸i Bang MËt tŞch kü n¨ng	4	NgÉu nhiªn_MËt §å	0	Thu thËp MËt tŞch kü n¨ng C¸i Bang cho Qu¶n gia §­êng M«n
-512	NgÉu nhiªn_MËt §å_Thu thËp MËt tŞch kü n¨ng Thiªn NhÉn	4	NgÉu nhiªn_MËt §å	0	Thu thËpMËt tŞch kü n¨ng Thiªn NhÉn cho Qu¶n gia §­êng M«n
-513	NgÉu nhiªn_MËt §å_Thu thËpVâ §ang MËt tŞch kü n¨ng	4	NgÉu nhiªn_MËt §å	0	Thu thËp MËt tŞch kü n¨ng Vâ §ang  cho Qu¶n gia §­êng M«n
-514	NgÉu nhiªn_MËt §å_Thu thËp MËt tŞch kü n¨ng C«n L«n	4	NgÉu nhiªn_MËt §å	0	Thu thËp MËt tŞch kü n¨ng C«n L«n cho Qu¶n gia §­êng M«n
-515	NgÉu nhiªn_MËt §å_Thu thËp ThiÕu L©m MËt tŞch kü n¨ng	4	NgÉu nhiªn_MËt §å	0	Thu thËp MËt tŞch kü n¨ng ThiÕu L©m cho Qu¶n gia §­êng M«n
-516	NgÉu nhiªn_MËt §å_Thu thËp MËt tŞch kü n¨ng Thiªn V­¬ng	4	NgÉu nhiªn_MËt §å	0	Thu thËp MËt tŞch kü n¨ng Thiªn V­¬ng cho Qu¶n gia §­êng M«n
-517	NgÉu nhiªn_MËt §å_Thu thËp mét bé Thiªn Hoµng 	4	NgÉu nhiªn_MËt §å	0	Thu thËp bé Thiªn Hoµng Long Khİ cho TrÇn Tam B¶o (BiÖn Kinh) 
-518	NgÉu nhiªn_MËt §å_Thu thËp mét bé Kim Phong	4	NgÉu nhiªn_MËt §å	0	Thu thËp mét bé trang bŞ Kim Phong cho TrÇn Tam B¶o (BiÖn Kinh) 
-519	NgÉu nhiªn_MËt §å_Thu thËp Tµng B¶o §å To¸i PhiÕn 	4	NgÉu nhiªn_MËt §å	0	Thu thËp mét béTµng B¶o §å To¸i PhiÕn cho §inh Viªn Ngo¹i
-523	NgÉu nhiªn_MËt §å_Thu thËp HuyÒn ThiÕt KiÕm	4	NgÉu nhiªn_MËt §å	0	Thu thËp mét bé HuyÒn ThiÕt KiÕm cho Thî rÌn (D­¬ng Ch©u) 
-524	NgÉu nhiªn_MËt §å_Thu thËp §¹i Phong §ao	4	NgÉu nhiªn_MËt §å	0	Thu thËp mét bé §¹i Phong §ao cho Thî rÌn (D­¬ng Ch©u) 
-525	NgÉu nhiªn_MËt §å_Thu thËp Kim C« Bæng	4	NgÉu nhiªn_MËt §å	0	Thu thËp mét bé Kim C« Bæng cho Thî rÌn (D­¬ng Ch©u) 
-526	NgÉu nhiªn_MËt §å_Thu thËp Ph¸ Thiªn Kİch	4	NgÉu nhiªn_MËt §å	0	Thu thËp mét béPh¸ Thiªn Kİch cho Thî rÌn (D­¬ng Ch©u) 
-527	NgÉu nhiªn_MËt §å_Thu thËp Ph¸ Thiªn Chïy	4	NgÉu nhiªn_MËt §å	0	Thu thËp mét bé Ph¸ Thiªn Chïy cho thî rÌn D­¬ng Ch©u
-528	NgÉu nhiªn_MËt §å_Thu thËp B¸ V­¬ng Tiªu	4	NgÉu nhiªn_MËt §å	0	Thu thËp mét bé B¸ V­¬ng Tiªu cho Qu¶n gia §­êng M«n
-529	NgÉu nhiªn_MËt §å_Thu thËp Tóy NguyÖt §ao	4	NgÉu nhiªn_MËt §å	0	Thu thËp mét bé Tóy NguyÖt §ao cho Qu¶n gia §­êng M«n
-530	NgÉu nhiªn_MËt §å_Thu thËp Khæng T­íc Linh	4	NgÉu nhiªn_MËt §å	0	Thu thËp mét bé Khæng T­íc Linh cho Qu¶n gia §­êng M«n
-531	NgÉu nhiªn_MËt §å_Thu thËp NhÉn	4	NgÉu nhiªn_MËt §å	0	Thu thËp mét bé NhÉn cho TrÇn Tam B¶o (BiÖn Kinh) 
-532	NgÉu nhiªn_MËt §å_Thu thËp D©y chuyÒn	4	NgÉu nhiªn_MËt §å	0	Thu thËp mét bé D©y chuyÒn cho §oan Méc Thanh ( Long M«n trÊn) 
-533	NgÉu nhiªn_MËt §å_Thu thËpHé Th©n phï 	4	NgÉu nhiªn_MËt §å	0	Thu thËp mét bé Hé Th©n phï cho LÔ Quan ( BiÖn Kinh) 
-534	NgÉu nhiªn_MËt §å_Thu thËp H­¬ng Nang	4	NgÉu nhiªn_MËt §å	0	Thu thËp mét bé H­¬ng Nang cho Qu¶n gia §­êng M«n
-535	NgÉu nhiªn_MËt §å_Thu thËp Ngäc Béi	4	NgÉu nhiªn_MËt §å	0	Thu thËp mét bé Ngäc Béi cho Qu¶n gia §­êng M«n
-536	NgÉu nhiªn_MËt §å_Thu thËp Ngäc Tr¹c 	4	NgÉu nhiªn_MËt §å	0	Thu thËp mét bé  Ngäc Tr¹c cho Qu¶n gia §­êng M«n 
-537	NgÉu nhiªn_MËt §å_Thu thËp Hé uyÓn	4	NgÉu nhiªn_MËt §å	0	Thu thËp mét bé Hé uyÓn cho Qu¶n gia §­êng M«n
-538	NgÉu nhiªn_MËt §å_Thu thËp Th«ng Thiªn Ph¸t Qu¸n	4	NgÉu nhiªn_MËt §å	0	Thu thËp mét bé Th«ng Thiªn Ph¸t Qu¸n cho Qu¶n gia §­êng M«n
-539	NgÉu nhiªn_MËt §å_Thu thËp YÓm NhËt Kh«i	4	NgÉu nhiªn_MËt §å	0	Thu thËp mét bé YÓm NhËt kh«i  cho Qu¶n gia §­êng M«n
-540	NgÉu nhiªn_MËt §å_Thu thËp B¹ch Kim yªu ®¸i	4	NgÉu nhiªn_MËt §å	0	Thu thËp mét bé B¹ch Kim yªu ®¸i cho Qu¶n gia §­êng M«n
-541	NgÉu nhiªn_MËt §å_Thu thËpThiªn Tµm Ngoa	4	NgÉu nhiªn_MËt §å	0	Thu thËp mét bé Thiªn Tµm Ngoa cho  Qu¶n gia §­êng M«n
-542	NgÉu nhiªn_MËt §å_Thu thËp Phi Phông Ngoa	4	NgÉu nhiªn_MËt §å	0	Thu thËp mét bé Phi Phông Ngoa cho Qu¶n gia §­êng M«n
+501	Ngáº«u nhiÃªn_Máº­t Äá»“_Thu tháº­p DÆ°á»£c hoÃ n 	4	Ngáº«u nhiÃªn_Máº­t Äá»“	0	Thu tháº­p Ä‘á»§ DÆ°á»£c hoÃ n (PK) cho vá»‡ binh LÃ¢m An
+502	Ngáº«u nhiÃªn_Máº­t Äá»“_Thu tháº­p SÃ¡t Thá»§ Giáº£n	4	Ngáº«u nhiÃªn_Máº­t Äá»“	0	Thu tháº­p SÃ¡t Thá»§ Giáº£n cáº¥p 90 cho Nhiáº¿p ThÃ­ Tráº§n (TÆ°Æ¡ng DÆ°Æ¡ng) 
+503	Ngáº«u nhiÃªn_Máº­t Äá»“_Thu tháº­p KhoÃ¡ng Tháº¡ch	4	Ngáº«u nhiÃªn_Máº­t Äá»“	0	Thu tháº­p má»™t bá»™ KhoÃ¡ng Tháº¡ch cho Thá»£ rÃ¨n ThÃ nh ÄÃ´
+504	Ngáº«u nhiÃªn_Máº­t Äá»“_Thu tháº­p Hoa há»“ng	4	Ngáº«u nhiÃªn_Máº­t Äá»“	0	Thu tháº­p 9 Hoa há»“ng cho Lá»… Quan (ThÃ nh ÄÃ´) 
+507	Ngáº«u nhiÃªn_Máº­t Äá»“_Thu tháº­p Máº­t tá»‹ch ká»¹ nÄƒng (ÄÆ°á»ng MÃ´n) 	4	Ngáº«u nhiÃªn_Máº­t Äá»“	0	Thu tháº­p Máº­t tá»‹ch ká»¹ nÄƒng ÄÆ°á»ng MÃ´n cho Quáº£n gia ÄÆ°á»ng MÃ´n
+508	Ngáº«u nhiÃªn_Máº­t Äá»“_Thu tháº­p Máº­t tá»‹ch ká»¹ nÄƒng (NgÅ© Äá»™c) 	4	Ngáº«u nhiÃªn_Máº­t Äá»“	0	Thu tháº­p Máº­t tá»‹ch ká»¹ nÄƒng NgÅ© Äá»™c cho Quáº£n gia ÄÆ°á»ng MÃ´n 
+509	Ngáº«u nhiÃªn_Máº­t Äá»“_Thu tháº­p Máº­t tá»‹ch ká»¹ nÄƒng (Nga Mi) 	4	Ngáº«u nhiÃªn_Máº­t Äá»“	0	Thu tháº­p Máº­t tá»‹ch ká»¹ nÄƒng Nga Mi cho Quáº£n gia ÄÆ°á»ng MÃ´n
+510	Ngáº«u nhiÃªn_Máº­t Äá»“_Thu tháº­pThÃºy YÃªn Máº­t tá»‹ch ká»¹ nÄƒng	4	Ngáº«u nhiÃªn_Máº­t Äá»“	0	Thu tháº­p Máº­t tá»‹ch ká»¹ nÄƒng ThÃºy YÃªn cho Quáº£n gia ÄÆ°á»ng MÃ´n
+511	Ngáº«u nhiÃªn_Máº­t Äá»“_Thu tháº­pCÃ¡i Bang Máº­t tá»‹ch ká»¹ nÄƒng	4	Ngáº«u nhiÃªn_Máº­t Äá»“	0	Thu tháº­p Máº­t tá»‹ch ká»¹ nÄƒng CÃ¡i Bang cho Quáº£n gia ÄÆ°á»ng MÃ´n
+512	Ngáº«u nhiÃªn_Máº­t Äá»“_Thu tháº­p Máº­t tá»‹ch ká»¹ nÄƒng ThiÃªn Nháº«n	4	Ngáº«u nhiÃªn_Máº­t Äá»“	0	Thu tháº­pMáº­t tá»‹ch ká»¹ nÄƒng ThiÃªn Nháº«n cho Quáº£n gia ÄÆ°á»ng MÃ´n
+513	Ngáº«u nhiÃªn_Máº­t Äá»“_Thu tháº­pVÃµ Äang Máº­t tá»‹ch ká»¹ nÄƒng	4	Ngáº«u nhiÃªn_Máº­t Äá»“	0	Thu tháº­p Máº­t tá»‹ch ká»¹ nÄƒng VÃµ Äang  cho Quáº£n gia ÄÆ°á»ng MÃ´n
+514	Ngáº«u nhiÃªn_Máº­t Äá»“_Thu tháº­p Máº­t tá»‹ch ká»¹ nÄƒng CÃ´n LÃ´n	4	Ngáº«u nhiÃªn_Máº­t Äá»“	0	Thu tháº­p Máº­t tá»‹ch ká»¹ nÄƒng CÃ´n LÃ´n cho Quáº£n gia ÄÆ°á»ng MÃ´n
+515	Ngáº«u nhiÃªn_Máº­t Äá»“_Thu tháº­p Thiáº¿u LÃ¢m Máº­t tá»‹ch ká»¹ nÄƒng	4	Ngáº«u nhiÃªn_Máº­t Äá»“	0	Thu tháº­p Máº­t tá»‹ch ká»¹ nÄƒng Thiáº¿u LÃ¢m cho Quáº£n gia ÄÆ°á»ng MÃ´n
+516	Ngáº«u nhiÃªn_Máº­t Äá»“_Thu tháº­p Máº­t tá»‹ch ká»¹ nÄƒng ThiÃªn VÆ°Æ¡ng	4	Ngáº«u nhiÃªn_Máº­t Äá»“	0	Thu tháº­p Máº­t tá»‹ch ká»¹ nÄƒng ThiÃªn VÆ°Æ¡ng cho Quáº£n gia ÄÆ°á»ng MÃ´n
+517	Ngáº«u nhiÃªn_Máº­t Äá»“_Thu tháº­p má»™t bá»™ ThiÃªn HoÃ ng 	4	Ngáº«u nhiÃªn_Máº­t Äá»“	0	Thu tháº­p bá»™ ThiÃªn HoÃ ng Long KhÃ­ cho Tráº§n Tam Báº£o (Biá»‡n Kinh) 
+518	Ngáº«u nhiÃªn_Máº­t Äá»“_Thu tháº­p má»™t bá»™ Kim Phong	4	Ngáº«u nhiÃªn_Máº­t Äá»“	0	Thu tháº­p má»™t bá»™ trang bá»‹ Kim Phong cho Tráº§n Tam Báº£o (Biá»‡n Kinh) 
+519	Ngáº«u nhiÃªn_Máº­t Äá»“_Thu tháº­p TÃ ng Báº£o Äá»“ ToÃ¡i Phiáº¿n 	4	Ngáº«u nhiÃªn_Máº­t Äá»“	0	Thu tháº­p má»™t bá»™TÃ ng Báº£o Äá»“ ToÃ¡i Phiáº¿n cho Äinh ViÃªn Ngoáº¡i
+523	Ngáº«u nhiÃªn_Máº­t Äá»“_Thu tháº­p Huyá»n Thiáº¿t Kiáº¿m	4	Ngáº«u nhiÃªn_Máº­t Äá»“	0	Thu tháº­p má»™t bá»™ Huyá»n Thiáº¿t Kiáº¿m cho Thá»£ rÃ¨n (DÆ°Æ¡ng ChÃ¢u) 
+524	Ngáº«u nhiÃªn_Máº­t Äá»“_Thu tháº­p Äáº¡i Phong Äao	4	Ngáº«u nhiÃªn_Máº­t Äá»“	0	Thu tháº­p má»™t bá»™ Äáº¡i Phong Äao cho Thá»£ rÃ¨n (DÆ°Æ¡ng ChÃ¢u) 
+525	Ngáº«u nhiÃªn_Máº­t Äá»“_Thu tháº­p Kim CÃ´ Bá»•ng	4	Ngáº«u nhiÃªn_Máº­t Äá»“	0	Thu tháº­p má»™t bá»™ Kim CÃ´ Bá»•ng cho Thá»£ rÃ¨n (DÆ°Æ¡ng ChÃ¢u) 
+526	Ngáº«u nhiÃªn_Máº­t Äá»“_Thu tháº­p PhÃ¡ ThiÃªn KÃ­ch	4	Ngáº«u nhiÃªn_Máº­t Äá»“	0	Thu tháº­p má»™t bá»™PhÃ¡ ThiÃªn KÃ­ch cho Thá»£ rÃ¨n (DÆ°Æ¡ng ChÃ¢u) 
+527	Ngáº«u nhiÃªn_Máº­t Äá»“_Thu tháº­p PhÃ¡ ThiÃªn ChÃ¹y	4	Ngáº«u nhiÃªn_Máº­t Äá»“	0	Thu tháº­p má»™t bá»™ PhÃ¡ ThiÃªn ChÃ¹y cho thá»£ rÃ¨n DÆ°Æ¡ng ChÃ¢u
+528	Ngáº«u nhiÃªn_Máº­t Äá»“_Thu tháº­p BÃ¡ VÆ°Æ¡ng TiÃªu	4	Ngáº«u nhiÃªn_Máº­t Äá»“	0	Thu tháº­p má»™t bá»™ BÃ¡ VÆ°Æ¡ng TiÃªu cho Quáº£n gia ÄÆ°á»ng MÃ´n
+529	Ngáº«u nhiÃªn_Máº­t Äá»“_Thu tháº­p TÃºy Nguyá»‡t Äao	4	Ngáº«u nhiÃªn_Máº­t Äá»“	0	Thu tháº­p má»™t bá»™ TÃºy Nguyá»‡t Äao cho Quáº£n gia ÄÆ°á»ng MÃ´n
+530	Ngáº«u nhiÃªn_Máº­t Äá»“_Thu tháº­p Khá»•ng TÆ°á»›c Linh	4	Ngáº«u nhiÃªn_Máº­t Äá»“	0	Thu tháº­p má»™t bá»™ Khá»•ng TÆ°á»›c Linh cho Quáº£n gia ÄÆ°á»ng MÃ´n
+531	Ngáº«u nhiÃªn_Máº­t Äá»“_Thu tháº­p Nháº«n	4	Ngáº«u nhiÃªn_Máº­t Äá»“	0	Thu tháº­p má»™t bá»™ Nháº«n cho Tráº§n Tam Báº£o (Biá»‡n Kinh) 
+532	Ngáº«u nhiÃªn_Máº­t Äá»“_Thu tháº­p DÃ¢y chuyá»n	4	Ngáº«u nhiÃªn_Máº­t Äá»“	0	Thu tháº­p má»™t bá»™ DÃ¢y chuyá»n cho Äoan Má»™c Thanh ( Long MÃ´n tráº¥n) 
+533	Ngáº«u nhiÃªn_Máº­t Äá»“_Thu tháº­pHá»™ ThÃ¢n phÃ¹ 	4	Ngáº«u nhiÃªn_Máº­t Äá»“	0	Thu tháº­p má»™t bá»™ Há»™ ThÃ¢n phÃ¹ cho Lá»… Quan ( Biá»‡n Kinh) 
+534	Ngáº«u nhiÃªn_Máº­t Äá»“_Thu tháº­p HÆ°Æ¡ng Nang	4	Ngáº«u nhiÃªn_Máº­t Äá»“	0	Thu tháº­p má»™t bá»™ HÆ°Æ¡ng Nang cho Quáº£n gia ÄÆ°á»ng MÃ´n
+535	Ngáº«u nhiÃªn_Máº­t Äá»“_Thu tháº­p Ngá»c Bá»™i	4	Ngáº«u nhiÃªn_Máº­t Äá»“	0	Thu tháº­p má»™t bá»™ Ngá»c Bá»™i cho Quáº£n gia ÄÆ°á»ng MÃ´n
+536	Ngáº«u nhiÃªn_Máº­t Äá»“_Thu tháº­p Ngá»c Tráº¡c 	4	Ngáº«u nhiÃªn_Máº­t Äá»“	0	Thu tháº­p má»™t bá»™  Ngá»c Tráº¡c cho Quáº£n gia ÄÆ°á»ng MÃ´n 
+537	Ngáº«u nhiÃªn_Máº­t Äá»“_Thu tháº­p Há»™ uyá»ƒn	4	Ngáº«u nhiÃªn_Máº­t Äá»“	0	Thu tháº­p má»™t bá»™ Há»™ uyá»ƒn cho Quáº£n gia ÄÆ°á»ng MÃ´n
+538	Ngáº«u nhiÃªn_Máº­t Äá»“_Thu tháº­p ThÃ´ng ThiÃªn PhÃ¡t QuÃ¡n	4	Ngáº«u nhiÃªn_Máº­t Äá»“	0	Thu tháº­p má»™t bá»™ ThÃ´ng ThiÃªn PhÃ¡t QuÃ¡n cho Quáº£n gia ÄÆ°á»ng MÃ´n
+539	Ngáº«u nhiÃªn_Máº­t Äá»“_Thu tháº­p Yá»ƒm Nháº­t KhÃ´i	4	Ngáº«u nhiÃªn_Máº­t Äá»“	0	Thu tháº­p má»™t bá»™ Yá»ƒm Nháº­t khÃ´i  cho Quáº£n gia ÄÆ°á»ng MÃ´n
+540	Ngáº«u nhiÃªn_Máº­t Äá»“_Thu tháº­p Báº¡ch Kim yÃªu Ä‘Ã¡i	4	Ngáº«u nhiÃªn_Máº­t Äá»“	0	Thu tháº­p má»™t bá»™ Báº¡ch Kim yÃªu Ä‘Ã¡i cho Quáº£n gia ÄÆ°á»ng MÃ´n
+541	Ngáº«u nhiÃªn_Máº­t Äá»“_Thu tháº­pThiÃªn TÃ m Ngoa	4	Ngáº«u nhiÃªn_Máº­t Äá»“	0	Thu tháº­p má»™t bá»™ ThiÃªn TÃ m Ngoa cho  Quáº£n gia ÄÆ°á»ng MÃ´n
+542	Ngáº«u nhiÃªn_Máº­t Äá»“_Thu tháº­p Phi Phá»¥ng Ngoa	4	Ngáº«u nhiÃªn_Máº­t Äá»“	0	Thu tháº­p má»™t bá»™ Phi Phá»¥ng Ngoa cho Quáº£n gia ÄÆ°á»ng MÃ´n

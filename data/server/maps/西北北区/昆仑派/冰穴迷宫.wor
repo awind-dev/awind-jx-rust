@@ -1,9 +1,9 @@
-[MAIN]
+ï»¿[MAIN]
 HaveMap=1
 IsInDoor=1
 brightness=255
 color=183,169,116,255
-event=ÉÙÁÖÅÉ
+event=å°‘æ—æ´¾
 rect=90,96,107,107
 verson=0
 windspeed=0.100000,0.000000,0.000000

@@ -1,6 +1,6 @@
-EventID	EventName	EventText
-ID sù kiÖn	Tªn sù kiÖn	Miªu t¶ sù kiÖn
-1	Ph­¬ng thøc test	¸p dông gièng Ph­¬ng thøc test ®Ó kiÓm tra
-3	NhiÖm vô b¹n ®ång hµnh	NhiÖm vô ngÉu nhiªn do b¹n ®ång hµnh giao 
-4	NhiÖm vô mËt ®å	NhiÖm vô do mËt ®å giao
-5	NhiÖm vô th¨ng cÊp trang bŞ	NhiÖm vô gia cè trang bŞ An Bang
+ï»¿EventID	EventName	EventText
+ID sá»± kiá»‡n	TÃªn sá»± kiá»‡n	MiÃªu táº£ sá»± kiá»‡n
+1	PhÆ°Æ¡ng thá»©c test	Ã¡p dá»¥ng giá»‘ng PhÆ°Æ¡ng thá»©c test Ä‘á»ƒ kiá»ƒm tra
+3	Nhiá»‡m vá»¥ báº¡n Ä‘á»“ng hÃ nh	Nhiá»‡m vá»¥ ngáº«u nhiÃªn do báº¡n Ä‘á»“ng hÃ nh giao 
+4	Nhiá»‡m vá»¥ máº­t Ä‘á»“	Nhiá»‡m vá»¥ do máº­t Ä‘á»“ giao
+5	Nhiá»‡m vá»¥ thÄƒng cáº¥p trang bá»‹	Nhiá»‡m vá»¥ gia cá»‘ trang bá»‹ An Bang

@@ -1,7 +1,7 @@
---¼ÆËãNPCÊôĞÔ
---¿ÉÒÔ¼ÆËãµÄÊôĞÔ°üÀ¨£º
---Exp¡¢Life¡¢LifeReplenish¡¢AttackRating¡¢Defense¡¢MinDamage¡¢MaxDamage£»
---Level1¡¢Level2¡¢Level3¡¢Level4¡£
+ï»¿--è®¡ç®—NPCå±æ€§
+--å¯ä»¥è®¡ç®—çš„å±æ€§åŒ…æ‹¬ï¼š
+--ExpÄ‚Ã‚LifeÄ‚Ã‚LifeReplenishÄ‚Ã‚AttackRatingÄ‚Ã‚DefenseÄ‚Ã‚MinDamageÄ‚Ã‚MaxDamageÃŠáº±
+--Level1Ä‚Ã‚Level2Ä‚Ã‚Level3Ä‚Ã‚Level4Ä‚ÃŠ
 
 function GetParam(strParam, index)
 nLastBegin = 1

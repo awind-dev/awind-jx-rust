@@ -1,6 +1,6 @@
-CharacterName	CharacterType	ResFilePath	PartFileName	WeaponActionTab1	WeaponActionTab2	ActionRenderOrderTab	Head	Hair	Shoulder	Body	LeftHand	RightHead	LeftWeapon	RightWeapon	HorseFront	HorseMiddle	HorseBack
-MainMan	SpecialNpc	spr\npcres\man	ÄĞÖ÷½Ç²¿¼şÁĞ±í.txt	ÄĞÖ÷½ÇÎ´ÆïÂí¹ØÁª±í.txt	ÄĞÖ÷½ÇÆïÂí¹ØÁª±í.txt	ÄĞÖ÷½ÇÌùÍ¼Ë³Ğò±í.txt	ÄĞÖ÷½ÇÍ·²¿.txt	ÄĞÖ÷½Ç·¢ĞÍ.txt	ÄĞÖ÷½Ç¼ç°ò.txt	ÄĞÖ÷½ÇÇûÌå.txt	ÄĞÖ÷½Ç×óÊÖ.txt	ÄĞÖ÷½ÇÓÒÊÖ.txt	ÄĞÖ÷½Ç×óÊÖÎäÆ÷.txt	ÄĞÖ÷½ÇÓÒÊÖÎäÆ÷.txt	ÄĞÖ÷½ÇÂíÇ°.txt	ÄĞÖ÷½ÇÂíÖĞ.txt	ÄĞÖ÷½ÇÂíºó.txt
-MainLady	SpecialNpc	spr\npcres\woman	Å®Ö÷½Ç²¿¼şÁĞ±í.txt	Å®Ö÷½ÇÎ´ÆïÂí¹ØÁª±í.txt	Å®Ö÷½ÇÆïÂí¹ØÁª±í.txt	Å®Ö÷½ÇÌùÍ¼Ë³Ğò±í.txt	Å®Ö÷½ÇÍ·²¿.txt	Å®Ö÷½Ç·¢ĞÍ.txt	Å®Ö÷½Ç¼ç°ò.txt	Å®Ö÷½ÇÇûÌå.txt	Å®Ö÷½Ç×óÊÖ.txt	Å®Ö÷½ÇÓÒÊÖ.txt	Å®Ö÷½Ç×óÊÖÎäÆ÷.txt	Å®Ö÷½ÇÓÒÊÖÎäÆ÷.txt	Å®Ö÷½ÇÂíÇ°.txt	Å®Ö÷½ÇÂíÖĞ.txt	Å®Ö÷½ÇÂíºó.txt
+ï»¿CharacterName	CharacterType	ResFilePath	PartFileName	WeaponActionTab1	WeaponActionTab2	ActionRenderOrderTab	Head	Hair	Shoulder	Body	LeftHand	RightHead	LeftWeapon	RightWeapon	HorseFront	HorseMiddle	HorseBack
+MainMan	SpecialNpc	spr\npcres\man	ç”·ä¸»è§’éƒ¨ä»¶åˆ—è¡¨.txt	ç”·ä¸»è§’æœªéª‘é©¬å…³è”è¡¨.txt	ç”·ä¸»è§’éª‘é©¬å…³è”è¡¨.txt	ç”·ä¸»è§’è´´å›¾é¡ºåºè¡¨.txt	ç”·ä¸»è§’å¤´éƒ¨.txt	ç”·ä¸»è§’å‘å‹.txt	ç”·ä¸»è§’è‚©è†€.txt	ç”·ä¸»è§’èº¯ä½“.txt	ç”·ä¸»è§’å·¦æ‰‹.txt	ç”·ä¸»è§’å³æ‰‹.txt	ç”·ä¸»è§’å·¦æ‰‹æ­¦å™¨.txt	ç”·ä¸»è§’å³æ‰‹æ­¦å™¨.txt	ç”·ä¸»è§’é©¬å‰.txt	ç”·ä¸»è§’é©¬ä¸­.txt	ç”·ä¸»è§’é©¬å.txt
+MainLady	SpecialNpc	spr\npcres\woman	å¥³ä¸»è§’éƒ¨ä»¶åˆ—è¡¨.txt	å¥³ä¸»è§’æœªéª‘é©¬å…³è”è¡¨.txt	å¥³ä¸»è§’éª‘é©¬å…³è”è¡¨.txt	å¥³ä¸»è§’è´´å›¾é¡ºåºè¡¨.txt	å¥³ä¸»è§’å¤´éƒ¨.txt	å¥³ä¸»è§’å‘å‹.txt	å¥³ä¸»è§’è‚©è†€.txt	å¥³ä¸»è§’èº¯ä½“.txt	å¥³ä¸»è§’å·¦æ‰‹.txt	å¥³ä¸»è§’å³æ‰‹.txt	å¥³ä¸»è§’å·¦æ‰‹æ­¦å™¨.txt	å¥³ä¸»è§’å³æ‰‹æ­¦å™¨.txt	å¥³ä¸»è§’é©¬å‰.txt	å¥³ä¸»è§’é©¬ä¸­.txt	å¥³ä¸»è§’é©¬å.txt
 enemy003	NormalNpc	spr\npcres\enemy\enemy003															
 enemy004	NormalNpc	spr\npcres\enemy\enemy004															
 enemy005	NormalNpc	spr\npcres\enemy\enemy005															

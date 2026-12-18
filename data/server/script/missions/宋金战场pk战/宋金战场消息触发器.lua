@@ -1,28 +1,28 @@
-Include("ËÎ½ğÕ½³¡Í·ÎÄ¼ş.lua");
+ï»¿Include("å®‹é‡‘æˆ˜åœºå¤´æ–‡ä»¶.lua");
 function OnTimer()
 timestate = GetMissionV(MS_STATE);
 
---±¨Ãû½×¶Î
+--æŠ¥åé˜¶æ®µ
 if (timestate == 1) then 
 ReportMemberState();
 elseif (timestate == 2) then 
 ReportBattle();
 elseif (timestate == 3) then 
-Msg2MSAll("Õ½ÒÛ½áÊø!");
+Msg2MSAll("æˆ˜å½¹ç»“æŸ!");
 StopMissionTimer(1,1);
 end;
 
 end;
 
 function ReportMemberState()
---ÔÚ±¨ÃûÆÚ¼ä£¬ÏµÍ³¶¨ÆÚÍ¨ÖªÍæ¼Òµ±Ç°µÄ±¨ÃûÇé¿ö
-str = "ËÎ¡¢½ğË«·½µ±Ç°×ÜÈËÊıÎª:"..GetMSPlayerCount(1,1)..", "..GetMSPlayerCount(1,2);
+--åœ¨æŠ¥åæœŸé—´ï¼Œç³»ç»Ÿå®šæœŸé€šçŸ¥ç©å®¶å½“å‰çš„æŠ¥åæƒ…å†µ
+str = "å®‹ã€é‡‘åŒæ–¹å½“å‰æ€»äººæ•°ä¸º:"..GetMSPlayerCount(1,1)..", "..GetMSPlayerCount(1,2);
 Msg2MSAll(1, str);
 end;
 
 function ReportBattle()
---Õ½¶·½øĞĞ¹ı³ÌÖĞ£¬ÏµÍ³¶¨ÆÚÍ¨Öª¸÷·½µÄÕóÍöÇé¿ö
-str1 = "Õ½¿ö±¨¸æ:Ä¿Ç°ÉËÍöÇé¿ö:ËÎ¾ü"..GetMissionV(3).."ÈË£¬½ğ±ø"..GetMissionV(4).."ÈË¡£".."Ê£ÓàÊ±¼ä:"..(floor(GetMSRestTime(1,5)/20)).."Ãë";
+--æˆ˜æ–—è¿›è¡Œè¿‡ç¨‹ä¸­ï¼Œç³»ç»Ÿå®šæœŸé€šçŸ¥å„æ–¹çš„é˜µäº¡æƒ…å†µ
+str1 = "æˆ˜å†µæŠ¥å‘Š:ç›®å‰ä¼¤äº¡æƒ…å†µ:å®‹å†›"..GetMissionV(3).."äººï¼Œé‡‘å…µ"..GetMissionV(4).."äººã€‚".."å‰©ä½™æ—¶é—´:"..(floor(GetMSRestTime(1,5)/20)).."ç§’";
 Msg2MSAll(1, str1);
 end;
  

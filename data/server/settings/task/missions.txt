@@ -1,6 +1,6 @@
-MISSION	SCRIPT
-1	\script\missions\宋金战场pk战\宋金战场pk大战.lua
-2	\script\missions\cs竞技场\csbattlemission.lua
+锘縈ISSION	SCRIPT
+1	\script\missions\瀹嬮噾鎴樺満pk鎴榎瀹嬮噾鎴樺満pk澶ф垬.lua
+2	\script\missions\cs绔炴妧鍦篭csbattlemission.lua
 3	\script\missions\hsbattle\hsbattlemission.lua
 4	\script\missions\bw\bwmission.lua
 5	\script\missions\citywar_arena\mission.lua
