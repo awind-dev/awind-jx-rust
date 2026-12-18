@@ -1,0 +1,22 @@
+﻿-------------------------------------------------------------------------
+-- FileName		:	enemy_ningjiangjun.lua
+-- Author		:	xiaoyang
+-- CreateTime	:	2004-12-25 15:05:42
+-- Desc			:	战斗_宁将军
+-------------------------------------------------------------------------
+Include("\\script\\task\\newtask\\newtask_head.lua")
+Include("\\script\\task\\newtask\\master\\lib_setmembertask.lua")
+
+function OnDeath()
+Uworld1002 = nt_getTask(1002)
+	if (Uworld1002 == 30) then
+		AddOwnExp(20000)
+		Msg2Player("Bạn hãy quay về tìm Phó Nam Băng.")
+		SetMemberTask(1002,30,40,zhongtask1) --环节3end
+	end
+end
+
+function zhongtask1()
+	Talk(1,"","Từ lúc nhờ vả Kim quốc đến nay, ta biết sẽ có ngày này! Chỉ không ngờ nó đến nhanh như vậy!")
+end
+
