@@ -1,82 +1,82 @@
-RANKID	RANKSTR
-1	T�o ��a T�ng
-2	H� Vi�n V� T�ng
-3	H� T� Kim Cang 
-4	H� Ph�p La H�n
-5	Truy�n Kinh La H�n
-6	Ph�c Ma Thi�n V��ng 
-7	��o ��ng
-8	Nh�n T�n ��o S� 
-9	Thanh Tu ��o S� 
-10	Tu�n S�n ��o Nh�n
-11	Nh�p Quan ��o Nh�n
-12	Ch��ng Kinh ��o Nh�n
-13	B� Y Ni
-14	V� Y Ni
-15	C�m Y Ni
-16	B�ch Li�n Ti�n T� 
-17	Thanh Li�n Ti�n T� 
-18	T�n Hoa Thi�n N� 
-19	Ph�t Tr�n �� T� 
-20	Ph�ng Ki�m �� T� 
-21	T� Vi H� Ph�p
-22	Th�i Vi H� Ph�p
-23	Thi�n Vi H� Ph�p
-24	Th� Ph� Thi�n T��ng
-25	T�p d�ch
-26	L�ng D
-27	H� Vi�n
-28	Gi�i Ti�n H� V�
-29	Nh�p C�c �� T�
-30	T� L�o M�n Nh�n
-31	Hoa T�
-32	Tam Ph�m Hoa S�
-33	Nh� Ph�m Hoa S�
-34	Nh�t Ph�m Hoa S�
-35	Hoa Ti�n
+﻿RANKID	RANKSTR
+1	Tảo Ẳỉa TĂng
+2	Hổ Viến Vị TĂng
+3	Hổ Tư Kim Cang 
+4	Hổ Phàp La Hàn
+5	Truyẹn Kinh La Hàn
+6	Phúc Ma ThiÊn VƯƠng 
+7	Ẳạo Ẳõng
+8	Nhán Tản Ẳạo SƯ 
+9	Thanh Tu Ẳạo SƯ 
+10	Tuân SƠn Ẳạo NhÂn
+11	Nhầp Quan Ẳạo NhÂn
+12	ChƯống Kinh Ẳạo NhÂn
+13	Bô Y Ni
+14	Vờ Y Ni
+15	Cẩm Y Ni
+16	Bạch LiÊn TiÊn Tũ 
+17	Thanh LiÊn TiÊn Tũ 
+18	Tản Hoa ThiÊn Nù 
+19	Phất Trân Ẳế Tũ 
+20	Phúng Kiễm Ẳế Tũ 
+21	Tũ Vi Hổ Phàp
+22	Thài Vi Hổ Phàp
+23	ThiÊn Vi Hổ Phàp
+24	Thú Phở ThiÊn TƯộng
+25	Tạp dỉch
+26	Láng D
+27	Hổ Viến
+28	Giội Tiẹn Hổ Vế
+29	Nhầp Càc Ẳế Tũ
+30	Tữ Lão MÔn NhÂn
+31	Hoa Tề
+32	Tam Phẩm Hoa Sụ
+33	Nhỉ Phẩm Hoa Sụ
+34	Nhất Phẩm Hoa Sụ
+35	Hoa TiÊn
 36	Hoa Tinh
-37	V� ��i �� T�
-38	Ch�p ��i �� T�
-39	Ch�p B�t �� T�
-40	Ch�p B�ng �� T�
-41	Long ��u
-42	��i Long ��u
-43	Th� v�
-44	 Th� v� tr��ng
-45	Th� Tr�i H�n T��ng
-46	Ch��ng �� ��u L�nh
-47	Th�y ��o Th�ng L�nh
-48	H� ��o T��ng Qu�n
-49	Ng� ��c ��ng T�
-50	�o�t H�n T�n Nh�n
-51	Th�i M�nh S� Gi�
-52	H�c �m Di�m La
-53	V� ��ng La S�t
-54	Co ��c T�n Gi�
-55	S�t Th�
-56	V� �nh S�t Th�
-57	T� S�
-58	U Minh T� S�
-59	Ch��ng K� S�
-60	H� Gi�o S�
-61	V� Danh Ti�u B�i
-62	V� L��ng Gi�i T�n
-63	Huy�n V� Th�n Th�
-64	Kim ��nh Th�nh N�
-65	Ti�n Ph� Ch�n Qu�n
-66	Thi�n Th� Th�n V�
-67	Hoa Th�n
-68	Ti�u Dao Th�n C�i
-69	K�nh Thi�n Nguy�n So�i
-70	U Minh Qu� S�
-71	T�t M�n Ph�p V��ng
-72	H� Ph�p Tr��ng L�o
-73	Huy�n V� Ch�n Nh�n
-74	Th�nh n�
-75	H� Ph�i Ch�n Qu�n
-76	L�c C�c Tr��ng L�o
-77	Hoa Th�n S�
-78	C�u ��i Tr��ng L�o
-79	Tr�n Bang Nguy�n So�i
-80	U Minh Qu� V��ng
-81	Th�nh Gi�o Tr��ng L�o
+37	VÔ Ẳại Ẳế Tũ
+38	Chấp Ẳại Ẳế Tũ
+39	Chấp Bàt Ẳế Tũ
+40	Chấp Bòng Ẳế Tũ
+41	Long Ẳâu
+42	Ẳại Long Ẳâu
+43	Thỉ vế
+44	 Thỉ vế trƯống
+45	Thớ Trại Hãn TƯộng
+46	ChƯống Ẳà Ẳâu LẾnh
+47	Thớy Ẳạo Thông LẾnh
+48	Hổ Ẳảo TƯộng QuÂn
+49	Ngờ Ẳổc Ẳõng Tũ
+50	Ẳoạt Hõn Tản NhÂn
+51	ThÔi Mếnh Sụ Giả
+52	Hằc àm DiÊm La
+53	VÔ Ẳổng La Sàt
+54	Co Ẳổc TÔn Giả
+55	Sàt Thớ
+56	VÔ ảnh Sàt Thớ
+57	Tũ SẾ
+58	U Minh Tũ SẾ
+59	ChƯống Kử Sụ
+60	Hổ Giào Sụ
+61	VÔ Danh Tiêu Bôi
+62	VÔ LƯơng Giải TÔn
+63	Huyẹn Vị Thân Thỉ
+64	Kim Ẳệnh Thành Nù
+65	TiÊn Phở ChÂn QuÂn
+66	ThiÊn Thớ Thân Vế
+67	Hoa Thân
+68	TiÊu Dao Thân Cài
+69	Kềnh ThiÊn NguyÊn Soài
+70	U Minh Quữ Sụ
+71	Tàt Mãn Phàp VƯƠng
+72	Hổ Phàp TrƯống Lão
+73	Huyẹn Vị ChÂn NhÂn
+74	Thành nù
+75	Hổ Phài ChÂn QuÂn
+76	Lúc Càc TrƯống Lão
+77	Hoa Thân Sụ
+78	Cũu Ẳại TrƯống Lão
+79	Trấn Bang NguyÊn Soài
+80	U Minh Quữ VƯƠng
+81	Thành Giào TrƯống Lão
