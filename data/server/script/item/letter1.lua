@@ -12,6 +12,7 @@ function main(sel)
 		if (Uworld1002 < 10) then
 			nt_setTask(1002, 10) -- Trung lập chủ tuyến bắt đầu
 		end
+		Msg2Player("Thư Long Ngũ: Hãy đến Biện Kinh đưa thư cho Phó Nam Băng để bắt đầu nhiệm vụ Chính tuyến Trung lập.")
 	end
 	return 0
 end

@@ -12,6 +12,7 @@ function main(sel)
 		if (Uworld1003 < 10) then
 			nt_setTask(1003, 10) -- Tà phái chủ tuyến bắt đầu
 		end
+		Msg2Player("Thư Long Ngũ: Hãy đến Chu Tiên Trấn (215, 198) tìm Vân Nhi để bắt đầu nhiệm vụ Chính tuyến Tà phái.")
 	end
 	return 0
 end
