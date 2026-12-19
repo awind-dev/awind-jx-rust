@@ -218,7 +218,7 @@ Uworld1000 = nt_getTask(1000)
 	if ( Uworld1000 == 70 ) then
 		AddOwnExp(350)			
 		nt_setTask(1000,80) --环节4end
-		Msg2Player("Long Ngũ bảo bạn đến đối thoại với Chủ tiệm tạp hóa.")
+		Msg2Player("Long Ngũ bảo bạn đến đối thoại với Ông Chủ hiệu thuốc.")
 		seteducationnpcpos()
 	end
 end
